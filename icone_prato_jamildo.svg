@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 86" width="120" height="86" role="img" aria-label="Prato com garfo e faca em laranja Jamildo sem fundo">
+  <defs>
+    <filter id="sombra-prato-jamildo" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="4.5" stdDeviation="3.2" flood-color="#020617" flood-opacity="0.58"/>
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+    <linearGradient id="prato-borda" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b35"/>
+      <stop offset="55%" stop-color="#f83d03"/>
+      <stop offset="100%" stop-color="#c42c00"/>
+    </linearGradient>
+    <radialGradient id="prato-centro" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#fff4ee"/>
+      <stop offset="100%" stop-color="#ffd5c2"/>
+    </radialGradient>
+    <linearGradient id="talher-laranja" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7847"/>
+      <stop offset="50%" stop-color="#f83d03"/>
+      <stop offset="100%" stop-color="#b82900"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#sombra-prato-jamildo)">
+    <path d="M16 14 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v16.5 c0 4.8-2.4 7.3-4.6 8.2 v27.8 c0 2.5-3.2 2.5-3.2 0 v-27.8 c-2.2-0.9-4.6-3.4-4.6-8.2 z"
+          fill="url(#talher-laranja)" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+    <circle cx="60" cy="42" r="29" fill="url(#prato-borda)" stroke="#ffffff" stroke-width="1.6"/>
+    <circle cx="60" cy="42" r="20.5" fill="#b82900" opacity="0.28"/>
+    <circle cx="60" cy="42.8" r="19.2" fill="url(#prato-centro)"/>
+    <path d="M46 31 a18 18 0 0 1 24 -4" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M97 13.5 c5.8 1.5 8.5 9.5 8.5 22.5 v11.5 h-3.8 v19 c0 2.5-4.7 2.5-4.7 0 z"
+          fill="url(#talher-laranja)" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/>
+  </g>
+</svg>

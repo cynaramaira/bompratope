@@ -1,0 +1,5433 @@
+{
+  "atualizado_em_iso": "2026-12-19T16:46:31.689331-03:00",
+  "atualizado_em_br": "19/12/2026 às 16:46 (horário do Recife)",
+  "fonte": {
+    "orgao": "Governo de Pernambuco / Programa Bom Prato (SAS-PE)",
+    "populacao": "Estimativa Populacional IBGE 2025 (base IPS Brasil 2026)",
+    "url_programa": "https://bomprato.pe.gov.br/api/bomprato/programa",
+    "url_municipios": "https://bomprato.pe.gov.br/api/bomprato/startup-options",
+    "aviso_delay": "Os números são extraídos automaticamente da API oficial do Programa Bom Prato (bomprato.pe.gov.br). Pode haver pequeno atraso (delay) entre inaugurações recentes e a atualização na base oficial do Estado."
+  },
+  "api_programa": {
+    "refeicoes_acumuladas": 35869700,
+    "municipios_aderidos": 180,
+    "cozinhas_implantadas": 332,
+    "cozinhas_em_implantacao": 57
+  },
+  "resumo": {
+    "total_municipios": 184,
+    "municipios_funcionando": 169,
+    "municipios_so_implantacao": 11,
+    "municipios_sem_unidade": 4,
+    "lista_sem_unidade": [
+      "Bonito",
+      "Iguaracy",
+      "Petrolândia",
+      "São Lourenço da Mata"
+    ],
+    "lista_so_implantacao": [
+      "Abreu e Lima",
+      "Belém de Maria",
+      "Escada",
+      "Frei Miguelinho",
+      "Glória do Goitá",
+      "Goiana",
+      "Maraial",
+      "Olinda",
+      "Santa Maria do Cambucá",
+      "São José do Belmonte",
+      "Terra Nova"
+    ],
+    "cozinhas_funcionando": 332,
+    "cozinhas_implantacao": 57,
+    "populacao_total_pe_2025": 9562007,
+    "hab_por_cozinha_pe": 28801,
+    "cozinhas_por_100k_pe": 3.47,
+    "fernando_de_noronha": {
+      "nome": "Fernando de Noronha",
+      "tipo": "Distrito Estadual",
+      "populacao_2025": 3341,
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "status": "sem_unidade"
+    }
+  },
+  "marcos_evolucao": [
+    {
+      "id": "2023",
+      "rotulo": "2023",
+      "subtitulo": "Início da gestão",
+      "cozinhas": 55
+    },
+    {
+      "id": "set2025",
+      "rotulo": "Set/2025",
+      "subtitulo": "Balanço anterior",
+      "cozinhas": 219
+    },
+    {
+      "id": "hoje",
+      "rotulo": "Hoje (API)",
+      "subtitulo": "169 municípios com operação",
+      "cozinhas": 332,
+      "em_implantacao": 57
+    }
+  ],
+  "meta_2025_referencia": 300,
+  "macrorregioes": [
+    {
+      "macrorregiao": "RMR",
+      "municipios_total": 14,
+      "municipios_funcionando": 11,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 14,
+      "cozinhas_implantacao": 9,
+      "populacao_2025": 3961730,
+      "area_km2": 2762.0,
+      "hab_por_cozinha": 282981,
+      "cozinhas_por_100k": 0.35,
+      "area_media_municipio_km2": 197.3
+    },
+    {
+      "macrorregiao": "Zona da Mata",
+      "municipios_total": 42,
+      "municipios_funcionando": 37,
+      "municipios_so_implantacao": 5,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 77,
+      "cozinhas_implantacao": 14,
+      "populacao_2025": 1282438,
+      "area_km2": 8200.8,
+      "hab_por_cozinha": 16655,
+      "cozinhas_por_100k": 6.0,
+      "area_media_municipio_km2": 195.3
+    },
+    {
+      "macrorregiao": "Agreste",
+      "municipios_total": 72,
+      "municipios_funcionando": 69,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 143,
+      "cozinhas_implantacao": 18,
+      "populacao_2025": 2483709,
+      "area_km2": 24597.4,
+      "hab_por_cozinha": 17369,
+      "cozinhas_por_100k": 5.76,
+      "area_media_municipio_km2": 341.6
+    },
+    {
+      "macrorregiao": "Sertão",
+      "municipios_total": 56,
+      "municipios_funcionando": 52,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 2,
+      "cozinhas_funcionando": 98,
+      "cozinhas_implantacao": 16,
+      "populacao_2025": 1830789,
+      "area_km2": 62489.1,
+      "hab_por_cozinha": 18682,
+      "cozinhas_por_100k": 5.35,
+      "area_media_municipio_km2": 1115.9
+    }
+  ],
+  "regioes": [
+    {
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "municipios_total": 7,
+      "municipios_funcionando": 6,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 8,
+      "cozinhas_implantacao": 3,
+      "populacao_2025": 143032,
+      "area_km2": 9507.9
+    },
+    {
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "municipios_total": 7,
+      "municipios_funcionando": 7,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 10,
+      "cozinhas_implantacao": 4,
+      "populacao_2025": 569327,
+      "area_km2": 14655.8
+    },
+    {
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "municipios_total": 10,
+      "municipios_funcionando": 10,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 22,
+      "cozinhas_implantacao": 1,
+      "populacao_2025": 336359,
+      "area_km2": 11544.6
+    },
+    {
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "municipios_total": 8,
+      "municipios_funcionando": 6,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 9,
+      "cozinhas_implantacao": 3,
+      "populacao_2025": 184722,
+      "area_km2": 9062.7
+    },
+    {
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "municipios_total": 17,
+      "municipios_funcionando": 16,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 30,
+      "cozinhas_implantacao": 3,
+      "populacao_2025": 345392,
+      "area_km2": 8769.8
+    },
+    {
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "municipios_total": 7,
+      "municipios_funcionando": 7,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 19,
+      "cozinhas_implantacao": 2,
+      "populacao_2025": 251957,
+      "area_km2": 8948.5
+    },
+    {
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "municipios_total": 26,
+      "municipios_funcionando": 26,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 53,
+      "cozinhas_implantacao": 8,
+      "populacao_2025": 702044,
+      "area_km2": 10794.5
+    },
+    {
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "municipios_total": 27,
+      "municipios_funcionando": 26,
+      "municipios_so_implantacao": 0,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 49,
+      "cozinhas_implantacao": 4,
+      "populacao_2025": 1214544,
+      "area_km2": 10263.5
+    },
+    {
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "municipios_total": 19,
+      "municipios_funcionando": 17,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 41,
+      "cozinhas_implantacao": 6,
+      "populacao_2025": 567121,
+      "area_km2": 3539.3
+    },
+    {
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "municipios_total": 23,
+      "municipios_funcionando": 20,
+      "municipios_so_implantacao": 3,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 37,
+      "cozinhas_implantacao": 9,
+      "populacao_2025": 671469,
+      "area_km2": 4983.4
+    },
+    {
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "municipios_total": 19,
+      "municipios_funcionando": 17,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 0,
+      "cozinhas_funcionando": 40,
+      "cozinhas_implantacao": 5,
+      "populacao_2025": 610969,
+      "area_km2": 3217.4
+    },
+    {
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "municipios_total": 14,
+      "municipios_funcionando": 11,
+      "municipios_so_implantacao": 2,
+      "municipios_sem_unidade": 1,
+      "cozinhas_funcionando": 14,
+      "cozinhas_implantacao": 9,
+      "populacao_2025": 3961730,
+      "area_km2": 2762.0
+    }
+  ],
+  "ranking_top": [
+    {
+      "nome": "Belo Jardim",
+      "svg_id": "belo_jardim",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 5,
+      "em_implantacao": 0,
+      "populacao_2025": 84033,
+      "hab_por_cozinha": 16807
+    },
+    {
+      "nome": "Arcoverde",
+      "svg_id": "arco_verde",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 82487,
+      "hab_por_cozinha": 20622
+    },
+    {
+      "nome": "Betânia",
+      "svg_id": "betania",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 11961,
+      "hab_por_cozinha": 2990
+    },
+    {
+      "nome": "Bom Jardim",
+      "svg_id": "bom_jardim",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 39289,
+      "hab_por_cozinha": 9822
+    },
+    {
+      "nome": "Casinhas",
+      "svg_id": "casinhas",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 13468,
+      "hab_por_cozinha": 3367
+    },
+    {
+      "nome": "Exu",
+      "svg_id": "exu",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 33486,
+      "hab_por_cozinha": 8372
+    },
+    {
+      "nome": "Itaíba",
+      "svg_id": "itaiba",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 33995,
+      "hab_por_cozinha": 8499
+    },
+    {
+      "nome": "Nazaré da Mata",
+      "svg_id": "nazare_da_mata",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 32187,
+      "hab_por_cozinha": 8047
+    },
+    {
+      "nome": "Serra Talhada",
+      "svg_id": "serra_talhada",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 98816,
+      "hab_por_cozinha": 24704
+    },
+    {
+      "nome": "São Vicente Férrer",
+      "svg_id": "sao_vicente_ferrer",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 17177,
+      "hab_por_cozinha": 4294
+    },
+    {
+      "nome": "Vicência",
+      "svg_id": "vicencia",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 27151,
+      "hab_por_cozinha": 6788
+    },
+    {
+      "nome": "Barreiros",
+      "svg_id": "barreiros",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "em_funcionamento": 3,
+      "em_implantacao": 1,
+      "populacao_2025": 42083,
+      "hab_por_cozinha": 14028
+    }
+  ],
+  "ranking_per_capita": [
+    {
+      "nome": "Granito",
+      "svg_id": "granito",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 3,
+      "populacao_2025": 7217,
+      "cozinhas_por_100k": 41.57,
+      "hab_por_cozinha": 2406
+    },
+    {
+      "nome": "Ingazeira",
+      "svg_id": "ingazeira",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 2,
+      "populacao_2025": 4975,
+      "cozinhas_por_100k": 40.2,
+      "hab_por_cozinha": 2488
+    },
+    {
+      "nome": "Camutanga",
+      "svg_id": "camutanga",
+      "macrorregiao": "Zona da Mata",
+      "em_funcionamento": 3,
+      "populacao_2025": 7962,
+      "cozinhas_por_100k": 37.68,
+      "hab_por_cozinha": 2654
+    },
+    {
+      "nome": "Calumbi",
+      "svg_id": "calumbi",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 2,
+      "populacao_2025": 5354,
+      "cozinhas_por_100k": 37.36,
+      "hab_por_cozinha": 2677
+    },
+    {
+      "nome": "Salgadinho",
+      "svg_id": "salgadinho",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 2,
+      "populacao_2025": 5478,
+      "cozinhas_por_100k": 36.51,
+      "hab_por_cozinha": 2739
+    },
+    {
+      "nome": "Betânia",
+      "svg_id": "betania",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "populacao_2025": 11961,
+      "cozinhas_por_100k": 33.44,
+      "hab_por_cozinha": 2990
+    },
+    {
+      "nome": "Casinhas",
+      "svg_id": "casinhas",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 4,
+      "populacao_2025": 13468,
+      "cozinhas_por_100k": 29.7,
+      "hab_por_cozinha": 3367
+    },
+    {
+      "nome": "Terezinha",
+      "svg_id": "terezinha",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 2,
+      "populacao_2025": 6853,
+      "cozinhas_por_100k": 29.18,
+      "hab_por_cozinha": 3426
+    },
+    {
+      "nome": "Ibirajuba",
+      "svg_id": "ibirajuba",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 2,
+      "populacao_2025": 7334,
+      "cozinhas_por_100k": 27.27,
+      "hab_por_cozinha": 3667
+    },
+    {
+      "nome": "Vertente do Lério",
+      "svg_id": "vertente_do_lerio",
+      "macrorregiao": "Agreste",
+      "em_funcionamento": 2,
+      "populacao_2025": 7776,
+      "cozinhas_por_100k": 25.72,
+      "hab_por_cozinha": 3888
+    }
+  ],
+  "localidades": [
+    {
+      "nome": "Abreu e Lima",
+      "svg_id": "abreu_e_lima",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 104248,
+      "area_km2": 126.38,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Afogados da Ingazeira",
+      "svg_id": "afogados_da_ingazeira",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 42672,
+      "area_km2": 378.03,
+      "hab_por_cozinha": 42672,
+      "cozinhas_por_100k": 2.34,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Afogados da Ingazeira",
+          "endereco": "Rua Nelson Alves de Souza, 455, Afogados da Ingazeira/PE, Bairro: Centro, 56800-000",
+          "telefone": "(87) 99961-0908",
+          "profissional": "Maria Marlene Almeida da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Afrânio",
+      "svg_id": "afranio",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 19409,
+      "area_km2": 1490.59,
+      "hab_por_cozinha": 19409,
+      "cozinhas_por_100k": 5.15,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Afrânio",
+          "endereco": "Rua Projetada 01, S/N - Bairro: Roberto Luiz, 56360-000",
+          "telefone": "(87) 98858-1058",
+          "profissional": "Ana Luiza Diniz de Carvalho Coelho"
+        }
+      ]
+    },
+    {
+      "nome": "Agrestina",
+      "svg_id": "agrestina",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 24680,
+      "area_km2": 200.37,
+      "hab_por_cozinha": 8227,
+      "cozinhas_por_100k": 12.16,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária III - Alimentando nossa gente",
+          "endereco": "Rua Floriano Peixoto, 264, centro, Agrestina/PE",
+          "telefone": "(81) 99929-9534",
+          "profissional": "Janielli Barbosa"
+        },
+        {
+          "nome": "Cozinha Comunitária: Alimentando Nossa Gente I",
+          "endereco": "Rua Maria do Carmo Correia de Sá, nº 216, Agrestina -  Bairro: Centro, 55495-000",
+          "telefone": "(81) 99860-2570",
+          "profissional": "Gisisllayne França da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Alimentando Nossa Gente II",
+          "endereco": "Rua Severino José Torres, S/N, Agrestina - PE, Loteamento campo novo, 55495-000",
+          "telefone": "81994038650,0",
+          "profissional": "Erika Lucia Duarte Bezerra"
+        }
+      ]
+    },
+    {
+      "nome": "Alagoinha",
+      "svg_id": "alagoinha",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14460,
+      "area_km2": 208.15,
+      "hab_por_cozinha": 7230,
+      "cozinhas_por_100k": 13.83,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Campo do Magé",
+          "endereco": "Povoado Campo do Magé, Zona Rural do Município de Alagoinha, 55260-000",
+          "telefone": "(87) 98155-8915\n(87) 981713151",
+          "profissional": "Erika Renata Galindo"
+        },
+        {
+          "nome": "Cozinha Comunitária de Alagoinha",
+          "endereco": "Rua Frei João, 15, Bairro: Centro. Alagoinha,  55.260-000.",
+          "telefone": "87 8828-9484",
+          "profissional": "Regina Paula de Lima Lira"
+        }
+      ]
+    },
+    {
+      "nome": "Aliança",
+      "svg_id": "alianca",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 37349,
+      "area_km2": 272.77,
+      "hab_por_cozinha": 18674,
+      "cozinhas_por_100k": 5.35,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitaria Josefa Araujo da Silva Ramos",
+          "endereco": "Rua do Rosário, nº 322, Bairro: Centro, Aliança , 55.890-000",
+          "telefone": "(81) 99438-8947",
+          "profissional": "Tayane Caroline Cabral Ferreira da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária Mariza Prexedes da Silva",
+          "endereco": "Rua Volnei Belém de Barros, Nº 05 Bairro: Cohab, Aliança, 55.890-000",
+          "telefone": "(81) 99438-8947",
+          "profissional": "Tayane Caroline Cabral Ferreira da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Altinho",
+      "svg_id": "altinho",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 21134,
+      "area_km2": 450.18,
+      "hab_por_cozinha": 7045,
+      "cozinhas_por_100k": 14.2,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Altinho II",
+          "endereco": "Endereço: Rua São Sebastião, 30, Bairro: Correia Primo, Vila Nova - Altinho, 55.490-000",
+          "telefone": "(81) 9699-2102",
+          "profissional": "Hugo Cesar"
+        },
+        {
+          "nome": "Cozinha Comunitária Maria Marinez Veiga Monteiro",
+          "endereco": "Av. Homero Moura Barbosa da Silva, Nº 145 Bairro: Centro 55490-000",
+          "telefone": "(81) 9699-2102",
+          "profissional": "Hugo Cesar"
+        },
+        {
+          "nome": "Cozinha Comunitária: Sebastião Alfredo da Silva (PIU)",
+          "endereco": "Rua Capitão Guilhermino, n°181, Bairro:Centro, Altinho, 55.490-000",
+          "telefone": "81996992102,0",
+          "profissional": "Hugo César Simões Beserra"
+        }
+      ]
+    },
+    {
+      "nome": "Amaraji",
+      "svg_id": "amaraji",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 18335,
+      "area_km2": 233.24,
+      "hab_por_cozinha": 18335,
+      "cozinhas_por_100k": 5.45,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Hilda Gouveia da Silva",
+          "endereco": "Rua Senador Davino Pontual, S/N, Bairro: Centro, Amaraji,  55.515-000",
+          "telefone": "81997256856,0",
+          "profissional": "Paula Andreia Silva Nascimento"
+        }
+      ]
+    },
+    {
+      "nome": "Angelim",
+      "svg_id": "angelim",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 10591,
+      "area_km2": 118.72,
+      "hab_por_cozinha": 5296,
+      "cozinhas_por_100k": 18.88,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Irmã Francisca",
+          "endereco": "Rua Nova Aliança, s/n, Bairro:Centro, Angelim.55.430-000",
+          "telefone": "(87) 99995-3937",
+          "profissional": "Samile de Almeida Camelo Ramos Duarte"
+        },
+        {
+          "nome": "Cozinha Comunitária: Mãe Creuza",
+          "endereco": "Rua Hermenegildo sena S/N, Bairro: Centro, Angelim,  55.430-000",
+          "telefone": "(87) 99133-8948",
+          "profissional": "João Maximiano da Silva Filho"
+        }
+      ]
+    },
+    {
+      "nome": "Araripina",
+      "svg_id": "araripina",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 90504,
+      "area_km2": 2037.39,
+      "hab_por_cozinha": 45252,
+      "cozinhas_por_100k": 2.21,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Cornélia Maria de Jesus",
+          "endereco": "Rua Coronel Pedro Cícero, nº 521 Bairro: Centro,  56280-000",
+          "telefone": "(87) 99617-3072",
+          "profissional": "Camilla Gualter Batista Sampaio Cardoso"
+        },
+        {
+          "nome": "Cozinha Comunitária: Francisca Roberta da Silva - Chica de Dudu",
+          "endereco": "R. Santana, n°649 , Bairro:Alto da Boa Vista, Araripina, 56280-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Araçoiaba",
+      "svg_id": "aracoiaba",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 19996,
+      "area_km2": 96.36,
+      "hab_por_cozinha": 19996,
+      "cozinhas_por_100k": 5.0,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria Antônia de Souza Berto",
+          "endereco": "R. Oito, 4 - Bairro: Centro, Araçoiaba, 53.690-000",
+          "telefone": "(81) 99446-6685",
+          "profissional": "Adeilda Carneiro de Araujo Monteiro"
+        }
+      ]
+    },
+    {
+      "nome": "Arcoverde",
+      "svg_id": "arco_verde",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 82487,
+      "area_km2": 343.92,
+      "hab_por_cozinha": 20622,
+      "cozinhas_por_100k": 4.85,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária da Boa Vista",
+          "endereco": "Rua Arcerlino de Brito, S/N - Bairro: Boa Vista, Arcoverde, 56519-110",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária de Arcoverde III",
+          "endereco": "Rua Dom Hélder Câmara, nº 1010, Bairro: Jardim da Serra, Arcoverde,  56509-460",
+          "telefone": "(87) 99997-5738",
+          "profissional": "Neila Calvacanti De Lira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Djanira Galindo Torres dos Santos (Dona Deja)",
+          "endereco": "Residencial Maria de Fátima Bairro:Pôr do Sol, Arcoverde, 56507-295",
+          "telefone": "(87) 99997-5738",
+          "profissional": "Neila Calvacanti De Lira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Eulália Silva Maciel",
+          "endereco": "Av. José Bonifácio, 1315, Bairro:  São Cristóvão, Arcoverde, 56512-000",
+          "telefone": "(87) 99173-4405",
+          "profissional": "Raphaella Mayara de Oliveira Santana"
+        }
+      ]
+    },
+    {
+      "nome": "Barra de Guabiraba",
+      "svg_id": "barra_de_guabiraba",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 12601,
+      "area_km2": 118.64,
+      "hab_por_cozinha": 6300,
+      "cozinhas_por_100k": 15.87,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Dona Lia",
+          "endereco": "Avenida. Eudes Texeira de Carvalho, nº 100, Bairro: Bonito, Barra de Guabiraba, 55.690-000",
+          "telefone": "(81) 98805-5568 / (81) 99264-5093",
+          "profissional": "Eliane Maria Nunes Benízio"
+        },
+        {
+          "nome": "Cozinha Comunitária: Lourdes Cassiano",
+          "endereco": "Avenida Afonso Alves da Silva S/N, Bairro: Barra de Guabiraba, 55.690-000",
+          "telefone": "(81) 98805-5568 / (81) 99264-5093",
+          "profissional": "Eliane Maria Nunes Benízio"
+        }
+      ]
+    },
+    {
+      "nome": "Barreiros",
+      "svg_id": "barreiros",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 1,
+      "populacao_2025": 42083,
+      "area_km2": 233.43,
+      "hab_por_cozinha": 14028,
+      "cozinhas_por_100k": 7.13,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Eurico Manoel Rocha",
+          "endereco": "Rua Luís do Rêgo, nº 20, Bairro: Centro, Barreiros , 55.560-000",
+          "telefone": "81 98607-6830",
+          "profissional": "Flávio Barros"
+        },
+        {
+          "nome": "Cozinha Comunitária: Zaqueu de Barros Araújo",
+          "endereco": "Rua da Balança, S/N, Bairro: Tiribi, Barreiros, 55.560-000",
+          "telefone": "81 98607-6830",
+          "profissional": "Flávio Barros"
+        },
+        {
+          "nome": "Cozinha Comunitária: Zezé Pretinha",
+          "endereco": "Quadra K, nº290 - Bairro:Engenho Baeté, Barreiros - 55.560-000",
+          "telefone": "81 98607-6830",
+          "profissional": "Flávio Barros"
+        }
+      ]
+    },
+    {
+      "nome": "Belo Jardim",
+      "svg_id": "belo_jardim",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 5,
+      "em_implantacao": 0,
+      "populacao_2025": 84033,
+      "area_km2": 647.45,
+      "hab_por_cozinha": 16807,
+      "cozinhas_por_100k": 5.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Soledade Olívia da Silva (Sula)",
+          "endereco": "Rua Sol, Bairro:Teresa Mendonça - Belo Jardim S/N, 55150-001",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Antônio José do Nascimento (Pai Tota)",
+          "endereco": "Rua Projeto Ciata, nº 10, Bairro: Bom Conselho, Belo Jardim, 55.153-090",
+          "telefone": "(81) 9 9188-1313",
+          "profissional": "Kirley Almeida e Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Avelina da Conceição Silva",
+          "endereco": "Rua Antônio Case Sobrinho, nº 61, Bairro: Bela Vista, Belo Jardim, 55.152-680",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes Silva Santos",
+          "endereco": "Rua Sargento José de Souza Araújo, nº 174, Quadra 03, Bairro: Vila Bela, Belo Jardim, 55150-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Terezinha Josefa da Conceição",
+          "endereco": "Rua Oito, S/N, Bairro: Cohab III, Belo Jardim , 55.152-680",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Belém de Maria",
+      "svg_id": "belem_de_maria",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 10798,
+      "area_km2": 75.91,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Belém do São Francisco",
+      "svg_id": "belem_do_sao_francisco",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 18648,
+      "area_km2": 1830.83,
+      "hab_por_cozinha": 18648,
+      "cozinhas_por_100k": 5.36,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Belém do São Francisco - PE",
+          "endereco": "Rua Padre Oligmüller, nº143, Bairro Bom Jesus, Belém Do São Francisco, : 56440-000",
+          "telefone": "(87) 99619-9806",
+          "profissional": "Fabiana Romão"
+        }
+      ]
+    },
+    {
+      "nome": "Betânia",
+      "svg_id": "betania",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 11961,
+      "area_km2": 1256.14,
+      "hab_por_cozinha": 2990,
+      "cozinhas_por_100k": 33.44,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Betânia",
+          "endereco": "Praça da Bandeira, S/N, Bairro: Centro, Betânia,  56.670-970",
+          "telefone": "(87) 9 8859-3693",
+          "profissional": "Maria Luzia Vieira"
+        },
+        {
+          "nome": "Cozinha Comunitária Eliza Maria de Lima",
+          "endereco": "Sítio Bredos, na sede da Associação dos Quilombolas do referido Sítio. 56670-000",
+          "telefone": "(87) 99963-6185",
+          "profissional": "Núbia de Aguiar Magalhães"
+        },
+        {
+          "nome": "Cozinha Comunitária: Euclides Pedro dos Santos",
+          "endereco": "Sítio Bredos, na sede da Associação dos Quilombolas do referido Sítio. 56670-000",
+          "telefone": "(87) 99963-6185",
+          "profissional": "Núbia de Aguiar Magalhães"
+        },
+        {
+          "nome": "Cozinha Comunitária: Severino Pedro dos Santos",
+          "endereco": "Rodovia PE 340, km 9, Sítio Pinheiro, Betânia-PE, Betânia, 56670-000",
+          "telefone": "(87) 99963-6185",
+          "profissional": "Núbia de Aguiar Magalhães"
+        }
+      ]
+    },
+    {
+      "nome": "Bezerros",
+      "svg_id": "bezerros",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 65007,
+      "area_km2": 497.16,
+      "hab_por_cozinha": 32504,
+      "cozinhas_por_100k": 3.08,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Bezerros - PE",
+          "endereco": "Rua Princesa Isabel, nº 296 - Bairro: São Sebastião. Bezerros, 55.660-000",
+          "telefone": "(81) 99965-2600",
+          "profissional": "Daylma Karla da Silva Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária de Gameleira",
+          "endereco": "Rua Manoel Laurentino Filho, nº 705, Gameleira, Bezerros,  55.660-000",
+          "telefone": "(81) 99965-2600",
+          "profissional": "Daylma Karla da Silva Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Bodocó",
+      "svg_id": "bodoco",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 36145,
+      "area_km2": 1621.79,
+      "hab_por_cozinha": 18072,
+      "cozinhas_por_100k": 5.53,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria da Conceição Horas ( Maria Mano)",
+          "endereco": "Rua Manoel Alves de Medeiros, nº 43, Bairro: Centro,  Bodocó, 56220-000",
+          "telefone": "(87) 99121-1718",
+          "profissional": "Eliane Maria Teles Furtado"
+        },
+        {
+          "nome": "Cozinha Comunitária: Ednalva Bezerra dos Santos",
+          "endereco": "Rua Sebastião Marquês de Oliveira, nº 45,Bairro: São Francisco, Bodocó, 56220-000",
+          "telefone": "(87) 99121-1718",
+          "profissional": "Eliane Maria Teles Furtado"
+        }
+      ]
+    },
+    {
+      "nome": "Bom Conselho",
+      "svg_id": "bom_conselho",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 46202,
+      "area_km2": 790.77,
+      "hab_por_cozinha": 23101,
+      "cozinhas_por_100k": 4.33,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Luiz Vieira Belo",
+          "endereco": "Rua 31 de março nº 160,Bairro: Centro,  Bom Conselho, 55.330-000",
+          "telefone": "(87) 9 9800-6130",
+          "profissional": "Ana Karine Tenório Cavalcante"
+        },
+        {
+          "nome": "Cozinha Comunitária: Renato Colatino de Barros",
+          "endereco": "Rua Vidal de Negreiros, nº 43, Bairro:Centro - Bom Conselho, 55.330-000",
+          "telefone": "(87) 99665-0444",
+          "profissional": "Elanyally Correia dos Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Bom Jardim",
+      "svg_id": "bom_jardim",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 39289,
+      "area_km2": 226.64,
+      "hab_por_cozinha": 9822,
+      "cozinhas_por_100k": 10.18,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Mariano José da Silva (Mariano do Sindicato)",
+          "endereco": "Rua 4, S/N, Bairro: Cohab, Bom Jardim , 51.345-520",
+          "telefone": "(81) 9 7916-6032",
+          "profissional": "Luciana Maria do Nascimento Romão Amaral"
+        },
+        {
+          "nome": "Cozinha Comunitária Soledade Olívia da Silva (Sula)",
+          "endereco": "Rua F - Travessa da Alegria - Bairro:Umari, Bom Jardim, 55730-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: José Soares da Silva",
+          "endereco": "Rua Manoel maravilha, nº 192, Bairro:Centro, Cidade Bom Jardim , 55.730-000",
+          "telefone": "(81) 9 7916-6032",
+          "profissional": "Luciana Maria do Nascimento Romão Amaral"
+        },
+        {
+          "nome": "Cozinha Comunitária: Natilde Félix de Moura Silva",
+          "endereco": "Rua da Vila Paraná, s/n, Vila Paraná, Distriro: Bizarra, Bom Jardim, 55735-000",
+          "telefone": "(81) 99967-9492",
+          "profissional": "Maria Rosemaura de Aguiar"
+        }
+      ]
+    },
+    {
+      "nome": "Bonito",
+      "svg_id": "bonito",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "sem_unidade",
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "populacao_2025": 39212,
+      "area_km2": 392.63,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Brejinho",
+      "svg_id": "brejinho",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 8033,
+      "area_km2": 106.07,
+      "hab_por_cozinha": 4016,
+      "cozinhas_por_100k": 24.9,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: João Batista Bento",
+          "endereco": "Rua Major Claudio Leite, S/N, Bairro: Centro, Brejinho, 56.740-000",
+          "telefone": "(87)981030680",
+          "profissional": "Adilma Alves Laureano Cavalcante"
+        },
+        {
+          "nome": "Cozinha Comunitária: Tereza Formiga da Silva",
+          "endereco": "Vila de Fátima, S/N, Povoado de Vila de Fátima, 56.740-000",
+          "telefone": "(87) 99666-0800 / (87) 3850-1156",
+          "profissional": "Emilia Carmen Rangel da Silva Costa"
+        }
+      ]
+    },
+    {
+      "nome": "Brejo da Madre de Deus",
+      "svg_id": "brejo_da_madre_de_deus",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 51308,
+      "area_km2": 761.82,
+      "hab_por_cozinha": 25654,
+      "cozinhas_por_100k": 3.9,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Dona Mãezinha",
+          "endereco": "Travessa Manoel Emiliano Nascimento, 127, Distrito de São Domingos, Brejo da Madre de Deus - PE.",
+          "telefone": "(81) 99420-2272",
+          "profissional": "Mônica Catel Asfora"
+        },
+        {
+          "nome": "Cozinha Comunitária: Vovó Izabel",
+          "endereco": "Rua Principal S/N, Bairro: Boa Esperança, Brejo da Madre de Deus, 55170-000.",
+          "telefone": "(81) 99420-2272",
+          "profissional": "Mônica Catel Asfora"
+        }
+      ]
+    },
+    {
+      "nome": "Brejão",
+      "svg_id": "brejao",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 9417,
+      "area_km2": 159.79,
+      "hab_por_cozinha": 4708,
+      "cozinhas_por_100k": 21.24,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Brejão II",
+          "endereco": "Comunidade da Vista Alegre, zona rural de Brejão, 55325-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Caetano",
+          "endereco": "Rua Israel Alves Pinto, n° 42,  Bairro: Centro, 55325-000, Brejão",
+          "telefone": "(87) 9 8132-8577",
+          "profissional": "Márcia Maria Tenório de Carvalho"
+        }
+      ]
+    },
+    {
+      "nome": "Buenos Aires",
+      "svg_id": "buenos_aires",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 13276,
+      "area_km2": 93.19,
+      "hab_por_cozinha": 6638,
+      "cozinhas_por_100k": 15.06,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Buenos Aires I",
+          "endereco": "Rua 27 de março, S/N, Loteamento Santa Ana, Buenos Aires, 55845-000",
+          "telefone": "(81) 99156-9239 / (81) 3647-1142",
+          "profissional": "Luciano José de Araújo Lima"
+        },
+        {
+          "nome": "Cozinha comunitária José Vicente Lourenço",
+          "endereco": "Rua Nossa Senhora da Conceição, Distrito de Lagoa do Outeiro, zona rural de Buenos Aires, 55845-000.",
+          "telefone": "(81) 99156-9239 / (81) 3647-1142",
+          "profissional": "Luciano José de Araújo Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Buíque",
+      "svg_id": "buique",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 53489,
+      "area_km2": 1336.54,
+      "hab_por_cozinha": 17830,
+      "cozinhas_por_100k": 5.61,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária João Lopes da Silva",
+          "endereco": "Distrito do Carneiro,Bairro: Vila do Carneiro. Buíque,  56520-000",
+          "telefone": "(87) 98115-6248 / (87) 3855-1625",
+          "profissional": "Dalvanira Oliveira de Araújo de Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária Professora Nazilene Torres",
+          "endereco": "Rua Ubiratan Lopes, n° 502, Vila São José, Buíque - PE.",
+          "telefone": "(87) 98115-6248 / (87) 3855-1625",
+          "profissional": "Dalvanira Oliveira de Araújo de Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Jutiara da Conceição Vieira Cavalcanti",
+          "endereco": "Trv . Coronel Antônio Cavalcanti, Bairro: Centro, Buíque, 56520-000",
+          "telefone": "(87) 99666-5434",
+          "profissional": "Erika Cavalvanti"
+        }
+      ]
+    },
+    {
+      "nome": "Cabo de Santo Agostinho",
+      "svg_id": "cabo_de_santo_agostinho",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 218049,
+      "area_km2": 445.39,
+      "hab_por_cozinha": 109024,
+      "cozinhas_por_100k": 0.92,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Antonieta Maria da Silva",
+          "endereco": "Engenho Trapiche Lote 6, Cabo de Santo Agostinho, 54510-635",
+          "telefone": "(81) 98816-4940 / (81) 3524-9252",
+          "profissional": "Penélope Regina Silva de Andrade"
+        },
+        {
+          "nome": "Cozinha Comunitária: Benedita Maria de Miranda",
+          "endereco": "Rua 05, S/N, Bairro:Charnequinha, Cabo de Santo Agostinho, 54505-325",
+          "telefone": "(81) 98816-4940 / (81) 3524-9252",
+          "profissional": "Penélope Regina Silva de Andrade"
+        }
+      ]
+    },
+    {
+      "nome": "Cabrobó",
+      "svg_id": "cabrobo",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 31762,
+      "area_km2": 1658.62,
+      "hab_por_cozinha": 15881,
+      "cozinhas_por_100k": 6.3,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Cabrobó II",
+          "endereco": "Av. Cícero Freire do Nascimento, nº 58, esquina com a Rua 5, Alto Temperatura. Cabrobó, 56180-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Elza Pereira de Souza",
+          "endereco": "Avenida Júlio Pires da Silva nº 512, Bairro: Centro, Cabrobó. 56180-000",
+          "telefone": "(87) 99924-2179 / (87) 3875-1632",
+          "profissional": "Carmem Lúcia de Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Cachoeirinha",
+      "svg_id": "cachoeirinha",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 20673,
+      "area_km2": 179.26,
+      "hab_por_cozinha": 20673,
+      "cozinhas_por_100k": 4.84,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Herculina Matias de Almeida (Dona Kula)",
+          "endereco": "Rua Amazonas, 94 Vila São Sebastião  -  Cachoreinha ,  55380-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Caetés",
+      "svg_id": "caetes",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 30571,
+      "area_km2": 294.95,
+      "hab_por_cozinha": 15286,
+      "cozinhas_por_100k": 6.54,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Fernando Antônio dos Santos",
+          "endereco": "Povoado Ponto Alegre - Caetés, 55360-000",
+          "telefone": "(87) 99902-0085 / \n(87) 3783-1156",
+          "profissional": "Luiz Antônio da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Iasmim Vieira Pereira",
+          "endereco": "Rua Projetada, 5, Caetés, 55360-000",
+          "telefone": "(87) 9 9613-6031",
+          "profissional": "Fabricio da Silva Siqueira de Melo"
+        }
+      ]
+    },
+    {
+      "nome": "Calumbi",
+      "svg_id": "calumbi",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 5354,
+      "area_km2": 179.31,
+      "hab_por_cozinha": 2677,
+      "cozinhas_por_100k": 37.36,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Enedina Severina de Lima",
+          "endereco": "Rua 3, S/N, Sítio Roças Velhas, Calumbi, 56930-000",
+          "telefone": "(87) 98169-8888",
+          "profissional": "Lauane de Jesus Conceição Alves"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria do Socorro Melo Lima",
+          "endereco": "Rua João Agostinho de Lima,Bairro: Centro, Calumbi,  56930-000",
+          "telefone": "(87) 98869-7512",
+          "profissional": "Sandra Rejane de Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Calçado",
+      "svg_id": "calcado",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 11453,
+      "area_km2": 121.44,
+      "hab_por_cozinha": 5726,
+      "cozinhas_por_100k": 17.46,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Calçado II",
+          "endereco": "Rua Joaquim Pastor dos Santos, S/N, Bairro: Centro, 55375-000.",
+          "telefone": "(87) 98134-3514",
+          "profissional": "Maria Patrícia dos Santos Dutra Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Cicero Izidorio de Amorim",
+          "endereco": "Rua Vereador José João dos Santos nº 40, Bairro: Centro, 55375-000",
+          "telefone": "(87) 98134-3514",
+          "profissional": "Maria Patrícia dos Santos Dutra Oliveira"
+        }
+      ]
+    },
+    {
+      "nome": "Camaragibe",
+      "svg_id": "camaragibe",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 156112,
+      "area_km2": 51.32,
+      "hab_por_cozinha": 156112,
+      "cozinhas_por_100k": 0.64,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Flor do Camará",
+          "endereco": "Rua Treze de Maio S/N, Bairro:Timbí, Camaragibe , 54765-365",
+          "telefone": "(81) 98287-6761",
+          "profissional": "Diogo William da Silva de Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Camocim de São Félix",
+      "svg_id": "camocim_de_sao_felix",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 18018,
+      "area_km2": 72.01,
+      "hab_por_cozinha": 18018,
+      "cozinhas_por_100k": 5.55,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria Helena Paixão de Vasconcelos",
+          "endereco": "Via local 103, S/N, Loteamento Nossa Senhora do Carmo, Camocim de São Félix, 55665-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Camutanga",
+      "svg_id": "camutanga",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 7962,
+      "area_km2": 39.12,
+      "hab_por_cozinha": 2654,
+      "cozinhas_por_100k": 37.68,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Camutanga III",
+          "endereco": "Avenida Presidente Getúlio Vargas, nº 835, Bairro: Centro - Camutanga,  55930-000",
+          "telefone": "(81) 98573-2409",
+          "profissional": "José Carlos Alves de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Dona Zita Godoy",
+          "endereco": "Rua Rilzelia de Carvalho Chaves, n°520, Bairro: Centro, Camutanga,  55930-000",
+          "telefone": "(81) 98573-2409",
+          "profissional": "José Carlos Alves de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Severino Lopes da Silva",
+          "endereco": "Rua Antônio Bento Nogueira, n°358, Camutanga, Bairro: Santo Amaro (ou Alto Santa Terezinha), 55930-000.",
+          "telefone": "(81) 98573-2409",
+          "profissional": "José Carlos Alves de Oliveira"
+        }
+      ]
+    },
+    {
+      "nome": "Canhotinho",
+      "svg_id": "canhotinho",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 25103,
+      "area_km2": 422.83,
+      "hab_por_cozinha": 8368,
+      "cozinhas_por_100k": 11.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Geraldina Digna da Silva Cordeiro",
+          "endereco": "Rua do Comércio S/N, Bairro: Vila Tupy,  55420-000",
+          "telefone": "(87) 99922-8606 / (81) 99669 - 9730",
+          "profissional": "Yoná Patrícia Alves do Nascimento"
+        },
+        {
+          "nome": "Cozinha Comunitária: José de Deus Ferreira",
+          "endereco": "Rua Vereador Arlindo Francisco, nº 244, Bairro: Centro, Paquevira, Canhotinho 55.425-000",
+          "telefone": "(87) 9 9970-1435",
+          "profissional": "Jacione Costa da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes Sá Alves de Souza (Maria de Bateria)",
+          "endereco": "Rua Vieira Rabelo, Bairro: Centro, Canhotinho,  55420000",
+          "telefone": "(87) 99922-8606 / (81) 99669 - 9730",
+          "profissional": "Yoná Patrícia Alves do Nascimento"
+        }
+      ]
+    },
+    {
+      "nome": "Capoeiras",
+      "svg_id": "capoeiras",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 18854,
+      "area_km2": 337.11,
+      "hab_por_cozinha": 6285,
+      "cozinhas_por_100k": 15.91,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Capoeiras II",
+          "endereco": "Povoado Alegre, município de Capoeiras, 55365-000",
+          "telefone": "(81) 99995-7408",
+          "profissional": "José Felipe Alves Costa Teixeira"
+        },
+        {
+          "nome": "Cozinha Comunitária Josefa Domingos",
+          "endereco": "Sítio Imbé - Zona Rural de Capoeiras - PE, CEP: 55365-000",
+          "telefone": "(81) 99995-7408",
+          "profissional": "José Felipe Alves Costa Teixeira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maciana Alves Cesário",
+          "endereco": "Quadra D, 55,Bairro/Área: Loteamento Quatis (Vila Frei Damião), 55365-000",
+          "telefone": "(87) 9 9118-5327",
+          "profissional": "Katiana Rocha de Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Carnaubeira da Penha",
+      "svg_id": "carnaubeira_da_penha",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 12712,
+      "area_km2": 1004.25,
+      "hab_por_cozinha": 12712,
+      "cozinhas_por_100k": 7.87,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Ana de Cipriano Cota",
+          "endereco": "Rua Major Pedro Nunes, S/N, Centro, Carnaubeira da Penha, 56420-970",
+          "telefone": "(87) 98821-1147",
+          "profissional": "Amanda Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Carnaíba",
+      "svg_id": "carnaiba",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 19533,
+      "area_km2": 432.14,
+      "hab_por_cozinha": 9766,
+      "cozinhas_por_100k": 10.24,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Yolanda Pereira da Silva",
+          "endereco": "Rua do Comércio, antigo açougue público, distrito de Ibitiranga, Carnaíba, 56820-000.",
+          "telefone": "(98) 98153-7885",
+          "profissional": "Valderiza Lins de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: José Edson do Nascimento",
+          "endereco": "Rua da Chesf, S/N, Carnaíba, 56.820-000",
+          "telefone": "(87) 9904-0964",
+          "profissional": "Josilaine Maria de Araújo Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Carpina",
+      "svg_id": "carpina",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 83482,
+      "area_km2": 146.49,
+      "hab_por_cozinha": 83482,
+      "cozinhas_por_100k": 1.2,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Floresta dos Leões",
+          "endereco": "Rua Ernesto Pompilio, nº349,Bairro:Caja, Carpina, 55.816-440",
+          "telefone": "(81) 99589-0245",
+          "profissional": "Cássia Milena Cavalcanti De Santana"
+        }
+      ]
+    },
+    {
+      "nome": "Caruaru",
+      "svg_id": "caruaru",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 405408,
+      "area_km2": 919.07,
+      "hab_por_cozinha": 135136,
+      "cozinhas_por_100k": 0.74,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Vila Cipó",
+          "endereco": "Vila Cipó, zona rural de Caruaru, PE, 55008-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Novo Mundo",
+          "endereco": "Rua da Bondade, 36, Loteamento:Novo Mundo, Caruaru, 55042-785",
+          "telefone": "(61) 99819-5909",
+          "profissional": "Katiuska Lopes Dos Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Vila do Aeroporto",
+          "endereco": "Avenida Leão Dourado, nº 2403, Galpão 8, Bairro :Kennedy,  55036-000",
+          "telefone": "(81) 98152-3566",
+          "profissional": "Priscila Azevedo"
+        }
+      ]
+    },
+    {
+      "nome": "Casinhas",
+      "svg_id": "casinhas",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 13468,
+      "area_km2": 116.83,
+      "hab_por_cozinha": 3367,
+      "cozinhas_por_100k": 29.7,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Doroteia Severina da Conceição",
+          "endereco": "Sítio Fundão de Baixo, zona rural de Casinhas, 55755-000",
+          "telefone": "(83) 98143-1455",
+          "profissional": "Ana Cristina Aguiar dos Santos Queiroz"
+        },
+        {
+          "nome": "Cozinha Comunitária: Gilmar de Lima Silva (Sr° Gilmar)",
+          "endereco": "Sítio Catolé de Napoleão, S/N - Zona Rural, Casinhas, 55755-000",
+          "telefone": "(83) 98143-1455",
+          "profissional": "Ana Cristina Aguiar dos Santos Queiroz"
+        },
+        {
+          "nome": "Cozinha Comunitária: João Bernardo Xavier (Sr. Dão)",
+          "endereco": "Rodovia Severino Augusto de Miranda S/N, Casinhas, 55.755-000",
+          "telefone": "(83) 98143-1455",
+          "profissional": "Ana Cristina Aguiar dos Santos Queiroz"
+        },
+        {
+          "nome": "Cozinha Comunitária: Luzinete Oliveira Barbosa",
+          "endereco": "Sítio Montada de Baixo, s/n. Casinhas, 55755-000",
+          "telefone": "",
+          "profissional": "Ana Cristina Aguiar dos Santos Queiroz"
+        }
+      ]
+    },
+    {
+      "nome": "Catende",
+      "svg_id": "catende",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 33086,
+      "area_km2": 208.59,
+      "hab_por_cozinha": 11029,
+      "cozinhas_por_100k": 9.07,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Amara Inácia Velozo de Carvalho",
+          "endereco": "Rua Antônio Luiz, próximo ao posto de Saúde da Nova Laje Grande, 55400-000.",
+          "telefone": "(81) 98844-9036",
+          "profissional": "Edivania jose vicente dos santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Gilda Ferreira de França",
+          "endereco": "Rua Coletor José Feitosa, 03, Canaã, Catende, 55400-000.",
+          "telefone": "(81) 99909-3165",
+          "profissional": "Amanda Patrícia de Almeida Barros"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Dulce da Silva Ramos",
+          "endereco": "Rua Bela Aurora S/N, Catende , 55400-000",
+          "telefone": "(81) 99381-1445",
+          "profissional": "Charlene dos Santos Saturnino"
+        }
+      ]
+    },
+    {
+      "nome": "Cedro",
+      "svg_id": "cedro",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 10843,
+      "area_km2": 148.75,
+      "hab_por_cozinha": 10843,
+      "cozinhas_por_100k": 9.22,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes \nVieira Severo",
+          "endereco": "Av. Elisiário Cavalcante, 1556 - Bairro:Centro, Cedro, 56130-000",
+          "telefone": "(87) 99960-9480",
+          "profissional": "Mércia Bem Elias"
+        }
+      ]
+    },
+    {
+      "nome": "Chã Grande",
+      "svg_id": "cha_grande",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 21258,
+      "area_km2": 84.79,
+      "hab_por_cozinha": 10629,
+      "cozinhas_por_100k": 9.41,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Fernando Ferreira do Carmo",
+          "endereco": "Rua José Trajano Lopes S/N, Chã Grande, 55636-000",
+          "telefone": "(81) 99114-5625",
+          "profissional": "Aline Estefane dos Santos Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Severina Maura Lima Santos",
+          "endereco": "Rua do Vereador Roque Pereira,  nº1010, Bairro: Monsenhor João Inácio, 55636-000.",
+          "telefone": "(81) 99614-4609 / (81) 3537-1349",
+          "profissional": "Alexandra Maria Gomes da Fonseca"
+        }
+      ]
+    },
+    {
+      "nome": "Chã de Alegria",
+      "svg_id": "cha_de_alegria",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 13496,
+      "area_km2": 49.33,
+      "hab_por_cozinha": 6748,
+      "cozinhas_por_100k": 14.82,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria do Socorro Sales Barros Albuquerque",
+          "endereco": "Rua: Floriano Peixoto, Centro, Chã de Alegria, 55835-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Sabor na Mesa",
+          "endereco": "PE-40, Chã de Alegria, 55835-000",
+          "telefone": "(81) 98597-4187",
+          "profissional": "Fabiano José da conceição"
+        }
+      ]
+    },
+    {
+      "nome": "Condado",
+      "svg_id": "condado",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 25416,
+      "area_km2": 89.64,
+      "hab_por_cozinha": 8472,
+      "cozinhas_por_100k": 11.8,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Tereza Cecília Cunha Trindade",
+          "endereco": "Rua Vicente Borges, nº 74, Bairro: Centro, Condado, 55940-000",
+          "telefone": "(81) 998170051",
+          "profissional": "Brunna Raysa Borba Dias"
+        },
+        {
+          "nome": "Cozinha Comunitária: Eunice Marinho Andrade de Melo",
+          "endereco": "Av. 07 de setembro, 372, Bairro: Centro, Condado, 55940-000",
+          "telefone": "(81) 98156-3803",
+          "profissional": "Sirleide Sousa Da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes Cunha de Morais (Lourdes Balbino)",
+          "endereco": "Rua José Malheiros S/N, Pompéia, Condado , 17.589-002",
+          "telefone": "(81) 9815-6380",
+          "profissional": "Sirleide Sousa Da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Correntes",
+      "svg_id": "correntes",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 17670,
+      "area_km2": 317.79,
+      "hab_por_cozinha": 5890,
+      "cozinhas_por_100k": 16.98,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Sandra Gomes da Silva",
+          "endereco": "Loteamento Ronaldo Borges do Amaral (ao lado da unidade de saúde - UBS), Correntes, 55315-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Leobina Tenório de Albuquerque",
+          "endereco": "Rua Quintino Bocaiuva nº 319, Bairro: Centro, Correntes,  55.315-999",
+          "telefone": "(87) 9 8139-7233",
+          "profissional": "Maria Gabrielly Cardozo de Melo Soares"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Amélia Rodrigues de Andrade",
+          "endereco": "Rua Machado Dias, s/n. Rua do Clube, Poço Comprido,  55315-000",
+          "telefone": "(87) 98143-2801",
+          "profissional": "Francisco Eloi"
+        }
+      ]
+    },
+    {
+      "nome": "Cortês",
+      "svg_id": "cortes",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 10426,
+      "area_km2": 103.42,
+      "hab_por_cozinha": 5213,
+      "cozinhas_por_100k": 19.18,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Estelita Conceição da Silva",
+          "endereco": "R. Central, 25 - Agrovila Barra De Jangada, Cortês,  55525-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: José Arimatéia Silva de Melo",
+          "endereco": "Rua 10 de Março S/N, Bairro: Centro, Cortês, 55.525-000",
+          "telefone": "(81) 985776876",
+          "profissional": "Leticia Ventura"
+        }
+      ]
+    },
+    {
+      "nome": "Cumaru",
+      "svg_id": "cumaru",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 16215,
+      "area_km2": 291.43,
+      "hab_por_cozinha": 8108,
+      "cozinhas_por_100k": 12.33,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Cumaru",
+          "endereco": "R. José Cane, 58 - Ameixas, Cumaru , 55655-000",
+          "telefone": "(81) 98125-7491",
+          "profissional": "Júlio César"
+        },
+        {
+          "nome": "Cozinha Comunitária: Rosa Maria da Costa Santos da Silva",
+          "endereco": "R. João paulo barbosa, S/N, Distrito de ameixas, Cumaru,  55655-000",
+          "telefone": "(81) 98125-7491",
+          "profissional": "Júlio César"
+        }
+      ]
+    },
+    {
+      "nome": "Cupira",
+      "svg_id": "cupira",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 24343,
+      "area_km2": 95.15,
+      "hab_por_cozinha": 24343,
+      "cozinhas_por_100k": 4.11,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Cupira",
+          "endereco": "Rua Cláudio José da Silva nº 02, Cupira  (Praça da COHAB), 55.460-000",
+          "telefone": "(81) 99574-6321",
+          "profissional": "Bruna Jordana Alves de Almeida"
+        }
+      ]
+    },
+    {
+      "nome": "Custódia",
+      "svg_id": "custodia",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 39609,
+      "area_km2": 1382.06,
+      "hab_por_cozinha": 19804,
+      "cozinhas_por_100k": 5.05,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Sopão Zé do Povo",
+          "endereco": "Avenida Inocêncio Lima, 630, Bairro: Centro, 56640-970",
+          "telefone": "(87) 99641-5001",
+          "profissional": "Flávio Amaral Gisolfi"
+        },
+        {
+          "nome": "Cozinha Comunitária: Sopão Zé do Povo II",
+          "endereco": "Rua Samuel Carneiro de Farias, 342, COHAB, Custódia, 56640-970",
+          "telefone": "(87) 99622-5655",
+          "profissional": "Irany Leite de Magalhães Marinho"
+        }
+      ]
+    },
+    {
+      "nome": "Dormentes",
+      "svg_id": "dormentes",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 17850,
+      "area_km2": 1539.05,
+      "hab_por_cozinha": 17850,
+      "cozinhas_por_100k": 5.6,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Bartolomeu Teotônio de Macedo",
+          "endereco": "Rua Josefa Joana Ribeiro, 41, Josias Elpídio Rodrigues, Dormentes,  56355-000",
+          "telefone": "(87) 99636-9956 / (87) 3865-1819",
+          "profissional": "Joseane Damasceno de Assis Sousa"
+        }
+      ]
+    },
+    {
+      "nome": "Escada",
+      "svg_id": "escada",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 62174,
+      "area_km2": 342.16,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Exu",
+      "svg_id": "exu",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 33486,
+      "area_km2": 1336.79,
+      "hab_por_cozinha": 8372,
+      "cozinhas_por_100k": 11.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Mãe Santana",
+          "endereco": "Rua Chã Cutuba, Bairro Gonzagão.Exu, 56230-000",
+          "telefone": "(87) 98136-9984",
+          "profissional": "Alcimar da Silva Souza"
+        },
+        {
+          "nome": "Cozinha Comunitária: Doralice Alves de Sena",
+          "endereco": "Rua Tiradentes, 4 - Timorante, Exu, 56160-000",
+          "telefone": "(87) 98136-9984",
+          "profissional": "Alcimar da Silva Souza"
+        },
+        {
+          "nome": "Cozinha Comunitária: Eva Maria Monteiro",
+          "endereco": "Rua Barbara de Alencar s/n, Exu ,56230-000",
+          "telefone": "(88) 9 9910-4446",
+          "profissional": "Aline Kelly Pereira Pedroza"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes Bezerra Queiroz Peixoto",
+          "endereco": "Rua Três S/N, Exu, Bairro: Centro, 56.230-000",
+          "telefone": "(87) 98136-9984",
+          "profissional": "Alcimar da Silva Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Feira Nova",
+      "svg_id": "feira_nova",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 22222,
+      "area_km2": 107.73,
+      "hab_por_cozinha": 11111,
+      "cozinhas_por_100k": 9.0,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária do Povo",
+          "endereco": "Rua: José Ferreira da Silva, 01, Bairro: Centro, Feira Nova. 55.715-000",
+          "telefone": "(81) 99670-0821",
+          "profissional": "Camila Patriota"
+        },
+        {
+          "nome": "Cozinha Comunitária: Ivete José de Santana",
+          "endereco": "Rua 09, S/N, Loteamento Jabs Gonzaga, Feira Nova, 55.715-000",
+          "telefone": "(81) 99125-6892",
+          "profissional": "Mauricéia Batista dos Santos Gonzaga"
+        }
+      ]
+    },
+    {
+      "nome": "Fernando de Noronha",
+      "svg_id": "fernando_noronha",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "Distrito Estadual",
+      "eh_distrito_estadual": true,
+      "status": "sem_unidade",
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "populacao_2025": 3341,
+      "area_km2": 18.61,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Ferreiros",
+      "svg_id": "ferreiros",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 15955,
+      "area_km2": 92.52,
+      "hab_por_cozinha": 7978,
+      "cozinhas_por_100k": 12.54,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Natércia Olívia de Pontes Silva - Dona Ná",
+          "endereco": "Rua Delmiro Pedro Alves, nº 13, Bairro: Centro, Ferreiro, 55.715-000.",
+          "telefone": "(81) 99358-0149",
+          "profissional": "Maria José de Souto"
+        },
+        {
+          "nome": "Cozinha Comunitária: Compartilhando Sabor",
+          "endereco": "Rua Imaculada Conceição, nº 20, Bairro: Centro, Ferreiros, 55.880-000",
+          "telefone": "(81) 99358-0149",
+          "profissional": "Maria José de Souto"
+        }
+      ]
+    },
+    {
+      "nome": "Flores",
+      "svg_id": "flores",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 20776,
+      "area_km2": 995.56,
+      "hab_por_cozinha": 10388,
+      "cozinhas_por_100k": 9.63,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Flores II",
+          "endereco": "Rua Coronel Manoel Gomes, Distrito de Fátima, Floress, 56850-000",
+          "telefone": "(87) 99992-5332",
+          "profissional": "Aurislene Araújo"
+        },
+        {
+          "nome": "Cozinha Comunitária: Amélia Monteiro de Souza",
+          "endereco": "Rodovia PE - 320, Vila Nova, Flores,  56.850-000",
+          "telefone": "(87) 99612-7333",
+          "profissional": "Jéssyca Tamyres Pereira da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Floresta",
+      "svg_id": "floresta",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 31702,
+      "area_km2": 3637.25,
+      "hab_por_cozinha": 15851,
+      "cozinhas_por_100k": 6.31,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria Alves Pereira Lira Biró",
+          "endereco": "Rua Eudócia Sebastiana Gusmão - DNER, Floresta, 56850-000 (Prédio do antigo postinho de saúde)",
+          "telefone": "(87) 99920-0387 / (87) 3877-1701",
+          "profissional": "Janaina Correia Souza de Moura Maniçoba"
+        },
+        {
+          "nome": "Cozinha Comunitária: Alimenta Floresta (Maria José Monteiro de Souza)",
+          "endereco": "Avenida Manoel Alves de Carvalho, S/N, Bairro: Centro, Floresta - PE, CEP: 56.400-000",
+          "telefone": "(87) 9 9621-5442",
+          "profissional": "Marcelo Freire"
+        }
+      ]
+    },
+    {
+      "nome": "Frei Miguelinho",
+      "svg_id": "frei_miguelino",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 14055,
+      "area_km2": 213.74,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Gameleira",
+      "svg_id": "gameleira",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 1,
+      "populacao_2025": 17583,
+      "area_km2": 257.78,
+      "hab_por_cozinha": 5861,
+      "cozinhas_por_100k": 17.06,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Inalda Paulino de Barros",
+          "endereco": "Avenida Luiz Rodolfo S/N, Bairro: Centro, Gameleira , 55.530-000",
+          "telefone": "(81) 99517-2699",
+          "profissional": "Marileide Alves Da Silva Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Lindete França Rocha (In Memoriam)",
+          "endereco": "Rua Mendes S/N, Bairro: Centro, Gameleira - PE, CEP: 55.530-000 (próximo a secretaria de saúde.)",
+          "telefone": "(81) 97103-1305",
+          "profissional": "Elivelton de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Nadir de Barros e Silva (In Memoriam)",
+          "endereco": "Santa Luzia, às margens da PE-73, 55530-000, Gameleira , 55.530-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Garanhuns",
+      "svg_id": "garanhuns",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 151803,
+      "area_km2": 458.96,
+      "hab_por_cozinha": 75902,
+      "cozinhas_por_100k": 1.32,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Pr. Eudes Ferreira de Oliveira",
+          "endereco": "Avenida Duque de Caxias, nº 175 A, Heliópolis, Garanhus , 55.299-437",
+          "telefone": "(87) 99988-0155",
+          "profissional": "Solange de Almeida Andrade"
+        },
+        {
+          "nome": "Cozinha Comunitária: Vereador Pedro Leite Cavalcanti",
+          "endereco": "Bairro Dom Helder Câmara (Cohab 3), Rua Radialista Flauberto Elias, 55293-000",
+          "telefone": "(87) 99161-6871 / (87) 3762-6567",
+          "profissional": "Maria Gorete Costa Ferro"
+        }
+      ]
+    },
+    {
+      "nome": "Glória do Goitá",
+      "svg_id": "gloria_do_goita",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 30420,
+      "area_km2": 234.49,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Goiana",
+      "svg_id": "goiana",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 85497,
+      "area_km2": 445.4,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Granito",
+      "svg_id": "granito",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 7217,
+      "area_km2": 521.69,
+      "hab_por_cozinha": 2406,
+      "cozinhas_por_100k": 41.57,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Antônia Maria Lírio (Tonha Preta)",
+          "endereco": "Distrito de Rancharia, Granito,  56234-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Esmeralda do Nascimento (Dona Relva)",
+          "endereco": "Vila Bela Vista, Granito, 56234-000",
+          "telefone": "(87) 99962-1294",
+          "profissional": "Alda Priscila Alves da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Mãe Maria",
+          "endereco": "Avenida José Saraiva Xavier, S/N, Centro, Granito, 56160-000",
+          "telefone": "(88) 98158-8940",
+          "profissional": "Eloiza Peixoto"
+        }
+      ]
+    },
+    {
+      "nome": "Gravatá",
+      "svg_id": "gravata",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 92429,
+      "area_km2": 507.36,
+      "hab_por_cozinha": 46214,
+      "cozinhas_por_100k": 2.16,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Gravatá",
+          "endereco": "Avenida Agenor Peixoto S/N, Riacho do Mel, Gravatá ,  55645-120",
+          "telefone": "(81) 98363-6342 / (81) 3299-1899/2013",
+          "profissional": "Maria Gorete"
+        },
+        {
+          "nome": "Cozinha Comunitária de Gravatá II",
+          "endereco": "Rua Professora Elizabete Chaves, 29, Bairro: Alpes Suiços, Gravata, :55645-000",
+          "telefone": "(81) 98363-6342 /",
+          "profissional": "Maria Gorete"
+        }
+      ]
+    },
+    {
+      "nome": "Iati",
+      "svg_id": "iati",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 17570,
+      "area_km2": 635.14,
+      "hab_por_cozinha": 8785,
+      "cozinhas_por_100k": 11.38,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Iati II",
+          "endereco": "Avenida Sete de Setembro S/N, Iati , 55.345-000",
+          "telefone": "(87) 98160-5650",
+          "profissional": "Elder Tenório Souto de Souza"
+        },
+        {
+          "nome": "Cozinha Comunitária Luzinete Feitosa da Costa",
+          "endereco": "Av. Bela Vista, S/N , 55345-971 Iati",
+          "telefone": "(87) 98160-5650",
+          "profissional": "Elder Tenório Souto de Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Ibimirim",
+      "svg_id": "ibimirim",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 28825,
+      "area_km2": 1929.34,
+      "hab_por_cozinha": 9608,
+      "cozinhas_por_100k": 10.41,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Dona Chica",
+          "endereco": "Rua Alexandre Emerêncio, S/N, Bairro: Boa Vista, Ibimirim, 56.580-000",
+          "telefone": "(87) 98878-8802",
+          "profissional": "Ana Carla Pereira da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Dona Tidinha",
+          "endereco": "Rua Santa Isabel, 416, Bairro: Centro, Ibimirim, 56.580-000",
+          "telefone": "87 9 9604-3988",
+          "profissional": "Jannine Gomes Oliveira"
+        },
+        {
+          "nome": "COzinha Comunitária: Ibimirim III",
+          "endereco": "R. José Rafael de Freitas, nº293 -Bairro: Lajes, Ibimirim ,  56580-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Ibirajuba",
+      "svg_id": "ibirajuba",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 7334,
+      "area_km2": 189.6,
+      "hab_por_cozinha": 3667,
+      "cozinhas_por_100k": 27.27,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria Anaiza Lins Rodrigues (Tota)",
+          "endereco": "R. Jose Pedro da Silva, 11 - Vila do Alto de São Francisco, Ibirajuba,  55390-000",
+          "telefone": "(81) 99567-7520",
+          "profissional": "Andrea Patricio Justino de Freitas"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Deolinda da Silva",
+          "endereco": "Rua 26 de março nº 59, Mutirão, Ibirajuba ,55390-000",
+          "telefone": "(87) 98123-4560",
+          "profissional": "Malba Juliete da Silva Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Igarassu",
+      "svg_id": "igarassu",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 123017,
+      "area_km2": 306.88,
+      "hab_por_cozinha": 61508,
+      "cozinhas_por_100k": 1.63,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Luzinete Doralice de Amorim",
+          "endereco": "R. Luciana Paiva de Souza, S/N - Cruz de Rebouças, Igarass, 53635-170",
+          "telefone": "(81) 99131-1996",
+          "profissional": "Rosângela Maria de Abreu Lira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Mirandolina das Graças de Santana",
+          "endereco": "R. Santina Gomes de Andrade nº 358-454, Centro, Igarassu, 53.610-272",
+          "telefone": "(81) 99458-0927",
+          "profissional": "Rilma Pires Ferreira"
+        }
+      ]
+    },
+    {
+      "nome": "Iguaracy",
+      "svg_id": "iguaracy",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "sem_unidade",
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "populacao_2025": 11347,
+      "area_km2": 836.05,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Ilha de Itamaracá",
+      "svg_id": "itamaraca",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 25658,
+      "area_km2": 66.15,
+      "hab_por_cozinha": 25658,
+      "cozinhas_por_100k": 3.9,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Anjinha do Coco",
+          "endereco": "Av. João Pessoa Guerra, 515 - Baixa Verde, Ilha de Itamaracá, 53900-000",
+          "telefone": "(81) 99904-3665\n(81) 35443020",
+          "profissional": "Rubia Chagas Galvão"
+        }
+      ]
+    },
+    {
+      "nome": "Inajá",
+      "svg_id": "inaja",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 27758,
+      "area_km2": 1240.96,
+      "hab_por_cozinha": 13879,
+      "cozinhas_por_100k": 7.21,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Inajá",
+          "endereco": "Rua Valderedo Flor de Moraes, S/N, Inajá/PE, 56.560-000",
+          "telefone": "(87) 99629-1437",
+          "profissional": "Ana Kariny Araújo Rodrigues Cabral"
+        },
+        {
+          "nome": "Cozinha Comunitária: Felicidade",
+          "endereco": "Rua João Ferreira de Brito, nº 50, Bairro:Felicidade, 56560-000",
+          "telefone": "(87) 99629-1437",
+          "profissional": "Ana Kariny Araújo Rodrigues Cabral"
+        }
+      ]
+    },
+    {
+      "nome": "Ingazeira",
+      "svg_id": "ingazeira",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 4975,
+      "area_km2": 243.86,
+      "hab_por_cozinha": 2488,
+      "cozinhas_por_100k": 40.2,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Ingazeira",
+          "endereco": "Rua do Comércio, s/n, Bairro: Centro, Ingazeria, 56.830-000 (ao lado do CAE)",
+          "telefone": "(87) 99604-6596",
+          "profissional": "Tamires Elida Nobre da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Santa Rosa",
+          "endereco": "Ingazeira R. do Comercio, S/N - Bairro: Santa Rosa, Ingazeira, 56830-000",
+          "telefone": "(87) 99604-6596",
+          "profissional": "Tamires Elida Nobre da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Ipojuca",
+      "svg_id": "ipojuca",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 106539,
+      "area_km2": 521.8,
+      "hab_por_cozinha": 106539,
+      "cozinhas_por_100k": 0.94,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria José Lins",
+          "endereco": "Rua do Socó nº 691, Porto de Galinhas, 55594-762",
+          "telefone": "(81) 99162-0661",
+          "profissional": "Helena Patrícia Costa Alves"
+        }
+      ]
+    },
+    {
+      "nome": "Ipubi",
+      "svg_id": "ipubi",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 30720,
+      "area_km2": 693.91,
+      "hab_por_cozinha": 10240,
+      "cozinhas_por_100k": 9.77,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria Eunice Cassimiro Miranda (Dona Nice)",
+          "endereco": "Bairro Jardim Rocha, Ipubi , 56260-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Francisca Damacena Pereira (Tica de Antonio de Edézio",
+          "endereco": "Av. Maria Cândido, Serrolândia, Ipubi, 56260-000",
+          "telefone": "(87) 99992-6185",
+          "profissional": "Maria Ivonilde Barbosa Magalhães"
+        },
+        {
+          "nome": "Cozinha Comunitária: Izabel Raimunda da Silva (Dona Bela)",
+          "endereco": "Praça Agamenon Magalhães S/N, Ipubi , 56260-000",
+          "telefone": "(87) 99992-6185",
+          "profissional": "Maria Ivonilde Barbosa Magalhães"
+        }
+      ]
+    },
+    {
+      "nome": "Itacuruba",
+      "svg_id": "itacuruba",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 4491,
+      "area_km2": 436.53,
+      "hab_por_cozinha": 4491,
+      "cozinhas_por_100k": 22.27,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Francelina Maria Freire",
+          "endereco": "Rua Aureliano Soares S/N, Bairro:Centro, Itacuruba, 56430-000",
+          "telefone": "(87) 99809-3621",
+          "profissional": "Karla Lira"
+        }
+      ]
+    },
+    {
+      "nome": "Itambé",
+      "svg_id": "itambe",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 36652,
+      "area_km2": 304.01,
+      "hab_por_cozinha": 12217,
+      "cozinhas_por_100k": 8.19,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Itambé II",
+          "endereco": "R. do Rosário, nº44 - Bairro:Caricé, Itambé, 55920-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Filhos de Itambé",
+          "endereco": "Rua Senador Paulo Guerra, nº121, Itambé,  55.920-000",
+          "telefone": "(81) 99371-0907",
+          "profissional": "Aldenize Silva da Costa"
+        },
+        {
+          "nome": "Cozinha Comunitária: Josefa Maria Coutinho Lopes",
+          "endereco": "Rua Goiana, S/N, Distrito de Quebec - Itambé, 55920-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Itapetim",
+      "svg_id": "itapetim",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 14236,
+      "area_km2": 411.88,
+      "hab_por_cozinha": 7118,
+      "cozinhas_por_100k": 14.05,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Ivaneide Nunes da Costa (Dona Ivani)",
+          "endereco": "Rua 29 de Junho, Centro, Itapetim, 56.720-000",
+          "telefone": "(87) 99645-3863",
+          "profissional": "Tamiris Santos Maranhão"
+        },
+        {
+          "nome": "Cozinha Comunitária: Oziro Amancio de Oliveira",
+          "endereco": "Rua Augencio Leite, S/N, Zé Lopão,  56.720-000",
+          "telefone": "(87) 99645-3863",
+          "profissional": "Tamiris Santos Maranhão"
+        }
+      ]
+    },
+    {
+      "nome": "Itapissuma",
+      "svg_id": "itapissuma",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 29669,
+      "area_km2": 73.97,
+      "hab_por_cozinha": 29669,
+      "cozinhas_por_100k": 3.37,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Mesa Farta Josefa Maria da Conceição",
+          "endereco": "Rua Olho d'Água nº 312, Bairro: Conceição, Itapissuma , 53700-000",
+          "telefone": "(81) 98846-0638",
+          "profissional": "Rayane Kelly da Encarnação"
+        }
+      ]
+    },
+    {
+      "nome": "Itaquitinga",
+      "svg_id": "itaquitinga",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 17142,
+      "area_km2": 162.74,
+      "hab_por_cozinha": 8571,
+      "cozinhas_por_100k": 11.67,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Profa. Normancy Rodrigues Ferreira de França",
+          "endereco": "Rua da Castanhola S/N, Bairro: Chã de Fogo, Itaquitinga,  55.950-000",
+          "telefone": "(81) 9 7329-1826",
+          "profissional": "Lourdes Mirelly de Andrade Araújo"
+        },
+        {
+          "nome": "Cozinha Comunitária: Themis Francisco de Souza",
+          "endereco": "Rua Teófilo Frederico do Rego, s/n, Distriro: Chã de Sapé,  56260-000",
+          "telefone": "(81) 9 9183-7438",
+          "profissional": "Wanessa"
+        }
+      ]
+    },
+    {
+      "nome": "Itaíba",
+      "svg_id": "itaiba",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 33995,
+      "area_km2": 1034.04,
+      "hab_por_cozinha": 8499,
+      "cozinhas_por_100k": 11.77,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Itaíba IV",
+          "endereco": "Loteamento Flávio Fernandes, Itaíba. 56550-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Itaíba III",
+          "endereco": "Povoado Jirau, Itaíba,  56550-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Itaíba Sem Fome",
+          "endereco": "R. Águas Belas, S/N - Bairro:Centro, Itaíba - PE, 56550-000",
+          "telefone": "(87) 98102-0634 /",
+          "profissional": "Arnon Vieira Ramos Leite"
+        },
+        {
+          "nome": "Cozinha Comunitária: Nossa Senhora de Assunção",
+          "endereco": "Distrito de Negras, Itaiíba-PE 56550-000",
+          "telefone": "(87) 98102-0634 /",
+          "profissional": "Arnon Vieira Ramos Leite"
+        }
+      ]
+    },
+    {
+      "nome": "Jaboatão dos Guararapes",
+      "svg_id": "jaboatao_dos_guararapes",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 684293,
+      "area_km2": 258.72,
+      "hab_por_cozinha": 342146,
+      "cozinhas_por_100k": 0.29,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Lígia Veloso",
+          "endereco": "Rua Alberto Barreto, nº 74, Jaboatão Centro, Jaboatão dos Guararapes. 54110080",
+          "telefone": "(81) 9678-0138",
+          "profissional": "Mileane"
+        },
+        {
+          "nome": "Cozinha Comunitária: Reginaldo Xavier de Assis",
+          "endereco": "Av. Chapada do Araripe, 92 - Dois Carneiros, Jaboatão dos Guararapes - PE, 54280-820",
+          "telefone": "(81) 9678-0138",
+          "profissional": "Mileane"
+        }
+      ]
+    },
+    {
+      "nome": "Jaqueira",
+      "svg_id": "jaqueira",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 10440,
+      "area_km2": 87.21,
+      "hab_por_cozinha": 10440,
+      "cozinhas_por_100k": 9.58,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Benedita Maria Bandeira de Melo",
+          "endereco": "Rua Henrique Rêgo Barros n° 70, Jaqueira,  55.409-000",
+          "telefone": "(81) 98994-7210",
+          "profissional": "Josicleide Alves de Santana"
+        }
+      ]
+    },
+    {
+      "nome": "Jataúba",
+      "svg_id": "jatauba",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 16328,
+      "area_km2": 714.6,
+      "hab_por_cozinha": 16328,
+      "cozinhas_por_100k": 6.12,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Tia Quitéria Abgail",
+          "endereco": "Rua josé Pereira de Araujo nº 00, Bairo: Boa Vista, Jataúba,  55.180-000",
+          "telefone": "(81) 98113-2370",
+          "profissional": "Luziana Siqueira de Queiroz Falcão"
+        }
+      ]
+    },
+    {
+      "nome": "Jatobá",
+      "svg_id": "jatoba",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14477,
+      "area_km2": 277.86,
+      "hab_por_cozinha": 7238,
+      "cozinhas_por_100k": 13.82,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Dona Naninha",
+          "endereco": "Rua Limoeiro nº 70, Jatoba , 56470-000",
+          "telefone": "(87) 9 8152-2155",
+          "profissional": "Clebiana Maria da Silva Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Raízes Indígenas",
+          "endereco": "Aldeia do Caldeirão, Jatobá,  56470-000",
+          "telefone": "(87) 9 8152-2155",
+          "profissional": "Clebiana Maria da Silva Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Joaquim Nabuco",
+      "svg_id": "joaquim_nabuco",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 13416,
+      "area_km2": 122.61,
+      "hab_por_cozinha": 13416,
+      "cozinhas_por_100k": 7.45,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Sueli Maria dos Santos",
+          "endereco": "Rua Coronel Austrícineo, s/n, Bairro:Centro, Joaquim Nabuco,  55535-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "João Alfredo",
+      "svg_id": "joao_alfredo",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 28842,
+      "area_km2": 134.15,
+      "hab_por_cozinha": 9614,
+      "cozinhas_por_100k": 10.4,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Rosa Severina da Silva (Rosa de Biu Alfredo)",
+          "endereco": "Sítio Lagoa Funda, zona rural de João Alfredo, 55720-000",
+          "telefone": "(81) 3648-1156 /",
+          "profissional": "Fellype Augusto Chaves Martins"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Lucinda de Lima (Dona Maria de Manso).",
+          "endereco": "Rua Jóse Herculano Soares S/N, João Alfredo, 55720-000",
+          "telefone": "(81) 99504-7203",
+          "profissional": "Sherlaine Angelo de Lima"
+        },
+        {
+          "nome": "Cozinha Comunitáńa: Perpétua Francelina Barbosa",
+          "endereco": "Av. Presidente Kennedy, Centro, João Alfredo, 55720-000",
+          "telefone": "(81) 3648-1156 /",
+          "profissional": "Fellype Augusto Chaves Martins"
+        }
+      ]
+    },
+    {
+      "nome": "Jucati",
+      "svg_id": "jucati",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 12023,
+      "area_km2": 120.17,
+      "hab_por_cozinha": 6012,
+      "cozinhas_por_100k": 16.63,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária- Maria Rubenita Lopes",
+          "endereco": "Na Rua Otacílio Cordeiro da Silva - Vila Neves. Jucati, 55398-000",
+          "telefone": "(87) 99998-1540",
+          "profissional": "Rosa Cristiana Eloy Peixoto"
+        },
+        {
+          "nome": "Cozinha Comunitária: José Elenilson da Silva",
+          "endereco": "Rua Bairro Novo nº 79, Centro, Jucati-PE, CEP: 55.398-000",
+          "telefone": "(87) 99998-1540",
+          "profissional": "Rosa Cristiana Eloy Peixoto"
+        }
+      ]
+    },
+    {
+      "nome": "Jupi",
+      "svg_id": "jupi",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 16022,
+      "area_km2": 104.83,
+      "hab_por_cozinha": 8011,
+      "cozinhas_por_100k": 12.48,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Jupi",
+          "endereco": "Rua Nova Projetada, S/N, Alto dos Santos, Jupi,  55395-000",
+          "telefone": "(87) 99826-3139",
+          "profissional": "Fabiana Quintino de Araújo Patriota"
+        },
+        {
+          "nome": "Cozinha Comunitária Rosileide Vilela da Silva (Dona Lêla).",
+          "endereco": "Rua Antônio Vieira de Melo, Jupi , 55395-000.",
+          "telefone": "(87) 99826-3139",
+          "profissional": "Fabiana Quintino de Araújo Patriota"
+        }
+      ]
+    },
+    {
+      "nome": "Jurema",
+      "svg_id": "jurema",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14002,
+      "area_km2": 148.25,
+      "hab_por_cozinha": 7001,
+      "cozinhas_por_100k": 14.28,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria José de Torres (Mazé)",
+          "endereco": "Av. Agamenon Magalhães, 8 - Bairro: Centro, Jurema, 55480-000",
+          "telefone": "(87) 98131-6262",
+          "profissional": "Regina Célia Guilherme Sobral de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Zélia de Barros (Vó Zélia)",
+          "endereco": "Rua do Trevo S/N, Bairro:Centro ,Jurema ,55480-000",
+          "telefone": "(81) 98859-3693",
+          "profissional": "Maria do Carmo da Gama"
+        }
+      ]
+    },
+    {
+      "nome": "Lagoa Grande",
+      "svg_id": "lagoa_grande",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 24951,
+      "area_km2": 1850.07,
+      "hab_por_cozinha": 12476,
+      "cozinhas_por_100k": 8.02,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Lagoa Grande I",
+          "endereco": "Avenida Governador Miguel Arraes de Alencar S/N, Lagoa Grande. 56395-000",
+          "telefone": "(87) 99809-4882",
+          "profissional": "Maria Eliene Neri de Santana Martins"
+        },
+        {
+          "nome": "Cozinha Comunitária de Vermelhos",
+          "endereco": "Distrito de Vermelhos, Lagoa Grande, 56395-000",
+          "telefone": "(87) 99809-4882",
+          "profissional": "Maria Eliene Neri de Santana Martins"
+        }
+      ]
+    },
+    {
+      "nome": "Lagoa de Itaenga",
+      "svg_id": "lagoa_de_itaenga",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 19863,
+      "area_km2": 57.3,
+      "hab_por_cozinha": 6621,
+      "cozinhas_por_100k": 15.1,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Lagoa de Itaenga II",
+          "endereco": "Sítio Quatis, Lagoa do Itaenga - 55840-000",
+          "telefone": "(81) 99809-6820",
+          "profissional": "Eliza Siqueira"
+        },
+        {
+          "nome": "Cozinha Comunitária Lagoa de Itaenga I",
+          "endereco": "Rua Joaquim Paulino de Oliveira, 37, Salina, Lagoa do Itaenga, 55840-000",
+          "telefone": "(81) 9 9521-3275",
+          "profissional": "Edmilson Sebastião Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Lagoa de Itaenga III",
+          "endereco": "Rua José Candido da Silva, nº42, Bairro:Centro - Lagoa de Itaenga, 55840-000",
+          "telefone": "(81) 99809-6820",
+          "profissional": "Eliza Siqueira"
+        }
+      ]
+    },
+    {
+      "nome": "Lagoa do Carro",
+      "svg_id": "lagoa_do_carro",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 18804,
+      "area_km2": 69.24,
+      "hab_por_cozinha": 6268,
+      "cozinhas_por_100k": 15.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Lagoa do Carro II",
+          "endereco": "Vila Luiz Otávio 75, Lagoa do Carro, 55820-000",
+          "telefone": "(81) 9 9430-3384",
+          "profissional": "Jisele Brasil da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária José Fernando Lobo",
+          "endereco": "Rua treze nº 245 /, Lagoa do Carro, 55820-000",
+          "telefone": "(81) 9 9430-3385",
+          "profissional": "Jisele Brasil da Silva"
+        },
+        {
+          "nome": "Cozinha Comunutária de Lagoa do Carro I",
+          "endereco": "Agrovila barragem, s/n, zona rural, Lagoa do Carro, 55820-000",
+          "telefone": "(81) 9 9430-3385",
+          "profissional": "Jisele Brasil da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Lagoa do Ouro",
+      "svg_id": "lagoa_do_ouro",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 12367,
+      "area_km2": 200.0,
+      "hab_por_cozinha": 6184,
+      "cozinhas_por_100k": 16.17,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Lagoa do Ouro I",
+          "endereco": "Rua João Ribeiro de Lima, nº 118, Cohab II, Lagoa do Ouro - PE, CEP: 55.320-000",
+          "telefone": "(87) 99911-7898",
+          "profissional": "Maria Vilma Simão Ribeiro"
+        },
+        {
+          "nome": "Cozinha Comunitária: Vereador Antonio Rodrigues da Silva Araújo",
+          "endereco": "Praça  Pedro de Barros, nº52  (Distrito de Igapó ), 55322-000.",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Lagoa dos Gatos",
+      "svg_id": "lagoa_dos_gatos",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14333,
+      "area_km2": 224.95,
+      "hab_por_cozinha": 7166,
+      "cozinhas_por_100k": 13.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Bem Servidos",
+          "endereco": "Avenida Professor Deoclécio Ferreira de Araujo nº 83, Lagoa dos Gatos, 55.450-000",
+          "telefone": "81982634238,0",
+          "profissional": "José Roberto da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: José Fernandes de Albuquerque",
+          "endereco": "Rua Capitão Julio Lira, nº 50,Bairro: Centro, Lagoa dos Gatos, 55450-000",
+          "telefone": "81982078610,0",
+          "profissional": "Maria Eloisa de Assunção Amorim"
+        }
+      ]
+    },
+    {
+      "nome": "Lajedo",
+      "svg_id": "lajedo",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 41960,
+      "area_km2": 189.1,
+      "hab_por_cozinha": 20980,
+      "cozinhas_por_100k": 4.77,
+      "cozinhas": [
+        {
+          "nome": "Cozinha comunitária: Lajedo II",
+          "endereco": "Praça Cecília Vilaça, Bairro do Socorro - Lajedo ,  55385-000.",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria das Neves da Silva",
+          "endereco": "Rua José Simões da Silva, Cohab, Lajedo. 55385-000.",
+          "telefone": "(87) 9812-2119",
+          "profissional": "Cleidenice Souza Leite"
+        }
+      ]
+    },
+    {
+      "nome": "Limoeiro",
+      "svg_id": "limoeiro",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 59236,
+      "area_km2": 273.73,
+      "hab_por_cozinha": 29618,
+      "cozinhas_por_100k": 3.38,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Limoeiro",
+          "endereco": "Rua da Grama, nº26, Bairro: linha, Limoeiro, 55702-193",
+          "telefone": "(81) 99975-3377",
+          "profissional": "Flávia Maria Melo Silva de Andrade Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária Ivanildo Firmino de Oliveira",
+          "endereco": "Ruas Otacílio Fernandes de Lima, Bairro: Santo Antônio, Limoeiro, 55702-193",
+          "telefone": "(81) 99975-3377",
+          "profissional": "Flávia Maria Melo Silva de Andrade Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Macaparana",
+      "svg_id": "macaparana",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 24642,
+      "area_km2": 108.05,
+      "hab_por_cozinha": 12321,
+      "cozinhas_por_100k": 8.12,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Lourdes Soares",
+          "endereco": "Rua Joao Pessoa nº 61, Macaparana, 55.865-000",
+          "telefone": "(81) 99448-4107",
+          "profissional": "Noedja Gomes de Melo"
+        },
+        {
+          "nome": "Cozinha Comunitária: Zefa Sérgio",
+          "endereco": "Rua Antônio Jorge Guerra, nº94, Distrito de Pirauá, Macaparana, 55865-000",
+          "telefone": "(81) 99470-5710",
+          "profissional": "Alayde Muniz Dias Neta"
+        }
+      ]
+    },
+    {
+      "nome": "Machados",
+      "svg_id": "machados",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 11387,
+      "area_km2": 58.32,
+      "hab_por_cozinha": 5694,
+      "cozinhas_por_100k": 17.56,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Etelvina Pimentel Nunes",
+          "endereco": "Av.Prefeito Evandro Cavalcante Marques, N 000199 -A - laranjeiras",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Barbosa de França - Dona Nicinha",
+          "endereco": "Sâo Vicente de Paula nº 379, Centro, Machados, 55.740-000",
+          "telefone": "(81) 99692-7237 / (81) 3649-1458",
+          "profissional": "Maciela Borges de Souza"
+        }
+      ]
+    },
+    {
+      "nome": "Manari",
+      "svg_id": "manari",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 27046,
+      "area_km2": 386.57,
+      "hab_por_cozinha": 13523,
+      "cozinhas_por_100k": 7.39,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Edite Maria Dionízio",
+          "endereco": "Povoado Cercadinho - Praça, Tv Santa Luzia, S/N, Manari, 56565-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Mariana",
+          "endereco": "R. Dom Pedro II, S/N - Centro, Manari,  56565-000",
+          "telefone": "(87) 99810-0537",
+          "profissional": "Márcia Marina Alves da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Maraial",
+      "svg_id": "maraial",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 9322,
+      "area_km2": 199.87,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Mirandiba",
+      "svg_id": "mirandiba",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 14605,
+      "area_km2": 821.68,
+      "hab_por_cozinha": 14605,
+      "cozinhas_por_100k": 6.85,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria do Socorro Lima e Sá",
+          "endereco": "Rua José Torres da Silva Araquan S/N, Mirandiba , 56980-000",
+          "telefone": "(87) 99815-9165",
+          "profissional": "Maria Daiane Pereira dos Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Moreilândia",
+      "svg_id": "moreilandia",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 10839,
+      "area_km2": 404.29,
+      "hab_por_cozinha": 5420,
+      "cozinhas_por_100k": 18.45,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária II: Francisca Oliveira de Morais",
+          "endereco": "Rua Luiz Gonzaga S/N, Distrito de Caririmirim, Moreilândia, 56150-000",
+          "telefone": "(87) 99963-0256",
+          "profissional": "Cícera Erbenha Sampaio Teixeira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Tereza de Jesus Cordeiro",
+          "endereco": "R. Sao Jose - Bairro: Centro, Moreilândia, 56150-000",
+          "telefone": "(87) 99963-0256",
+          "profissional": "Cícera Erbenha Sampaio Teixeira"
+        }
+      ]
+    },
+    {
+      "nome": "Moreno",
+      "svg_id": "moreno",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 57654,
+      "area_km2": 194.2,
+      "hab_por_cozinha": 57654,
+      "cozinhas_por_100k": 1.73,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Moreno",
+          "endereco": "Avenida Tenente Cleto Campelo, nº 3403, Bairro:Centro, Moreno, 54800-000",
+          "telefone": "(81) 99378-6621",
+          "profissional": "Ciro Reis de Freitas"
+        }
+      ]
+    },
+    {
+      "nome": "Nazaré da Mata",
+      "svg_id": "nazare_da_mata",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 32187,
+      "area_km2": 130.57,
+      "hab_por_cozinha": 8047,
+      "cozinhas_por_100k": 12.43,
+      "cozinhas": [
+        {
+          "nome": "Cozinha comunitária Antônia Barbosa da Silva (Tonha do Bar)",
+          "endereco": "Rua Feliciano de Moraes Câmara, nº 84, Juá - Nazaré da Mata, 55800-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária Maria José dos Prazeres (Maria de Biata)",
+          "endereco": "Rua odilon estevan da paz, nº691, Bairro: Sertãozinho, 55800-000",
+          "telefone": "(81) 99872-3330",
+          "profissional": "Ana Cláudia de Araújo Albuquerque"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria do Carmo de Andrade Lima Vasconcelos",
+          "endereco": "Av. Mauro Mota, 237 - Estação, Nazaré da Mata, 55800-000",
+          "telefone": "(81) 99872-3330",
+          "profissional": "Ana Cláudia de Araújo Albuquerque"
+        },
+        {
+          "nome": "Cozinha Comunitária: Nalzira Alves da Silva",
+          "endereco": "Rua Principal, 26, Loteamento Cinco Corações, Nazaré da Mata, 55800-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Olinda",
+      "svg_id": "olinda",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 364717,
+      "area_km2": 41.3,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Orobó",
+      "svg_id": "orobo",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 22412,
+      "area_km2": 138.36,
+      "hab_por_cozinha": 11206,
+      "cozinhas_por_100k": 8.92,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria Francisca da Silva",
+          "endereco": "Rua 04 de Outubro S/N, Bairro: Centro, Orobó ,55745-000",
+          "telefone": "(81)99672-0811",
+          "profissional": "Denise Maria da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Severina Gomes da Silva",
+          "endereco": "R. João Pessoa S/N, Bairro: Chã de Rocha, Orobó, 55745000",
+          "telefone": "(81) 99590-3896",
+          "profissional": "Breno Barbosa de Aguiar"
+        }
+      ]
+    },
+    {
+      "nome": "Orocó",
+      "svg_id": "oroco",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14129,
+      "area_km2": 554.76,
+      "hab_por_cozinha": 7064,
+      "cozinhas_por_100k": 14.16,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Marliete Maria de Souza",
+          "endereco": "Projeto Brígida, Agrovila nº04, Orocó,  56170-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Alice Agra de Barros",
+          "endereco": "Avenida Prefeito Ulisses de Novaes Bione, S/N, Bairro:Centro, Orocó, 56170-000",
+          "telefone": "(87) 99968-6267",
+          "profissional": "Poliana Maria Dos Santos Torres"
+        }
+      ]
+    },
+    {
+      "nome": "Ouricuri",
+      "svg_id": "ouricuri",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 68489,
+      "area_km2": 2381.57,
+      "hab_por_cozinha": 22830,
+      "cozinhas_por_100k": 4.38,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Ouricuri II",
+          "endereco": "R. Palmeira, 637 - Vila da Cohab, Ouricuri, 56200-000",
+          "telefone": "(87) 99631-0601",
+          "profissional": "Maria Anielle Soares Ramos Coelho"
+        },
+        {
+          "nome": "Cozinha Comunitária: Gilza de Macedo Coelho Melo",
+          "endereco": "Rua 1° de maio, S/N, Bairo:Centro, Ouricuri, 56.200-000",
+          "telefone": "(87) 99635-3347",
+          "profissional": "Yalli Danieli Cavalcante de Souza"
+        },
+        {
+          "nome": "Cozinha Maria do Socorro da Conceição",
+          "endereco": "Rua Maria José dos Santos, nº 57, Bairro:Santa Maria, Ouricuri, 56200-000",
+          "telefone": "(87) 99631-0601",
+          "profissional": "Maria Anielle Soares Ramos Coelho"
+        }
+      ]
+    },
+    {
+      "nome": "Palmares",
+      "svg_id": "palmares",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 56475,
+      "area_km2": 339.39,
+      "hab_por_cozinha": 56475,
+      "cozinhas_por_100k": 1.77,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária dos Palmares",
+          "endereco": "Avenida Abel Fraga, S/N, São José, Palmares, 55540-000",
+          "telefone": "(81)99113-0783",
+          "profissional": "Thacyanne Camylle de Barros Arruda"
+        }
+      ]
+    },
+    {
+      "nome": "Palmeirina",
+      "svg_id": "palmeirina",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 7104,
+      "area_km2": 169.01,
+      "hab_por_cozinha": 7104,
+      "cozinhas_por_100k": 14.08,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Teresina Caetano da Silva (Dona Neide)",
+          "endereco": "Rua Presidente João Pessoa, S/N, Bairro:Centro, Palmeirina,  55310-000.",
+          "telefone": "(87) 98803-8631",
+          "profissional": "Rosimere Caetano Almeida da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Panelas",
+      "svg_id": "panelas",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 23337,
+      "area_km2": 380.43,
+      "hab_por_cozinha": 7779,
+      "cozinhas_por_100k": 12.86,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Panelas III",
+          "endereco": "Rua Bela Vista Ávila, Brejo de João Alves, S/N - Panelas, 55473-000",
+          "telefone": "(81) 3691-1156 / (81) 98121-3436",
+          "profissional": "Juana D'Arc de Andrade Sales"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Ana da Conceição (Dona Liínha)",
+          "endereco": "Rua Antônio Gonçãlves nº 19, Centro, Panelas - PE, 55.470-000",
+          "telefone": "81 99899-1013",
+          "profissional": "Renata de Melo Araujo"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Juscely França",
+          "endereco": "Rua João Cavalcante, nº 20, Vila de Cruzes, 55473-000",
+          "telefone": "(81) 3691-1156 / (81) 98121-3436",
+          "profissional": "Juana D'Arc de Andrade Sales"
+        }
+      ]
+    },
+    {
+      "nome": "Paranatama",
+      "svg_id": "paranatama",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 12778,
+      "area_km2": 185.37,
+      "hab_por_cozinha": 12778,
+      "cozinhas_por_100k": 7.83,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Bel do Leite",
+          "endereco": "Praça Inácio Bezerra, S/N - Bairro: Centro, Paranatama , 55355-000",
+          "telefone": "(87) 3787-1144 / (87) 98160-0528",
+          "profissional": "Laise Leonel Pereira Lopes"
+        }
+      ]
+    },
+    {
+      "nome": "Parnamirim",
+      "svg_id": "parnamirim",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 18960,
+      "area_km2": 2609.55,
+      "hab_por_cozinha": 9480,
+      "cozinhas_por_100k": 10.55,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Parnamirim II",
+          "endereco": "Comunidade do Matias, localizada na Zona Rural de Paramirim",
+          "telefone": "(87) 87 9933-8545",
+          "profissional": "Nilva Maria Mendes de Sá"
+        },
+        {
+          "nome": "Cozinha Comunitária: Francisca Batista de Alencar (Chica de Bobe)",
+          "endereco": "Rua da Bandeira S/N, Bairro: Centro, Parnamirim , 56163-000",
+          "telefone": "(87) 99920-8737",
+          "profissional": "Diorgenes Gonçalves dos Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Passira",
+      "svg_id": "passira",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 29744,
+      "area_km2": 327.21,
+      "hab_por_cozinha": 14872,
+      "cozinhas_por_100k": 6.72,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Evalda Maria Gonçalves de Albuquerque",
+          "endereco": "Rua Dr. Barbosa Lima nº 76, Passira, 55650-000",
+          "telefone": "(87) 9 8152-2155",
+          "profissional": "Clebiana Maria da Silva Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria da Luz da Conceição",
+          "endereco": "Avenida Teotônio Vilela, Bairro: Alto da Esperança, nº61, Passira, 55650-000",
+          "telefone": "(81) 99751-3843 / (81) 3651-1573",
+          "profissional": "Maria Gorete da Conceição"
+        }
+      ]
+    },
+    {
+      "nome": "Paudalho",
+      "svg_id": "paudalho",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 59924,
+      "area_km2": 269.65,
+      "hab_por_cozinha": 59924,
+      "cozinhas_por_100k": 1.67,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Linda Flor da Mata",
+          "endereco": "Estrada dos Ramos, nº39 Lot.Primavera - Paudalho, 55827-225",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Paulista",
+      "svg_id": "paulista",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 365144,
+      "area_km2": 96.93,
+      "hab_por_cozinha": 365144,
+      "cozinhas_por_100k": 0.27,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Josué de Castro",
+          "endereco": "Rua Arquiteto José Geraldo de Castro nº 1150 - Pau Amarelo, Paulista - PE, CEP: 53.431-830",
+          "telefone": "(81) 99848-5777",
+          "profissional": "Amanda Rodrigues de Santana"
+        }
+      ]
+    },
+    {
+      "nome": "Pedra",
+      "svg_id": "pedra",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 23671,
+      "area_km2": 922.48,
+      "hab_por_cozinha": 23671,
+      "cozinhas_por_100k": 4.22,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Pedra",
+          "endereco": "Rua Coronel Francisco Vaz, S/N, Bairro: Centro - Pedra, 55280-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Pesqueira",
+      "svg_id": "pesqueira",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 65481,
+      "area_km2": 970.44,
+      "hab_por_cozinha": 65481,
+      "cozinhas_por_100k": 1.53,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Pesqueira",
+          "endereco": "Loteamento Novo, n° 24, Vila do Presídio, Bairro:Prado, Pesqueira, 55280-000",
+          "telefone": "(87) 99105-3860",
+          "profissional": "Joycy Thayza dos Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Petrolina",
+      "svg_id": "petrolina",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 418444,
+      "area_km2": 4561.87,
+      "hab_por_cozinha": 418444,
+      "cozinhas_por_100k": 0.24,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Izacolândia",
+          "endereco": "Avenida José Silvestre, nº 24, distrito de Izacolândia, Petrolina , 56343-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Petrolândia",
+      "svg_id": "petrolandia",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "sem_unidade",
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "populacao_2025": 36104,
+      "area_km2": 1056.59,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Pombos",
+      "svg_id": "pombos",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 26942,
+      "area_km2": 203.1,
+      "hab_por_cozinha": 26942,
+      "cozinhas_por_100k": 3.71,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária : Tia Zefa- Josefa da silva Lima",
+          "endereco": "Rua Projetada J, Nº 16, Loteamento Canoés, 55630-000, Pombos - PE",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Poção",
+      "svg_id": "pocao",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 10792,
+      "area_km2": 205.12,
+      "hab_por_cozinha": 10792,
+      "cozinhas_por_100k": 9.27,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Irailda Maria Torres",
+          "endereco": "Rua Sertaneja nº 315, Poção, 55240-000",
+          "telefone": "(87) 3834-1454 / (87) 99196-3513",
+          "profissional": "Paula Roberta Gomes Reinaldo"
+        }
+      ]
+    },
+    {
+      "nome": "Primavera",
+      "svg_id": "primavera",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14380,
+      "area_km2": 113.56,
+      "hab_por_cozinha": 7190,
+      "cozinhas_por_100k": 13.91,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Antônia Maria de Lourdes Batista",
+          "endereco": "Avenida Nova Aurora, S/N, Vila João Murilo, Primavera,  55510-000",
+          "telefone": "(81) 99894-4216",
+          "profissional": "Paula Patrícia Gomes da Silva Falcão"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria do Carmo da Silva",
+          "endereco": "Rua Nova, nº10, Pedra Branca - Primavera, 55510-000",
+          "telefone": "",
+          "profissional": ""
+        }
+      ]
+    },
+    {
+      "nome": "Quipapá",
+      "svg_id": "quipapa",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 17731,
+      "area_km2": 230.62,
+      "hab_por_cozinha": 5910,
+      "cozinhas_por_100k": 16.92,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Quipapá III",
+          "endereco": "Rua Francisco Rodrigues, Sn Vila Nova Quipapá, 55415-00",
+          "telefone": "(34) 99806-8309",
+          "profissional": "MARIA HELENA MENDOÇA"
+        },
+        {
+          "nome": "Cozinha Comunitária: José Cassimiro de Aquino",
+          "endereco": "Distrito da Vila do Cruzeiro S/N, Quipapá, 55415-00",
+          "telefone": "(34) 99806-8309",
+          "profissional": "MARIA HELENA MENDOÇA"
+        },
+        {
+          "nome": "Cozinha Comunitária: Rosa Eli da Silva",
+          "endereco": "Rua João Vicente Valença S/N, Bairro:Centro, Quipapá,  55415-000",
+          "telefone": "(34) 99806-8309",
+          "profissional": "MARIA HELENA MENDOÇA"
+        }
+      ]
+    },
+    {
+      "nome": "Quixaba",
+      "svg_id": "quixaba",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 6753,
+      "area_km2": 210.71,
+      "hab_por_cozinha": 6753,
+      "cozinhas_por_100k": 14.81,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Quixaba",
+          "endereco": "Rua Padre Maciel de Carvalho, nº283 - Bairro: Centro, Quixaba, 56828-000",
+          "telefone": "(87) 98858-7489",
+          "profissional": "Maria do Socorro Salvador Nunes"
+        }
+      ]
+    },
+    {
+      "nome": "Recife",
+      "svg_id": "recife",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 3,
+      "populacao_2025": 1588376,
+      "area_km2": 218.84,
+      "hab_por_cozinha": 1588376,
+      "cozinhas_por_100k": 0.06,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Gurupé",
+          "endereco": "Rua Gurupé nº 253, Afogados, Recife, 50830-170",
+          "telefone": "(81) 99362-9916",
+          "profissional": "Nivea Gouveia"
+        }
+      ]
+    },
+    {
+      "nome": "Riacho das Almas",
+      "svg_id": "riacho_das_almas",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 21490,
+      "area_km2": 313.61,
+      "hab_por_cozinha": 10745,
+      "cozinhas_por_100k": 9.31,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Riacho das Almas II",
+          "endereco": "Rua IV, 11, Chab, Riacho das Almas,  55120-000",
+          "telefone": "(81) 99359-9261",
+          "profissional": "Jéssica Fernandes Sales da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Jasmelina Francisca da Silva",
+          "endereco": "Travessa Selestino Ferreira S/N, Bairro: Centro, Riacho das Almas , 55120-000",
+          "telefone": "(81) 99359-9261",
+          "profissional": "Jéssica Fernandes Sales da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Ribeirão",
+      "svg_id": "ribeirao",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 33843,
+      "area_km2": 289.57,
+      "hab_por_cozinha": 33843,
+      "cozinhas_por_100k": 2.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Ribeirão",
+          "endereco": "Rua Acre, nº 596, Bairro: Eldorado, Ribeirão,  55.520-000",
+          "telefone": "(81) 98568-0847",
+          "profissional": "Maria Helena"
+        }
+      ]
+    },
+    {
+      "nome": "Rio Formoso",
+      "svg_id": "rio_formoso",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 20388,
+      "area_km2": 227.46,
+      "hab_por_cozinha": 20388,
+      "cozinhas_por_100k": 4.9,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Erina Fontes da Silva",
+          "endereco": "Praça Agamenon Magalhães, S/N, Bairro: Centro, Rio Formoso, 55570-000",
+          "telefone": "(81) 99245-6332",
+          "profissional": "Gina Maria Alves Bezerra Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Sairé",
+      "svg_id": "saire",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 11213,
+      "area_km2": 190.46,
+      "hab_por_cozinha": 11213,
+      "cozinhas_por_100k": 8.92,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Josefa Maria Pontes de Arruda",
+          "endereco": "Rua Valdemar José Rufino, S/N, Vale Verde, Sairé, 55695-000",
+          "telefone": "(81) 99449-3212",
+          "profissional": "José Cecílio Teotônio da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Salgadinho",
+      "svg_id": "salgadinho",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 5478,
+      "area_km2": 87.22,
+      "hab_por_cozinha": 2739,
+      "cozinhas_por_100k": 36.51,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Josefa Maria da Conceição (Dona Santô)",
+          "endereco": "Rua Teonila Maria de arruda S/N, Salgadinho,  55.650-000",
+          "telefone": "",
+          "profissional": "Sueli Alexandrina do Nascimento"
+        },
+        {
+          "nome": "Cozinha Comunitária: Natanael Manoel Francisco",
+          "endereco": "R. Teonila Maria de Arruda, S/N - Bairro: Centro, Salgadinho, 55650-000",
+          "telefone": "(81) 99538-7970 / (81) 3654-1216",
+          "profissional": "João Paulo Soares Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Salgueiro",
+      "svg_id": "salgueiro",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 65946,
+      "area_km2": 1678.56,
+      "hab_por_cozinha": 32973,
+      "cozinhas_por_100k": 3.03,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Salgueiro",
+          "endereco": "Rua Cel. Vital Barros, nº 50, Augusto Alencar Sampaio, Salgueiro,  56000-000",
+          "telefone": "(87) 98811-0833",
+          "profissional": "Maria do Socorro Pereira da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Auta Dantas de Sá Nunes",
+          "endereco": "Rua Joaquim Sampaio, 195, Nossa Senhora das Graças, Salgueiro, 56000-000",
+          "telefone": "(87) 98846-3521 / (87) 3871-7089",
+          "profissional": "Maria da Paz Soares Freire Patriota"
+        }
+      ]
+    },
+    {
+      "nome": "Saloá",
+      "svg_id": "saloa",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 14125,
+      "area_km2": 251.55,
+      "hab_por_cozinha": 7062,
+      "cozinhas_por_100k": 14.16,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Saloá - São Vicente de Paulo",
+          "endereco": "Rua Dom Expedito Lopes, nº 82, Saloá , 55350-000",
+          "telefone": "(87) 9 8155-3541",
+          "profissional": "Mayra Felix Florentino"
+        },
+        {
+          "nome": "Cozinha Comunitária Ubirajara Barbosa da Silva",
+          "endereco": "Praça José Barbosa Sobrinho (antigo açougue), Saloá, 55350-000",
+          "telefone": "(87) 98105-3111",
+          "profissional": "Carlos Roberto de Melo Ouro Preto"
+        }
+      ]
+    },
+    {
+      "nome": "Sanharó",
+      "svg_id": "sanharo",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 18812,
+      "area_km2": 268.06,
+      "hab_por_cozinha": 9406,
+      "cozinhas_por_100k": 10.63,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria Sônia Foerster Luna -Dona Sônia",
+          "endereco": "Rua João Nunes Correia, 140, Bairro :Serafim Nunes Correia, 55252-222",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Luiz Leonam Tenório de Brito",
+          "endereco": "Rua Manoel Batista da Silva S/N, Sanharó, 55250-000",
+          "telefone": "(87) 9 91690562",
+          "profissional": "Laísa Gabriela Barbosa Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Cruz",
+      "svg_id": "santa_cruz",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 14342,
+      "area_km2": 1245.98,
+      "hab_por_cozinha": 14342,
+      "cozinhas_por_100k": 6.97,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Santa Cruz",
+          "endereco": "R. Pacífico Cordeiro, 89 - Centro: Santa Cruz, 56215-000",
+          "telefone": "(87) 99924-8100",
+          "profissional": "Cícera Leoneide dos Santos Cândido"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Cruz da Baixa Verde",
+      "svg_id": "santa_cruz_da_baixa_verde",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 11934,
+      "area_km2": 114.93,
+      "hab_por_cozinha": 11934,
+      "cozinhas_por_100k": 8.38,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Santa Cruz da Baixa Verde",
+          "endereco": "Rua Monsenhor Elizeu Diniz S/N, Bairro: São João Batista, Santa Cruz da Baixa Verde , 56895-000",
+          "telefone": "(87) 98145-1945",
+          "profissional": "Nilkson Rodrigues da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Cruz do Capibaribe",
+      "svg_id": "santa_cruz_do_capibaribe",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 104854,
+      "area_km2": 335.31,
+      "hab_por_cozinha": 52427,
+      "cozinhas_por_100k": 1.91,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Santa Cruz do Capibaribe II",
+          "endereco": "Avenida Maria Santina, nº 109 - Bairro: Bela Vista, 55195-695",
+          "telefone": "(81) 99904-2642 / (81) 99394-8201",
+          "profissional": "Ivone Queiroz Aragão"
+        },
+        {
+          "nome": "Cozinha Comunitária: Camila Lisboa Félix Dantas",
+          "endereco": "Rua Josefa Cordeiro da Silva, S/N, Bairro:Centro, Santa Cruz do Capibaribe - PE, CEP: 55.190-000",
+          "telefone": "(81) 9 9446-8148",
+          "profissional": "Herika Luana Bserra da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Filomena",
+      "svg_id": "santa_filomena",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 12360,
+      "area_km2": 1005.34,
+      "hab_por_cozinha": 12360,
+      "cozinhas_por_100k": 8.09,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Alaide Nobre de Souza",
+          "endereco": "Rua Eugênio Pereira da Cruz, nº 111, Santa Filomena, 56210-000",
+          "telefone": "(87) 98118-1097",
+          "profissional": "Evaneide Antônia de Melo"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Maria da Boa Vista",
+      "svg_id": "santa_maria_da_boa_vista",
+      "regiao": "RD 02 - Sertão do São Francisco",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 42782,
+      "area_km2": 3000.77,
+      "hab_por_cozinha": 42782,
+      "cozinhas_por_100k": 2.34,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Dona Lalá",
+          "endereco": "Rua Judith Gomes de Barros S/N, Santa Maria da Boa Vista, 56380-000",
+          "telefone": "87 99943-5588",
+          "profissional": "Jessica Nery de B. Paiva"
+        }
+      ]
+    },
+    {
+      "nome": "Santa Maria do Cambucá",
+      "svg_id": "santa_maria_do_cambuca",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 14586,
+      "area_km2": 92.15,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Santa Terezinha",
+      "svg_id": "santa_terezinha",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 10487,
+      "area_km2": 200.33,
+      "hab_por_cozinha": 5244,
+      "cozinhas_por_100k": 19.07,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Severina Maria do Nascimento",
+          "endereco": "Vila do Tigre, S/N, Santa Terezinha, 56750-000",
+          "telefone": "(87) 98172-7394",
+          "profissional": "Wagma Franciole de Andrade Alves da Paixão"
+        },
+        {
+          "nome": "Cozinha Comunitária: Inácia Gomes Pereira",
+          "endereco": "José Romão de Araújo S/N, Santa Terezinha , 56750-000",
+          "telefone": "(87) 98802-6648",
+          "profissional": "Edivânia Quirino Dias Ferreira"
+        }
+      ]
+    },
+    {
+      "nome": "Serra Talhada",
+      "svg_id": "serra_talhada",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 98816,
+      "area_km2": 2980.01,
+      "hab_por_cozinha": 24704,
+      "cozinhas_por_100k": 4.05,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Serra Talhada IV",
+          "endereco": "Cosmo Jose da Mata, número, 94. Cohab - Serra Talhada,  56900-000",
+          "telefone": "",
+          "profissional": ""
+        },
+        {
+          "nome": "Cozinha Comunitária: Unidade Bom Jesus - Maria Vilani de Lima",
+          "endereco": "Rua Livino Gomes, nº 142, Bairro: Bom Jesus, Serra Talhada - PE, CEP: 56.906-140",
+          "telefone": "Não encontrado",
+          "profissional": "Maria da Conceição Araújo Lopes"
+        },
+        {
+          "nome": "Cozinha Comunitária: Unidade Mutirão",
+          "endereco": "Quadra 09, Lote 06, Multirão, Sera Talhada,  56900-000",
+          "telefone": "(87) 99996-3768",
+          "profissional": "Heyllane Raimunda Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Unidade Vila Bela",
+          "endereco": "Quadra 47, Vila Bela, CEP: 56907-010",
+          "telefone": "(87) 99948-4144",
+          "profissional": "Maria Rita"
+        }
+      ]
+    },
+    {
+      "nome": "Serrita",
+      "svg_id": "serrita",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 18764,
+      "area_km2": 1535.19,
+      "hab_por_cozinha": 18764,
+      "cozinhas_por_100k": 5.33,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Senhora Dama Maria Inês da Silva",
+          "endereco": "Rua Vicente Braz, nº 138, Bairro: Centro, Serrita, 56.140-000",
+          "telefone": "(81) 9 9865-1991",
+          "profissional": "Isabel Cristina Lustosa Alencar Cabral"
+        }
+      ]
+    },
+    {
+      "nome": "Sertânia",
+      "svg_id": "sertania",
+      "regiao": "RD 06 - Sertão do Moxotó",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 34271,
+      "area_km2": 2409.51,
+      "hab_por_cozinha": 17136,
+      "cozinhas_por_100k": 5.84,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Alto do Rio Branco",
+          "endereco": "Alto do Rio Branco, S/N, Centro - Sertânia, 56600-000",
+          "telefone": "(83) 99677-0123 / (87) 3841-1510",
+          "profissional": "Teresa Raquel Rufino de Siqueira Viana"
+        },
+        {
+          "nome": "Cozinha Comunitária: Alto do Céu",
+          "endereco": "Rua Maria dos Anjos, 123, Centro, Sertânia,56600-000",
+          "telefone": "(87) 9 9961-2048",
+          "profissional": "Luana Ramos Alves"
+        }
+      ]
+    },
+    {
+      "nome": "Sirinhaém",
+      "svg_id": "sirinhaem",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 39171,
+      "area_km2": 374.32,
+      "hab_por_cozinha": 13057,
+      "cozinhas_por_100k": 7.66,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Sirinhaém",
+          "endereco": "Rua 21 de abril S/N, Barra de Sirinhaém, Sirinhaém, 55580-000",
+          "telefone": "(81) 99828-6495",
+          "profissional": "Carla Renata da Silva Ferreira"
+        },
+        {
+          "nome": "Cozinha Comunitária de Sirinhaém II",
+          "endereco": "Rua José Corpuna, Barra de Sirinhaém, 55580-000",
+          "telefone": "(81) 99828-6495",
+          "profissional": "Carla Renata da Silva Ferreira"
+        },
+        {
+          "nome": "Cozinha Comunitária do Barreirão",
+          "endereco": "Loteamento Barreirão, S/N, Distrito de Barra de Sirinhaém, 55580-000",
+          "telefone": "(81) 99828-6495",
+          "profissional": "Carla Renata da Silva Ferreira"
+        }
+      ]
+    },
+    {
+      "nome": "Solidão",
+      "svg_id": "solidao",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 5386,
+      "area_km2": 138.6,
+      "hab_por_cozinha": 5386,
+      "cozinhas_por_100k": 18.57,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Padre Genildo Herculano da Silva",
+          "endereco": "Rua da Gruta, Centro, S/N, Solidão, 56.795-000",
+          "telefone": "87 8176-1104",
+          "profissional": "Erika"
+        }
+      ]
+    },
+    {
+      "nome": "Surubim",
+      "svg_id": "surubim",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
+      "populacao_2025": 67821,
+      "area_km2": 253.3,
+      "hab_por_cozinha": 22607,
+      "cozinhas_por_100k": 4.42,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Surubim III",
+          "endereco": "Sítio Lério de Cima, N 971, Zona Rural - Surubim,  55750-000",
+          "telefone": "(81) 99950-5649 / (81) 3634-1460",
+          "profissional": "Thais Karine Silva de Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária: Pe. Geraldo de Oliveira",
+          "endereco": "Rua Frei Ibiapina, nº 300, São José, Surubim, 55750-000",
+          "telefone": "(81) 9 9678-2431",
+          "profissional": "Renan Andrade da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Severino Graciano de Oliveira “Ir. Passin”",
+          "endereco": "R. Francisco Queiroz Farias, S/N - Loteamento Baraúnas, Surubim, 55750-000",
+          "telefone": "(81) 99950-5649 / (81) 3634-1460",
+          "profissional": "Thais Karine Silva de Lima"
+        }
+      ]
+    },
+    {
+      "nome": "São Benedito do Sul",
+      "svg_id": "sao_benedito_do_sul",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 13456,
+      "area_km2": 160.48,
+      "hab_por_cozinha": 13456,
+      "cozinhas_por_100k": 7.43,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Júlia Cecília Gomes",
+          "endereco": "Rua Edmundo Gusmão Bairro: Centro, Distrito Igarapeba, São Benedito do Sul, 55410-000",
+          "telefone": "(81) 98227-3270",
+          "profissional": "Janaina Cleide dos Santos"
+        }
+      ]
+    },
+    {
+      "nome": "São Bento do Una",
+      "svg_id": "sao_bento_do_una",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 51165,
+      "area_km2": 719.19,
+      "hab_por_cozinha": 51165,
+      "cozinhas_por_100k": 1.95,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria Neuma da Silva",
+          "endereco": "Rua Vava Moraes, nº 160, Bairro: Centro, São Bento do Una , 55370-000",
+          "telefone": "81 9658-8869",
+          "profissional": "Camilla Mércia Silva Texeira"
+        }
+      ]
+    },
+    {
+      "nome": "São Caetano",
+      "svg_id": "sao_caitano",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 39243,
+      "area_km2": 382.48,
+      "hab_por_cozinha": 19622,
+      "cozinhas_por_100k": 5.1,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de São Caetano II",
+          "endereco": "Bairro Vicente Cordeiro,  São Caetano, 55130-000",
+          "telefone": "(81) 99631-6363\n(81) 3736-1102",
+          "profissional": "Maria Lúcia Nogueira Linhares Marquim"
+        },
+        {
+          "nome": "Cozinha Comunitária: Padre Geraldo de Oliveira \"Vamos Passar Bem\"",
+          "endereco": "Rua José Raimundo S/N, São Caetano, 55130-000",
+          "telefone": "81992601465,0",
+          "profissional": "Islaine Maria da Silva Oliveira"
+        }
+      ]
+    },
+    {
+      "nome": "São Joaquim do Monte",
+      "svg_id": "sao_joaquim_do_monte",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 20438,
+      "area_km2": 224.62,
+      "hab_por_cozinha": 10219,
+      "cozinhas_por_100k": 9.79,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Eunice de Sousa Brito (Areal)",
+          "endereco": "Rua Amaro Cabral dos Santos, n°20, Areal, São Joaquim do Monte, 55670-000",
+          "telefone": "81 9909-6237",
+          "profissional": "Maria Lucipaula da Silva Pereira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Irene Maria da Silva II",
+          "endereco": "Rua Nova S/N, São Joaquim do Monte, 55670-000",
+          "telefone": "(81) 99544-7658\n(81) 994836987",
+          "profissional": "Bianca Nyegelle e Silva Lins"
+        }
+      ]
+    },
+    {
+      "nome": "São José da Coroa Grande",
+      "svg_id": "sao_jose_da_coroa_grande",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 19511,
+      "area_km2": 69.18,
+      "hab_por_cozinha": 9756,
+      "cozinhas_por_100k": 10.25,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Gracimare Maria dos Santos",
+          "endereco": "Rua Lídio Florentino, nº 432 A, São José da Coroa Grande, 55565-000",
+          "telefone": "(81) 98717-7314",
+          "profissional": "Natália Maria Ferreira da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Júlio Geraldo Times Veras",
+          "endereco": "Mata do Cajueiro , São José da Coroa Grande, 55565-000",
+          "telefone": "(81) 98696-5504",
+          "profissional": "Karina Maria De Souza Barbosa Galdino"
+        }
+      ]
+    },
+    {
+      "nome": "São José do Belmonte",
+      "svg_id": "sao_jose_do_belmonte",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 36890,
+      "area_km2": 1474.09,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "São José do Egito",
+      "svg_id": "sao_jose_do_egito",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 32508,
+      "area_km2": 774.04,
+      "hab_por_cozinha": 16254,
+      "cozinhas_por_100k": 6.15,
+      "cozinhas": [
+        {
+          "nome": "Cozinha comunitaria Eunice De Sousa Brito",
+          "endereco": "Av. Manoel de Siqueira, S/N - Bairro: Vila da Cohab, São José do Egito , 56700-000",
+          "telefone": "(87) 99931-6440",
+          "profissional": "Leônidas Campos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Vital Lucas",
+          "endereco": "Rua do Poeta, nº 12, Bairro: Centro, São José do Egito,  56.700-000",
+          "telefone": "87 99961-2669",
+          "profissional": "Iraldir Ferreira de sousa"
+        }
+      ]
+    },
+    {
+      "nome": "São João",
+      "svg_id": "sao_joao",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 24895,
+      "area_km2": 258.44,
+      "hab_por_cozinha": 24895,
+      "cozinhas_por_100k": 4.02,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Alimenta São João",
+          "endereco": "Rua Manoel Rodrigues, nº 66, Bairro: São João,  55435-000",
+          "telefone": "(87) 98104-8387",
+          "profissional": "Ana Luiza Barreto de Lima"
+        }
+      ]
+    },
+    {
+      "nome": "São Lourenço da Mata",
+      "svg_id": "sao_lourenco_da_mata",
+      "regiao": "RD 12 - Região Metropolitana",
+      "macrorregiao": "RMR",
+      "eh_distrito_estadual": false,
+      "status": "sem_unidade",
+      "em_funcionamento": 0,
+      "em_implantacao": 0,
+      "populacao_2025": 118258,
+      "area_km2": 263.69,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "São Vicente Férrer",
+      "svg_id": "sao_vicente_ferrer",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 17177,
+      "area_km2": 112.47,
+      "hab_por_cozinha": 4294,
+      "cozinhas_por_100k": 23.29,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Siriji Maria Iraci de Andrade Lima (Dona Iraci)",
+          "endereco": "Praça José Nilo S/N, Siriji, São Vicente Férrer, 55863-000",
+          "telefone": "(81) 99732-5500 / (81) 99448-4107",
+          "profissional": "Adilson Carlos Vasconcelos Ferraz"
+        },
+        {
+          "nome": "Cozinha Comunitária do Cajá Berenice Barbosa da Silva ( Maitá)",
+          "endereco": "Distrito de Siriji, São Vicente Férrer,  55863-000",
+          "telefone": "(81) 99732-5500 / (81) 99448-4107",
+          "profissional": "Adilson Carlos Vasconcelos Ferraz"
+        },
+        {
+          "nome": "Cozinha Comunitária: Helena Alves de Andrade (D. Helena Merendeira)",
+          "endereco": "Rua João Inojosa, nº 15, Centro, São Vicente Férrer, 55860-000",
+          "telefone": "(81) 9 9935 4516",
+          "profissional": "Maria Helena Carlos Souto Maior Borba"
+        },
+        {
+          "nome": "Elza Ribeiro Leite de Almeida (Dona Lilita)",
+          "endereco": "Distrito da Chã do Esquecido, São Vicente Férrer,  55863-000",
+          "telefone": "(81) 99732-5500 / (81) 99448-4107",
+          "profissional": "Adilson Carlos Vasconcelos Ferraz"
+        }
+      ]
+    },
+    {
+      "nome": "Tabira",
+      "svg_id": "tabira",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 29180,
+      "area_km2": 388.46,
+      "hab_por_cozinha": 14590,
+      "cozinhas_por_100k": 6.85,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Tabira II",
+          "endereco": "Rua Jurandir Cordeiro Pessoa, Bairro João Cordeiro, no 68, Tabira,  56784-226",
+          "telefone": "(87) 9 9999-8341",
+          "profissional": "Ítala Jamábia Feitosa Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria de Lourdes Leite",
+          "endereco": "Rua Professor João Gabriel s/n, Tabira,  56784-226",
+          "telefone": "(87) 9 9999-8341",
+          "profissional": "Ítala Jamábia Feitosa Santos"
+        }
+      ]
+    },
+    {
+      "nome": "Tacaimbó",
+      "svg_id": "tacaimbo",
+      "regiao": "RD 08 - Agreste Central",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 14330,
+      "area_km2": 227.6,
+      "hab_por_cozinha": 14330,
+      "cozinhas_por_100k": 6.98,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Zózimo Guilhermino da Silva",
+          "endereco": "Rua Inês Carmelita Da Silva S/N, 55140-000",
+          "telefone": "(81) 99257-0030",
+          "profissional": "Luciana Pontes"
+        }
+      ]
+    },
+    {
+      "nome": "Tacaratu",
+      "svg_id": "tacaratu",
+      "regiao": "RD 01 - Sertão de Itaparica",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 24898,
+      "area_km2": 1264.53,
+      "hab_por_cozinha": 24898,
+      "cozinhas_por_100k": 4.02,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Tacaratu",
+          "endereco": "R. Francisco Gomes, Yoyo, 24 - Centro, Tacaratu, 56480-000",
+          "telefone": "(87) 99608-4557 / (87) 9 9971-8166",
+          "profissional": "Maria Vilma de Araújo Gomes"
+        }
+      ]
+    },
+    {
+      "nome": "Tamandaré",
+      "svg_id": "tamandare",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 24670,
+      "area_km2": 213.75,
+      "hab_por_cozinha": 24670,
+      "cozinhas_por_100k": 4.05,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Maria Vilma da Silva",
+          "endereco": "PE-009 - Tamandaré,  55578-000",
+          "telefone": "(81) 98927-7991",
+          "profissional": "Gilson Paciência"
+        }
+      ]
+    },
+    {
+      "nome": "Taquaritinga do Norte",
+      "svg_id": "taquaritinga_do_norte",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 25511,
+      "area_km2": 475.18,
+      "hab_por_cozinha": 12756,
+      "cozinhas_por_100k": 7.84,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Arliete Sebastiana de Araújo (Dona Lica)",
+          "endereco": "Rua Balbino Pereira, 74, Taquaritinga do Norte, 55798-970",
+          "telefone": "(81) 9 9234 7334",
+          "profissional": "Cidinha"
+        },
+        {
+          "nome": "Cozinha Comunitária: Deolinda Cordeiro de Arruda Holanda",
+          "endereco": "Rua Zacarias Porfírio de Lima, 03, Silva de Cima, Taquaritinga do Norte, 55790-000",
+          "telefone": "(81) 99187-5273",
+          "profissional": "Cristiane da Silva Souza Vieira"
+        }
+      ]
+    },
+    {
+      "nome": "Terezinha",
+      "svg_id": "terezinha",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 6853,
+      "area_km2": 151.63,
+      "hab_por_cozinha": 3426,
+      "cozinhas_por_100k": 29.18,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Terezinha II",
+          "endereco": "Av. Getúlio Vargas, em frente ao Centro Olímpico, S/N, Centro - Terezinha,  55305-000",
+          "telefone": "(87) 99183-8783 / (87) 3792-1256",
+          "profissional": "Taciana Malta Gomes Da Rocha"
+        },
+        {
+          "nome": "Cozinha Comunitária: Mãe Dondon",
+          "endereco": "Rua Coronel Francisco Martins S/N,  55305-000",
+          "telefone": "(87) 99183-8783 / (87) 3792-1256",
+          "profissional": "Taciana Malta Gomes Da Rocha"
+        }
+      ]
+    },
+    {
+      "nome": "Terra Nova",
+      "svg_id": "terra_nova",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "implantacao",
+      "em_funcionamento": 0,
+      "em_implantacao": 1,
+      "populacao_2025": 9231,
+      "area_km2": 318.71,
+      "hab_por_cozinha": null,
+      "cozinhas_por_100k": 0.0,
+      "cozinhas": []
+    },
+    {
+      "nome": "Timbaúba",
+      "svg_id": "timbauba",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 47312,
+      "area_km2": 287.68,
+      "hab_por_cozinha": 47312,
+      "cozinhas_por_100k": 2.11,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Irenita Ponciano de Lemos",
+          "endereco": "Rua Setúbal S/N, Jardim Guarani, Timbaúba, 55871-190",
+          "telefone": "(81) 99246-7117",
+          "profissional": "Débora Gonçalves Da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Toritama",
+      "svg_id": "toritama",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 0,
+      "populacao_2025": 43921,
+      "area_km2": 25.7,
+      "hab_por_cozinha": 43921,
+      "cozinhas_por_100k": 2.28,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Roseli Ferreira de Carvalho",
+          "endereco": "Rua Padre José Aragão nº 71, Bairro: Centro - Toritama,  55125-054",
+          "telefone": "(81) 99103-6994 / (81) 3741-1220",
+          "profissional": "Cristina da Silva Tavares"
+        }
+      ]
+    },
+    {
+      "nome": "Tracunhaém",
+      "svg_id": "tracunhaem",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 14439,
+      "area_km2": 137.32,
+      "hab_por_cozinha": 7220,
+      "cozinhas_por_100k": 13.85,
+      "cozinhas": [
+        {
+          "nome": "Cozinha comunitária Maria Lúcia silva de Santana",
+          "endereco": "Rua Escrito nas Estrelas, S/N, Distrito de Belo Oriente, Tracunhaém ,  55808-027",
+          "telefone": "(81) 99333-7423 / (81) 99205-7182",
+          "profissional": "Adrielle Carla de Brito Marinho"
+        },
+        {
+          "nome": "Cozinha Comunitária: Diácono Maciel José Marques da Silva",
+          "endereco": "Avenida Severino Lopes de Albuquerque, 85, Bairro: Centro, Tracunhaém, 55808-027",
+          "telefone": "(87) 98152 2155",
+          "profissional": "Clebiana Maria dos Santos Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Trindade",
+      "svg_id": "trindade",
+      "regiao": "RD 03 - Sertão do Araripe",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 32257,
+      "area_km2": 295.76,
+      "hab_por_cozinha": 32257,
+      "cozinhas_por_100k": 3.1,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Helena Maria Ferreira Lima Vera Cruz",
+          "endereco": "Rua Presidente Castelo Branco, 107, Bairro: Centro, Trindade,  56250-999",
+          "telefone": "(87) 98132-8651",
+          "profissional": "Valeria Cristina Silva de Alencar"
+        }
+      ]
+    },
+    {
+      "nome": "Triunfo",
+      "svg_id": "triunfo",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 15141,
+      "area_km2": 191.52,
+      "hab_por_cozinha": 7570,
+      "cozinhas_por_100k": 13.21,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Jericó -Triunfo",
+          "endereco": "Rua São José, S/N, Distrito de Jericó - Triunfo,  56870-000",
+          "telefone": "(87) 99918-5333 / (87) 3846-1298",
+          "profissional": "Paula Cristiane Bezerra Xavier de Sousa"
+        },
+        {
+          "nome": "Cozinha Comunitária de Triunfo",
+          "endereco": "Rua Galdino Diniz , nº 840, Bairro Guanabara, Triunfo,  56870-000",
+          "telefone": "(87) 9 9654-4943",
+          "profissional": "Wellington Santos Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Tupanatinga",
+      "svg_id": "tupanatinga",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 28141,
+      "area_km2": 847.75,
+      "hab_por_cozinha": 14070,
+      "cozinhas_por_100k": 7.11,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Alto da Boa Vista",
+          "endereco": "Alto da Boa Vista - Tupanatinga, 56540-000",
+          "telefone": "(87) 99949-4344",
+          "profissional": "Meyrielly Suammy Silvia Santos"
+        },
+        {
+          "nome": "Cozinha Comunitária de Tupanatinga",
+          "endereco": "Rua Floriano Peixoto, S/N, Bairro: FUNDEC, 56540-000",
+          "telefone": "87999538150,0",
+          "profissional": "Acivera Angelim Cavalcanti Leão"
+        }
+      ]
+    },
+    {
+      "nome": "Tuparetama",
+      "svg_id": "tuparetama",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 8261,
+      "area_km2": 188.43,
+      "hab_por_cozinha": 4130,
+      "cozinhas_por_100k": 24.21,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Tuparetama II",
+          "endereco": "Avenida central, S/N Distrito de Santa Rita, 56760-000",
+          "telefone": "(87) 99615-8373",
+          "profissional": "Roseane Gomes dos Anjos"
+        },
+        {
+          "nome": "Cozinha Comunitária: Júlia Gouveia",
+          "endereco": "Rua Manoel Evaristo da Silva S/N, 56760-000",
+          "telefone": "(87) 99916-9885",
+          "profissional": "Rui Severo de Siqueira"
+        }
+      ]
+    },
+    {
+      "nome": "Venturosa",
+      "svg_id": "venturosa",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 17563,
+      "area_km2": 331.95,
+      "hab_por_cozinha": 8782,
+      "cozinhas_por_100k": 11.39,
+      "cozinhas": [
+        {
+          "nome": "Cozinha comunitária Maria da Paz",
+          "endereco": "Rua Augusto Mendes, S/N, Venturosa, 55270-000",
+          "telefone": "(87) 99911-6966",
+          "profissional": "Allane Martins Bezerra Da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria das Dores Galindo Alexandre",
+          "endereco": "R. Maria Zebina, S/N - Mutirão, Venturosa - PE, 55270-000",
+          "telefone": "(81)199873-8085",
+          "profissional": "Maria Helena de Matos Galindo Lima"
+        }
+      ]
+    },
+    {
+      "nome": "Verdejante",
+      "svg_id": "verdejante",
+      "regiao": "RD 04 - Sertão Central",
+      "macrorregiao": "Sertão",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 9483,
+      "area_km2": 476.04,
+      "hab_por_cozinha": 4742,
+      "cozinhas_por_100k": 21.09,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Verdejante",
+          "endereco": "No Antigo prédio da escola Joaquim Tavares de Sá,  56120-000",
+          "telefone": "(87) 99648-4740",
+          "profissional": "Iraneide da Silva Alencar Tavares"
+        },
+        {
+          "nome": "Cozinha Comunitária de Verdejante II",
+          "endereco": "Rua José Santiago, distrito de Grossos - Verdejante,  56120-000",
+          "telefone": "(87) 98120-0021",
+          "profissional": "Milena Luna Tavares"
+        }
+      ]
+    },
+    {
+      "nome": "Vertente do Lério",
+      "svg_id": "vertente_do_lerio",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 7776,
+      "area_km2": 73.63,
+      "hab_por_cozinha": 3888,
+      "cozinhas_por_100k": 25.72,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Vertente do Lério II",
+          "endereco": "Rua José Amaro Gomes, S/N, Chã do Pavão, Vertente do Lério, 50741-150",
+          "telefone": "(81) 98266-9193  (81) 3634-7112",
+          "profissional": "Rêmula da Costa Aguiar"
+        },
+        {
+          "nome": "Cozinha Comunitária: Noêmia Mendes de Souza",
+          "endereco": "Avenida Capitão Luiz de França, S/N, Vertente do Lério, 50741-150",
+          "telefone": "(81) 98112-1756",
+          "profissional": "Karla Fernanda Marques de Arruda"
+        }
+      ]
+    },
+    {
+      "nome": "Vertentes",
+      "svg_id": "vertentes",
+      "regiao": "RD 09 - Agreste Setentrional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 23127,
+      "area_km2": 196.32,
+      "hab_por_cozinha": 11564,
+      "cozinhas_por_100k": 8.65,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Ivo Siqueira de Miranda",
+          "endereco": "Rua Coronel João Joaquim, 141, (próximo à rodoviária), Vertentes,  55770-000",
+          "telefone": "(81) 99656-5309  / (81) 3734-1040",
+          "profissional": "Rayanne Santana de Andrade"
+        },
+        {
+          "nome": "Cozinha Comunitária: Josefa Maria Pereira de Andrade",
+          "endereco": "Praça Doutor Gil Rodrigues,nº07, Bairro: Centro, Vertentes,  55770-000",
+          "telefone": "(81) 99656-5309  / (81) 3734-1040",
+          "profissional": "Rayanne Santana de Andrade"
+        }
+      ]
+    },
+    {
+      "nome": "Vicência",
+      "svg_id": "vicencia",
+      "regiao": "RD 11 - Mata Norte",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 27151,
+      "area_km2": 227.91,
+      "hab_por_cozinha": 6788,
+      "cozinhas_por_100k": 14.73,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Vicência IV",
+          "endereco": "RUA: João Bezerra de Menezes,Sn - Antigo Clube de Angélicas,  55850-000",
+          "telefone": "(81) 99791-2920",
+          "profissional": "Luzinete Felisberto da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: José Otamir de Andrade",
+          "endereco": "Rui Barbosa, S/N. Distrito de Murupé. Vicência, 55850-000",
+          "telefone": "(81) 99791-2920",
+          "profissional": "Luzinete Felisberto da Silva"
+        },
+        {
+          "nome": "Cozinha Comunitária: Rebeca Cristina de Medeiros Magalhães Coelho",
+          "endereco": "R. Dr. Manoel Borba, 162 - Centro, Vicência, 55850-000",
+          "telefone": "(81) 99833-9386",
+          "profissional": "Mercia Cristina do Nascimento"
+        },
+        {
+          "nome": "Cozinha Comunitária: Rita Rosa de Oliveira Silva",
+          "endereco": "João Gomes, Estr. de Trigueiros, S/N, Vicência, 55850-000",
+          "telefone": "(81) 99791-2920",
+          "profissional": "Luzinete Felisberto da Silva"
+        }
+      ]
+    },
+    {
+      "nome": "Vitória de Santo Antão",
+      "svg_id": "vitoria_de_santo_antao",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 144243,
+      "area_km2": 373.3,
+      "hab_por_cozinha": 72122,
+      "cozinhas_por_100k": 1.39,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Vitória de Santo Antão II",
+          "endereco": "Rua São João Batista, nº 18.Pirituba - Vitória de Santo Antão, 55604-060",
+          "telefone": "(81) 99971-5606  (81) 3145-0505",
+          "profissional": "José Adherval de Barros"
+        },
+        {
+          "nome": "Cozinha Comunitária: Maria Gilvanete Nunes Santiago",
+          "endereco": "Rua Dom João Costa, nº1192, Livramento, Vitória De Santo Antão, 55604-060",
+          "telefone": "(81) 98826-4324",
+          "profissional": "Jessica Thamires Ferreira Pereira"
+        }
+      ]
+    },
+    {
+      "nome": "Xexéu",
+      "svg_id": "xexeu",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 1,
+      "populacao_2025": 11699,
+      "area_km2": 110.81,
+      "hab_por_cozinha": 5850,
+      "cozinhas_por_100k": 17.1,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária de Xexéu II",
+          "endereco": "Rua Júlio Joaquim de Gouveia, s/n, Campos Frios, Xexéu, 55555-000",
+          "telefone": "(81) 99298-0872 / (81) 97319-3821",
+          "profissional": "Maria Gorete Ludovico de Lima"
+        },
+        {
+          "nome": "Cozinha Comunitária: Genilda Moura de Andrade",
+          "endereco": "Rua Gercino Gonçalves, S/N, Xexéu, 55555-000",
+          "telefone": "(81) 99730-44826",
+          "profissional": "Raniely Firmino da Silveira"
+        }
+      ]
+    },
+    {
+      "nome": "Água Preta",
+      "svg_id": "agua_preta",
+      "regiao": "RD 10 - Mata Sul",
+      "macrorregiao": "Zona da Mata",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 2,
+      "em_implantacao": 0,
+      "populacao_2025": 26981,
+      "area_km2": 531.93,
+      "hab_por_cozinha": 13490,
+      "cozinhas_por_100k": 7.41,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária Maria Neide Pereira Correia (DONA NEIDE)",
+          "endereco": "Usina Santa Terezinha, Rua Cachoeira, Rua 01, Assembleia Renovada, 55550-000",
+          "telefone": "81997597139,0",
+          "profissional": "Juliete Ravane Souza de Oliveira"
+        },
+        {
+          "nome": "Cozinha Comunitária: Edenilda Maria Oliveira dos Santos",
+          "endereco": "Pça. dos Três Poderes, 3229 - Água Preta, Bairro: Centro, 55550-000",
+          "telefone": "81997597139,0",
+          "profissional": "Juliete Ravane Souza de Oliveira"
+        }
+      ]
+    },
+    {
+      "nome": "Águas Belas",
+      "svg_id": "aguas_belas",
+      "regiao": "RD 07 - Agreste Meridional",
+      "macrorregiao": "Agreste",
+      "eh_distrito_estadual": false,
+      "status": "funcionando",
+      "em_funcionamento": 1,
+      "em_implantacao": 1,
+      "populacao_2025": 43822,
+      "area_km2": 885.99,
+      "hab_por_cozinha": 43822,
+      "cozinhas_por_100k": 2.28,
+      "cozinhas": [
+        {
+          "nome": "Cozinha Comunitária: Edvalda Wanderley de Lima",
+          "endereco": "Rua Santa Terezinha, 66, Águas Belas, Bairro: Centro, 55340-000",
+          "telefone": "(87) 98168-5938",
+          "profissional": "Aile Taveira Silva"
+        }
+      ]
+    }
+  ]
+}

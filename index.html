@@ -1,0 +1,2516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evolução do Bom Prato em Pernambuco | Jamildo.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --azul: #024796;
+      --azul-profundo: #041d42;
+      --laranja: #f83d03;
+      --laranja-hover: #ff5521;
+      --papel: #f6f4ef;
+      --card: #ffffff;
+      --borda: #e2e8f0;
+      --texto: #0f172a;
+      --subtexto: #475569;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--papel);
+      color: var(--texto);
+      line-height: 1.5;
+      padding: 12px 10px 28px;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+
+    /* PALCO EDITORIAL PRINCIPAL */
+    .hero-stage {
+      background: radial-gradient(circle at 50% 0%, #0b3c7d 0%, #05224c 54%, #031531 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 20px 20px 18px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(3, 21, 49, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+
+    .brand-logo {
+      height: 25px;
+      width: auto;
+      display: block;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.32rem, 2.3vw, 1.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    .hero-accent-line {
+      width: 44px;
+      height: 3px;
+      border-radius: 99px;
+      background: var(--laranja);
+    }
+
+    /* Controles de evolucao no topo */
+    .evo-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .stage-group {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .stage-btn {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.78);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .stage-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .stage-btn.active {
+      background: #ffffff;
+      color: var(--azul-profundo);
+    }
+
+    .stage-btn .pill-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    .stage-btn.active .pill-num {
+      background: var(--laranja);
+      color: #ffffff;
+    }
+
+    @keyframes ctaNudge {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 6px 18px rgba(248, 61, 3, 0.42), 0 0 0 0 rgba(248, 61, 3, 0.55);
+      }
+      45% {
+        transform: translateY(-2px) scale(1.04);
+        box-shadow: 0 10px 24px rgba(248, 61, 3, 0.55), 0 0 0 10px rgba(248, 61, 3, 0);
+      }
+      70% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 6px 18px rgba(248, 61, 3, 0.42), 0 0 0 0 rgba(248, 61, 3, 0);
+      }
+    }
+
+    .btn-play {
+      background: var(--laranja);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(248, 61, 3, 0.42);
+      transition: background 0.16s ease, transform 0.14s ease;
+      animation: ctaNudge 2.1s ease-in-out infinite;
+    }
+
+    .btn-play:hover {
+      background: var(--laranja-hover);
+      animation: none;
+      transform: translateY(-1px) scale(1.03);
+    }
+
+    .btn-play:disabled {
+      opacity: 0.72;
+      cursor: wait;
+      animation: none;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn-play, .leste-callout.show { animation: none !important; }
+    }
+
+    /* Placar dinamico */
+    .stage-headline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: center;
+      gap: 6px 11px;
+      margin-bottom: 12px;
+    }
+
+    .big-counter {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.9rem, 3.8vw, 2.7rem);
+      font-weight: 700;
+      color: var(--laranja);
+      line-height: 1;
+    }
+
+    .counter-caption {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 500;
+    }
+
+    /* Filtro de regioes e metrica DIRETO NO MAPA */
+    .map-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 7px 10px;
+      margin-bottom: 10px;
+    }
+
+    .region-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .region-tab {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: rgba(255, 255, 255, 0.84);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .region-tab:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    .region-tab.active {
+      background: var(--laranja);
+      border-color: var(--laranja);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(248, 61, 3, 0.35);
+    }
+
+    .metric-switch {
+      display: inline-flex;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .metric-btn {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.76);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .metric-btn.active {
+      background: #ffffff;
+      color: var(--azul-profundo);
+    }
+
+    /* Acoes rapidas junto ao mapa (Mostrar/Ocultar pratos sempre visivel + Limpar filtros) */
+    .map-quick-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .quick-action-btn {
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.09);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 11.8px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .quick-action-btn.visible {
+      display: inline-flex;
+    }
+
+    .quick-action-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .quick-action-btn.is-off {
+      background: rgba(248, 61, 3, 0.2);
+      border-color: rgba(248, 61, 3, 0.72);
+      color: #ffd8c7;
+    }
+
+    .quick-action-btn.reset-btn {
+      border-color: rgba(248, 61, 3, 0.55);
+      background: rgba(248, 61, 3, 0.14);
+      color: #ffe4d6;
+    }
+
+    .quick-action-btn.reset-btn:hover {
+      background: var(--laranja);
+      border-color: var(--laranja);
+      color: #ffffff;
+    }
+
+    /* Aviso contextual de zoom/pratos e modo de cor */
+    .map-hint {
+      text-align: center;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.84);
+      margin-bottom: 8px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .map-hint.pop-mode {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(125, 211, 252, 0.42);
+      color: #e0f2fe;
+    }
+
+    .map-hint strong { color: #ffffff; }
+
+    /* Palco SVG + notificacao flutuante perto do Leste */
+    .map-stage-outer {
+      position: relative;
+      width: 100%;
+    }
+
+    .map-canvas {
+      position: relative;
+      width: 100%;
+      padding: 4px;
+    }
+
+    @keyframes calloutPop {
+      0%   { opacity: 0; transform: translateY(10px) scale(0.92); }
+      70%  { opacity: 1; transform: translateY(-2px) scale(1.03); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes dotPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(248, 61, 3, 0.65); }
+      60%      { transform: scale(1.12); box-shadow: 0 0 0 7px rgba(248, 61, 3, 0); }
+    }
+
+    .leste-callout {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 12;
+      display: none;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--azul-profundo);
+      border: 2px solid var(--laranja);
+      border-radius: 999px;
+      padding: 8px 14px 8px 11px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(2, 16, 36, 0.55);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .leste-callout.show {
+      display: inline-flex;
+      animation: calloutPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .leste-callout:hover {
+      background: #fff4f0;
+      transform: translateY(-2px);
+    }
+
+    .leste-callout-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--laranja);
+      flex-shrink: 0;
+      animation: dotPulse 1.8s ease-out infinite;
+    }
+
+    .leste-callout-cta {
+      color: var(--laranja);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    @keyframes cardFlash {
+      0%   { box-shadow: 0 0 0 0 rgba(248, 61, 3, 0.55); }
+      40%  { box-shadow: 0 0 0 6px rgba(248, 61, 3, 0.35); }
+      100% { box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04); }
+    }
+
+    .insight-card.highlight-flash {
+      animation: cardFlash 1.6s ease-out;
+    }
+
+    .map-canvas svg {
+      width: 100%;
+      height: auto;
+      max-height: 490px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .mun-shape,
+    .mun-shape path {
+      transition: fill 0.25s ease, opacity 0.25s ease, stroke 0.18s ease;
+      cursor: pointer;
+    }
+
+    .mun-shape:hover,
+    .mun-shape:hover path {
+      stroke: #ffffff !important;
+      stroke-opacity: 1 !important;
+      stroke-width: 2.4 !important;
+    }
+
+    .mun-shape.selected,
+    .mun-shape.selected path {
+      stroke: var(--laranja) !important;
+      stroke-opacity: 1 !important;
+      stroke-width: 3.6 !important;
+    }
+
+    .mun-shape.dimmed,
+    .mun-shape.dimmed path {
+      opacity: 0.12;
+    }
+
+    /* Animacoes SVG (Skill: Pop-in Elastico + Onda de Radar) */
+    @keyframes popInPlate {
+      0%   { opacity: 0; transform: scale(0); }
+      72%  { opacity: 1; transform: scale(1.22); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes pulseRadar {
+      0%   { opacity: 0.85; transform: scale(0.45); }
+      100% { opacity: 0;    transform: scale(2.6); }
+    }
+
+    .plate-marker {
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .plate-marker.animar-pin {
+      animation: popInPlate 0.48s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .radar-ring {
+      pointer-events: none;
+      fill: none;
+      stroke: #ff7847;
+      stroke-width: 2.2;
+      opacity: 0;
+      transform: scale(0.45);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .radar-ring.animar-radar {
+      animation: pulseRadar 1.2s ease-out 1 forwards;
+    }
+
+    /* Legenda limpa do mapa */
+    .hero-bottom-bar {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 14px;
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .swatch-hatch {
+      background: repeating-linear-gradient(
+        -45deg,
+        #1e4e8c,
+        #1e4e8c 3px,
+        #93c5fd 3px,
+        #93c5fd 6px
+      );
+    }
+
+    .hero-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-meta-pill strong {
+      color: #ffffff;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* BLOCO EDITORIAL: POR QUE PARECE TER MAIS PERTO DA RMR? (DADO POPULACIONAL) */
+    .insight-card {
+      margin-top: 12px;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-left: 4px solid var(--laranja);
+      border-radius: 14px;
+      padding: 15px 18px;
+    }
+
+    .insight-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .insight-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--texto);
+    }
+
+    .insight-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--azul);
+      background: #eff6ff;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .insight-text {
+      font-size: 13px;
+      color: var(--subtexto);
+      margin-bottom: 12px;
+    }
+
+    .macro-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .macro-card {
+      border: 1.5px solid #e2e8f0;
+      background: #f8fafc;
+      border-radius: 11px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      text-align: left;
+      font-family: inherit;
+    }
+
+    .macro-card:hover {
+      border-color: var(--azul);
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .macro-card.active {
+      border-color: var(--laranja);
+      background: #fff5f2;
+    }
+
+    .macro-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--azul);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .macro-card.active .macro-name { color: var(--laranja); }
+
+    .macro-main {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--texto);
+      line-height: 1.1;
+    }
+
+    .macro-ratio {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--laranja);
+      margin-top: 4px;
+    }
+
+    .macro-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Faixa editorial compacta de numeros reais */
+    .numbers-ribbon {
+      margin-top: 12px;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-radius: 14px;
+      padding: 12px 16px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .ribbon-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-left: 11px;
+      border-left: 3px solid var(--azul);
+    }
+
+    .ribbon-item.accent { border-left-color: var(--laranja); }
+    .ribbon-item.soft { border-left-color: #94a3b8; }
+
+    .ribbon-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--texto);
+      line-height: 1.15;
+    }
+
+    .ribbon-item.accent .ribbon-val { color: var(--laranja); }
+
+    .ribbon-lbl {
+      font-size: 11.5px;
+      color: var(--subtexto);
+      line-height: 1.3;
+    }
+
+    /* Area de consulta e ficha */
+    .explorer-section {
+      margin-top: 12px;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-radius: 16px;
+      padding: 16px 18px 18px;
+    }
+
+    .explorer-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      min-width: 210px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 10px 34px 10px 36px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13.5px;
+      color: var(--texto);
+      background: #f8fafc;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--azul);
+      background: #ffffff;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 17px;
+      cursor: pointer;
+      display: none;
+      padding: 2px 6px;
+    }
+
+    .search-clear.show { display: block; }
+
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16);
+      max-height: 260px;
+      overflow-y: auto;
+      z-index: 60;
+      display: none;
+    }
+
+    .search-dropdown.open { display: block; }
+
+    .search-opt {
+      padding: 9px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 13px;
+    }
+
+    .search-opt:last-child { border-bottom: none; }
+    .search-opt:hover { background: #f8fafc; }
+
+    .search-opt-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .status-pill {
+      border: 1px solid var(--borda);
+      background: #f8fafc;
+      color: var(--subtexto);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .status-pill:hover {
+      border-color: var(--azul);
+      color: var(--azul);
+    }
+
+    .status-pill.active {
+      background: var(--azul);
+      border-color: var(--azul);
+      color: #ffffff;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 16px;
+    }
+
+    .panel-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px 15px;
+    }
+
+    .section-subtitle {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--azul);
+      margin-bottom: 9px;
+    }
+
+    .section-subtitle.spaced { margin-top: 14px; }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .city-chip {
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--texto);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .city-chip:hover {
+      border-color: var(--laranja);
+      background: #fff4f0;
+      color: var(--laranja);
+    }
+
+    .city-chip.impl-chip {
+      border-style: dashed;
+      border-color: #60a5fa;
+      background: #eff6ff;
+      color: var(--azul);
+    }
+
+    .city-chip.impl-chip:hover {
+      background: var(--azul);
+      color: #ffffff;
+      border-style: solid;
+    }
+
+    .rank-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .rank-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 10px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      background: #ffffff;
+      cursor: pointer;
+      font-size: 12.5px;
+      transition: border-color 0.14s, transform 0.12s;
+    }
+
+    .rank-row:hover {
+      border-color: var(--laranja);
+      transform: translateX(2px);
+    }
+
+    .rank-count {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      color: var(--laranja);
+      white-space: nowrap;
+    }
+
+    .noronha-inline {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--subtexto);
+      padding-top: 10px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .link-btn {
+      border: none;
+      background: transparent;
+      color: var(--azul);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Ficha detalhada */
+    .detail-box {
+      border: 1.5px solid var(--azul);
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: #ffffff;
+    }
+
+    .detail-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .detail-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
+      color: var(--texto);
+      line-height: 1.2;
+    }
+
+    .detail-rd {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .btn-back {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: var(--texto);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn-back:hover {
+      border-color: var(--azul);
+      color: var(--azul);
+    }
+
+    .detail-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .d-metric {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+
+    .d-metric-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--texto);
+    }
+
+    .d-metric-val.orange { color: var(--laranja); }
+    .d-metric-val.blue { color: var(--azul); }
+
+    .d-metric-lbl {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .kitchen-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 10px;
+    }
+
+    .kitchen-item {
+      border: 1px solid #e2e8f0;
+      border-left: 3px solid var(--laranja);
+      border-radius: 10px;
+      padding: 11px 13px;
+      background: #fafaf9;
+    }
+
+    .kitchen-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--texto);
+      margin-bottom: 5px;
+    }
+
+    .kitchen-meta {
+      font-size: 12px;
+      color: var(--subtexto);
+      margin-top: 2px;
+    }
+
+    .kitchen-meta a {
+      color: var(--azul);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .empty-state {
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 13px;
+      color: var(--subtexto);
+    }
+
+    .map-tooltip {
+      position: fixed;
+      pointer-events: none;
+      background: rgba(4, 29, 66, 0.96);
+      color: #ffffff;
+      padding: 8px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 12px;
+      line-height: 1.38;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+      z-index: 120;
+      display: none;
+      max-width: 265px;
+    }
+
+    .map-tooltip strong {
+      display: block;
+      font-size: 13px;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .footer-note {
+      margin-top: 12px;
+      background: var(--card);
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 12px 16px;
+      font-size: 11.8px;
+      color: var(--subtexto);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footer-note strong { color: var(--texto); }
+    .footer-note a { color: var(--azul); text-decoration: none; font-weight: 600; }
+    .footer-note a:hover { text-decoration: underline; }
+
+    @media (max-width: 780px) {
+      .macro-grid,
+      .numbers-ribbon,
+      .detail-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .overview-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-stage {
+        padding: 16px 14px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- PALCO PRINCIPAL: LOGO NO MEIO + TITULO CURTO + EVOLUCAO + FILTRO POR REGIAO NO MAPA -->
+    <section class="hero-stage">
+      <div class="hero-top">
+        <img
+          class="brand-logo"
+          src="https://jamildo.com/media/uploads/brancologojamildo_6xe6mA0.png"
+          alt="Jamildo.com"
+          onerror="this.src='https://jamildo.com/media/uploads/logojamildo.png'"
+        />
+        <h1>Evolução do Bom Prato</h1>
+        <div class="hero-accent-line"></div>
+      </div>
+
+      <div class="evo-controls" aria-label="Linha do tempo no mapa">
+        <button class="btn-play" id="btn-play-anim">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+          Ver expansão
+        </button>
+
+        <div class="stage-group" role="group" aria-label="Marcos históricos">
+          <button class="stage-btn" data-stage="2023" id="btn-stage-2023">
+            2023 <span class="pill-num">55</span>
+          </button>
+          <button class="stage-btn" data-stage="set2025" id="btn-stage-set2025">
+            Set/2025 <span class="pill-num">219</span>
+          </button>
+          <button class="stage-btn active" data-stage="hoje" id="btn-stage-hoje">
+            Hoje <span class="pill-num" id="pill-hoje">...</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage-headline">
+        <span class="big-counter" id="stage-counter">...</span>
+        <span class="counter-caption" id="stage-caption">cozinhas em funcionamento hoje na API (169 de 184 municípios)</span>
+      </div>
+
+      <!-- FILTRO DE REGIAO DIRETO NO MAPA + METRICA POR POPULACAO -->
+      <div class="map-toolbar">
+        <div class="region-tabs" role="group" aria-label="Filtrar mapa por região">
+          <button class="region-tab active" data-macro="todas">Todo PE</button>
+          <button class="region-tab" data-macro="RMR">RMR</button>
+          <button class="region-tab" data-macro="Zona da Mata">Zona da Mata</button>
+          <button class="region-tab" data-macro="Agreste">Agreste</button>
+          <button class="region-tab" data-macro="Sertão">Sertão</button>
+        </div>
+        <div class="metric-switch" role="group" aria-label="Modo de cor do mapa">
+          <button class="metric-btn active" data-metric="total">Nº de cozinhas</button>
+          <button class="metric-btn" data-metric="populacao">Tamanho da população</button>
+        </div>
+      </div>
+
+      <div class="map-quick-actions" id="map-quick-actions" aria-label="Atalhos rápidos do mapa">
+        <button type="button" class="quick-action-btn visible" id="btn-toggle-plates">
+          Mostrar pratos
+        </button>
+        <button type="button" class="quick-action-btn reset-btn" id="btn-reset-filters">
+          × Limpar filtros
+        </button>
+      </div>
+
+      <div class="map-hint" id="map-hint">
+        Selecione uma <strong>região acima</strong> para dar zoom e ver os pratos em destaque, ou clique em <strong>Ver expansão</strong>.
+      </div>
+
+      <div class="map-stage-outer">
+        <div class="map-canvas" id="map-stage">
+          <div style="padding:54px 12px;text-align:center;color:rgba(255,255,255,0.7);font-size:13px;">
+            Carregando mapa de Pernambuco...
+          </div>
+        </div>
+        <button type="button" class="leste-callout" id="leste-callout" aria-label="Entenda por que o Leste parece concentrar mais cozinhas">
+          <span class="leste-callout-dot" aria-hidden="true"></span>
+          <span>Tá achando muito pra cá?</span>
+          <span class="leste-callout-cta">Entenda ↓</span>
+        </button>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="map-legend" id="map-legend">
+          <span class="legend-item">
+            <svg width="24" height="17" viewBox="0 0 120 86" aria-hidden="true">
+              <path d="M16 14 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v16.5 c0 4.8-2.4 7.3-4.6 8.2 v27.8 c0 2.5-3.2 2.5-3.2 0 v-27.8 c-2.2-0.9-4.6-3.4-4.6-8.2 z" fill="#f83d03" stroke="#ffffff" stroke-width="2"/>
+              <circle cx="60" cy="42" r="29" fill="#f83d03" stroke="#ffffff" stroke-width="2.2"/>
+              <circle cx="60" cy="42" r="19" fill="#fff4ee"/>
+              <path d="M97 13.5 c5.8 1.5 8.5 9.5 8.5 22.5 v11.5 h-3.8 v19 c0 2.5-4.7 2.5-4.7 0 z" fill="#f83d03" stroke="#ffffff" stroke-width="2"/>
+            </svg>
+            Prato = município com cozinha ativa
+          </span>
+          <span class="legend-item"><span class="swatch" id="sw-1" style="background:#93c5fd;"></span> <span id="leg-1">1 cozinha</span></span>
+          <span class="legend-item"><span class="swatch" id="sw-2" style="background:#3b82f6;"></span> <span id="leg-2">2 cozinhas</span></span>
+          <span class="legend-item"><span class="swatch" id="sw-3" style="background:#1d4ed8;"></span> <span id="leg-3">3+ cozinhas</span></span>
+          <span class="legend-item" id="leg-pop4-wrap" style="display:none;"><span class="swatch" style="background:#e0f2fe;border-color:#38bdf8;"></span> <span>150 mil+ hab.</span></span>
+          <span class="legend-item" id="leg-impl-wrap"><span class="swatch swatch-hatch"></span> Só implantação</span>
+          <span class="legend-item" id="leg-sem-wrap"><span class="swatch" style="background:#1b3254;"></span> Sem unidade</span>
+        </div>
+        <div class="hero-meta-pill">
+          Meta 2025 (300): <strong id="meta-pct">...</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLICACAO EDITORIAL: ILUSAO TERRITORIAL VS POPULACAO REAL (IBGE 2025) -->
+    <section class="insight-card" id="explicacao-leste" aria-label="Comparativo regional por população">
+      <div class="insight-head">
+        <div class="insight-title">Por que o Leste parece concentrar mais cozinhas, mas a RMR tem a menor cobertura por habitante?</div>
+        <span class="insight-tag">Cruzamento com População IBGE 2025</span>
+      </div>
+      <p class="insight-text">
+        No mapa inteiro, os municípios da <strong>Zona da Mata</strong> (área média de 195 km²) e do <strong>Agreste</strong> (342 km²) são geograficamente muito menores e colados uns nos outros, enquanto os do <strong>Sertão</strong> têm em média 1.116 km². Quando cruzamos as cozinhas com a população estimada (IBGE 2025), o cenário se inverte na <strong>Região Metropolitana do Recife (RMR)</strong>: ela concentra 41% dos pernambucanos, mas soma apenas 14 unidades ativas na base estadual (1 cozinha para cada 283 mil moradores). Clique em uma região para aproximar o mapa e ver os pratos:
+      </p>
+      <div class="macro-grid" id="macro-grid"></div>
+    </section>
+
+    <!-- FAIXA COMPACTA DE NUMEROS GERAIS -->
+    <section class="numbers-ribbon" aria-label="Resumo dos números oficiais">
+      <div class="ribbon-item accent">
+        <span class="ribbon-val" id="kpi-func">...</span>
+        <span class="ribbon-lbl" id="kpi-func-sub">cozinhas em funcionamento</span>
+      </div>
+      <div class="ribbon-item">
+        <span class="ribbon-val" id="kpi-impl">...</span>
+        <span class="ribbon-lbl" id="kpi-impl-sub">em implantação</span>
+      </div>
+      <div class="ribbon-item soft">
+        <span class="ribbon-val" id="kpi-sem">...</span>
+        <span class="ribbon-lbl">sem unidade (184 municípios + Noronha)</span>
+      </div>
+      <div class="ribbon-item">
+        <span class="ribbon-val" id="kpi-refeicoes">...</span>
+        <span class="ribbon-lbl">refeições acumuladas na API</span>
+      </div>
+    </section>
+
+    <!-- CONSULTA DE MUNICIPIOS + FICHA OFICIAL -->
+    <section class="explorer-section" aria-label="Consulta por município">
+      <div class="explorer-top">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input
+            type="text"
+            id="search-input"
+            class="search-input"
+            placeholder="Pesquise seu município (ex: Recife, Caruaru, Petrolina, Bonito...)"
+            autocomplete="off"
+          />
+          <button type="button" class="search-clear" id="search-clear" title="Limpar busca">&times;</button>
+          <div class="search-dropdown" id="search-dropdown"></div>
+        </div>
+
+        <div class="status-pills" role="group" aria-label="Filtrar por situação">
+          <button class="status-pill active" data-filter="todos">Todos</button>
+          <button class="status-pill" data-filter="funcionando">Funcionando</button>
+          <button class="status-pill" data-filter="implantacao">Só implantação</button>
+          <button class="status-pill" data-filter="sem_unidade">Sem unidade</button>
+        </div>
+      </div>
+
+      <div id="detail-panel" aria-live="polite">
+        <div style="color:#64748b;font-size:13px;">Carregando dados municipais...</div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <div>
+        <strong>Fontes oficiais:</strong> API pública do Programa Bom Prato, Governo de Pernambuco
+        (<a href="https://bomprato.pe.gov.br" target="_blank" rel="noopener noreferrer">bomprato.pe.gov.br</a>), sincronizada em <strong id="sync-text">...</strong>; estimativa populacional IBGE 2025 (base IPS Brasil 2026).
+        Marcos históricos anteriores (55 unidades em 2023 e 219 em setembro de 2025) registrados pela cobertura do <strong>jamildo.com</strong>.
+      </div>
+      <div>
+        <strong>Nota metodológica:</strong> os números refletem diretamente a API oficial do Programa Bom Prato do Governo de Pernambuco e podem apresentar um pequeno atraso (delay) entre entregas recentes e a atualização na base do Estado.
+      </div>
+    </footer>
+  </div>
+
+  <div class="map-tooltip" id="map-tooltip"></div>
+
+  <script>
+    (function () {
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const FULL_VIEWBOX = [0, 0, 1902, 819];
+
+      let DATA = null;
+      let bySvgId = {};
+      let orderedActiveLocs = [];
+      let renderedPlateIds = new Set();
+      let svgEl = null;
+      let platesLayer = null;
+      let currentViewBox = [...FULL_VIEWBOX];
+      let vbAnimFrame = null;
+
+      let currentStage = "hoje";
+      let currentMacro = "todas";
+      let currentMetric = "total";
+      let currentFilter = "todos";
+      let selectedSvgId = null;
+      let platesHidden = false;
+      let animTimers = [];
+
+      const $ = (id) => document.getElementById(id);
+
+      function norm(str) {
+        return (str || "")
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "");
+      }
+
+      function fmtNum(n) {
+        return Number(n || 0).toLocaleString("pt-BR");
+      }
+
+      function fmtMilhoes(n) {
+        const val = Number(n || 0);
+        if (val >= 1000000) {
+          return (val / 1000000).toFixed(1).replace(".", ",") + " milhões";
+        }
+        return fmtNum(val);
+      }
+
+      // Cor por numero de cozinhas OU por tamanho da populacao IBGE 2025 (sem amarelo)
+      function getFillValue(loc) {
+        if (!loc) return "#1b3254";
+
+        if (currentMetric === "populacao") {
+          const pop = loc.populacao_2025 || 0;
+          if (pop >= 150000) return "#e0f2fe";
+          if (pop >= 60000) return "#38bdf8";
+          if (pop >= 20000) return "#2563eb";
+          return "#18355c";
+        }
+
+        if (loc.em_funcionamento === 0 && loc.em_implantacao > 0) return "url(#hatch-implantacao)";
+        if (loc.em_funcionamento === 0) return "#1b3254";
+        if (loc.em_funcionamento >= 3) return "#1d4ed8";
+        if (loc.em_funcionamento === 2) return "#3b82f6";
+        return "#93c5fd";
+      }
+
+      function setElementStyle(el, loc) {
+        if (!el) return;
+        const fillVal = getFillValue(loc);
+        const strokeColor = currentMetric === "populacao"
+          ? "#062148"
+          : (loc && loc.status === "sem_unidade" ? "#3b5882" : "#062148");
+        const targets = el.tagName.toLowerCase() === "g" ? Array.from(el.querySelectorAll("path")) : [el];
+        targets.forEach((p) => {
+          if (p.getAttribute("fill") !== "none") {
+            p.style.fill = fillVal;
+          }
+          p.style.stroke = strokeColor;
+          p.style.strokeOpacity = "0.78";
+          p.style.strokeWidth = currentMacro === "todas" ? "1.1" : "0.85";
+        });
+      }
+
+      function getGeometryPath(el) {
+        if (!el) return null;
+        if (el.tagName.toLowerCase() === "path") return el;
+        const paths = Array.from(el.querySelectorAll("path"));
+        if (!paths.length) return null;
+        let best = paths[0];
+        let bestArea = 0;
+        for (const p of paths) {
+          try {
+            const b = p.getBBox();
+            const area = b.width * b.height;
+            if (area > bestArea) {
+              bestArea = area;
+              best = p;
+            }
+          } catch (_) {}
+        }
+        return best;
+      }
+
+      function getCenterInsideMunicipality(el) {
+        const path = getGeometryPath(el);
+        if (!path || !svgEl) return null;
+        let bbox;
+        try {
+          bbox = path.getBBox();
+        } catch (_) {
+          return null;
+        }
+        if (!bbox || bbox.width <= 0 || bbox.height <= 0) return null;
+
+        const pt = svgEl.createSVGPoint();
+        pt.x = bbox.x + bbox.width / 2;
+        pt.y = bbox.y + bbox.height / 2;
+        if (typeof path.isPointInFill === "function") {
+          try {
+            if (path.isPointInFill(pt)) return { x: pt.x, y: pt.y, bbox };
+          } catch (_) {}
+          // Se o centro da bbox cair fora (municipio em formato de L/C), busca ponto interior proximo ao centro
+          for (let r = 0.08; r <= 0.42; r += 0.06) {
+            for (let a = 0; a < Math.PI * 2; a += Math.PI / 6) {
+              pt.x = bbox.x + bbox.width * (0.5 + Math.cos(a) * r);
+              pt.y = bbox.y + bbox.height * (0.5 + Math.sin(a) * r);
+              try {
+                if (path.isPointInFill(pt)) return { x: pt.x, y: pt.y, bbox };
+              } catch (_) {}
+            }
+          }
+        }
+        return { x: bbox.x + bbox.width / 2, y: bbox.y + bbox.height / 2, bbox };
+      }
+
+      // Injeta hachura + icone SVG REAL de prato + garfo + faca em laranja SEM bolinha de fundo e COM sombra real
+      function ensureSvgDefs() {
+        let defs = svgEl.querySelector("defs");
+        if (!defs) {
+          defs = document.createElementNS(SVG_NS, "defs");
+          svgEl.insertBefore(defs, svgEl.firstChild);
+        }
+
+        const extraDefs = `
+          <pattern id="hatch-implantacao" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <rect width="12" height="12" fill="#1e4e8c"/>
+            <line x1="0" y1="0" x2="0" y2="12" stroke="#93c5fd" stroke-width="5"/>
+          </pattern>
+          <filter id="sombra-prato-real" x="-30%" y="-30%" width="160%" height="170%">
+            <feDropShadow dx="0" dy="4.2" stdDeviation="3" flood-color="#020617" flood-opacity="0.58"/>
+            <feDropShadow dx="0" dy="1.4" stdDeviation="1.1" flood-color="#020617" flood-opacity="0.36"/>
+          </filter>
+          <linearGradient id="prato-borda-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ff6b35"/>
+            <stop offset="55%" stop-color="#f83d03"/>
+            <stop offset="100%" stop-color="#c42c00"/>
+          </linearGradient>
+          <radialGradient id="prato-centro-grad" cx="42%" cy="35%" r="65%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="68%" stop-color="#fff4ee"/>
+            <stop offset="100%" stop-color="#ffd5c2"/>
+          </radialGradient>
+          <linearGradient id="talher-laranja-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ff7847"/>
+            <stop offset="50%" stop-color="#f83d03"/>
+            <stop offset="100%" stop-color="#b82900"/>
+          </linearGradient>
+          <symbol id="jamildo-plate-icon" viewBox="0 0 120 86">
+            <g filter="url(#sombra-prato-real)">
+              <path d="M16 14 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v15 h2.1 v-15 c0-1.2 2.2-1.2 2.2 0 v16.5 c0 4.8-2.4 7.3-4.6 8.2 v27.8 c0 2.5-3.2 2.5-3.2 0 v-27.8 c-2.2-0.9-4.6-3.4-4.6-8.2 z"
+                    fill="url(#talher-laranja-grad)" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+              <circle cx="60" cy="42" r="29" fill="url(#prato-borda-grad)" stroke="#ffffff" stroke-width="1.8"/>
+              <circle cx="60" cy="42" r="20.5" fill="#b82900" opacity="0.28"/>
+              <circle cx="60" cy="42.8" r="19.2" fill="url(#prato-centro-grad)"/>
+              <path d="M46 31 a18 18 0 0 1 24 -4" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.78"/>
+              <path d="M97 13.5 c5.8 1.5 8.5 9.5 8.5 22.5 v11.5 h-3.8 v19 c0 2.5-4.7 2.5-4.7 0 z"
+                    fill="url(#talher-laranja-grad)" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+            </g>
+          </symbol>
+        `;
+        defs.insertAdjacentHTML("beforeend", extraDefs);
+      }
+
+      // Animacao suave do viewBox do SVG para dar zoom na macrorregiao escolhida
+      function animateViewBoxTo(targetVB, durationMs = 520) {
+        if (vbAnimFrame) cancelAnimationFrame(vbAnimFrame);
+        const startVB = [...currentViewBox];
+        const startTime = performance.now();
+
+        function tick(now) {
+          const t = Math.min(1, (now - startTime) / durationMs);
+          const ease = 1 - Math.pow(1 - t, 3);
+          const next = startVB.map((v, i) => v + (targetVB[i] - v) * ease);
+          currentViewBox = next;
+          svgEl.setAttribute("viewBox", next.map((v) => v.toFixed(1)).join(" "));
+          if (t < 1) {
+            vbAnimFrame = requestAnimationFrame(tick);
+          } else {
+            vbAnimFrame = null;
+          }
+        }
+        vbAnimFrame = requestAnimationFrame(tick);
+      }
+
+      function computeRegionViewBox(macroKey) {
+        if (macroKey === "todas") return [...FULL_VIEWBOX];
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        DATA.localidades.forEach((loc) => {
+          if (loc.macrorregiao !== macroKey) return;
+          const el = svgEl.getElementById(loc.svg_id);
+          if (!el) return;
+          try {
+            const b = el.getBBox();
+            if (b.width > 0 && b.height > 0) {
+              minX = Math.min(minX, b.x);
+              minY = Math.min(minY, b.y);
+              maxX = Math.max(maxX, b.x + b.width);
+              maxY = Math.max(maxY, b.y + b.height);
+            }
+          } catch (_) {}
+        });
+        if (!isFinite(minX)) return [...FULL_VIEWBOX];
+
+        const w = maxX - minX;
+        const h = maxY - minY;
+        const padX = Math.max(36, w * 0.14);
+        const padY = Math.max(30, h * 0.16);
+        let vx = minX - padX;
+        let vy = minY - padY;
+        let vw = w + padX * 2;
+        let vh = h + padY * 2;
+
+        // Mantem proporcao agradavel para nao esticar demais a altura no zoom da RMR/Mata
+        const minAspect = 1.65;
+        if (vw / vh < minAspect) {
+          const targetW = vh * minAspect;
+          vx -= (targetW - vw) / 2;
+          vw = targetW;
+        }
+        return [vx, vy, vw, vh];
+      }
+
+      function setLesteCalloutVisible(show) {
+        const el = $("leste-callout");
+        if (!el) return;
+        el.classList.toggle("show", Boolean(show) && !platesHidden);
+      }
+
+      function arePlatesCurrentlyShown() {
+        return renderedPlateIds.size > 0 && !platesHidden;
+      }
+
+      function updateQuickActionButtons() {
+        const platesShown = arePlatesCurrentlyShown();
+        const hasAnyFilter =
+          currentMacro !== "todas" ||
+          currentMetric !== "total" ||
+          currentFilter !== "todos" ||
+          selectedSvgId !== null ||
+          currentStage !== "hoje";
+
+        const toggleBtn = $("btn-toggle-plates");
+        const resetBtn = $("btn-reset-filters");
+        if (!toggleBtn || !resetBtn) return;
+
+        // Botao Mostrar/Ocultar pratos fica SEMPRE visivel perto do mapa
+        toggleBtn.classList.add("visible");
+        toggleBtn.classList.toggle("is-off", !platesShown);
+        toggleBtn.textContent = platesShown ? "Ocultar pratos" : "Mostrar pratos";
+
+        resetBtn.classList.toggle("visible", hasAnyFilter);
+      }
+
+      function togglePlatesVisibility() {
+        if (arePlatesCurrentlyShown()) {
+          // Oculta os pratos atuais sem perder a selecao
+          platesHidden = true;
+          if (platesLayer) platesLayer.style.display = "none";
+          setLesteCalloutVisible(false);
+          updateQuickActionButtons();
+          return;
+        }
+
+        // Mostrar pratos: se ja existem no DOM (estavam ocultos), apenas reexibe; senao renderiza para o filtro atual
+        if (renderedPlateIds.size > 0) {
+          platesHidden = false;
+          if (platesLayer) platesLayer.style.display = "";
+          if (currentMacro === "todas" && currentStage === "hoje") {
+            setLesteCalloutVisible(true);
+          }
+          updateQuickActionButtons();
+          return;
+        }
+
+        platesHidden = false;
+        if (platesLayer) platesLayer.style.display = "";
+        const targetVB = computeRegionViewBox(currentMacro);
+        const baseW = getPlateWidthForViewBox(targetVB[2], currentMacro);
+        const activeLocs = DATA.localidades.filter((loc) => loc.em_funcionamento > 0 && matchesFilters(loc));
+        renderPlatesForSelection(activeLocs, baseW, currentMacro === "todas" ? 7 : 22);
+        if (currentMacro === "todas" && currentStage === "hoje") {
+          setLesteCalloutVisible(true);
+        }
+        updateQuickActionButtons();
+      }
+
+      function resetAllFilters() {
+        clearAnimTimers();
+        currentMacro = "todas";
+        currentMetric = "total";
+        currentFilter = "todos";
+        currentStage = "hoje";
+        platesHidden = false;
+        if (platesLayer) platesLayer.style.display = "";
+
+        document.querySelectorAll(".region-tab").forEach((t) => {
+          t.classList.toggle("active", t.dataset.macro === "todas");
+        });
+        document.querySelectorAll(".macro-card").forEach((c) => c.classList.remove("active"));
+        document.querySelectorAll(".metric-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.metric === "total");
+        });
+        document.querySelectorAll(".stage-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.stage === "hoje");
+        });
+        document.querySelectorAll(".status-pill").forEach((p) => {
+          p.classList.toggle("active", p.dataset.filter === "todos");
+        });
+
+        $("sw-1").style.background = "#93c5fd";
+        $("leg-1").textContent = "1 cozinha";
+        $("sw-2").style.background = "#3b82f6";
+        $("leg-2").textContent = "2 cozinhas";
+        $("sw-3").style.background = "#1d4ed8";
+        $("leg-3").textContent = "3+ cozinhas";
+        $("leg-pop4-wrap").style.display = "none";
+        $("leg-impl-wrap").style.display = "inline-flex";
+        $("leg-sem-wrap").style.display = "inline-flex";
+
+        const searchInput = $("search-input");
+        if (searchInput) searchInput.value = "";
+        const searchClear = $("search-clear");
+        if (searchClear) searchClear.classList.remove("show");
+        const searchDropdown = $("search-dropdown");
+        if (searchDropdown) searchDropdown.classList.remove("open");
+
+        clearPlatesLayer();
+        renderOverviewPanel();
+        updateMapAppearance(true);
+        updateQuickActionButtons();
+      }
+
+      function clearPlatesLayer() {
+        if (platesLayer) {
+          platesLayer.innerHTML = "";
+          platesLayer.style.display = "";
+        }
+        platesHidden = false;
+        renderedPlateIds.clear();
+        setLesteCalloutVisible(false);
+        updateQuickActionButtons();
+      }
+
+      // Calcula o tamanho ideal do prato em unidades SVG para ficar grande e com numeros bem legiveis em qualquer zoom
+      function getPlateWidthForViewBox(vbWidth, macroKey) {
+        let targetScreenPx = 30;
+        if (macroKey === "RMR") targetScreenPx = 44;
+        else if (macroKey === "Sertão") targetScreenPx = 42;
+        else if (macroKey === "Zona da Mata") targetScreenPx = 35;
+        else if (macroKey === "Agreste") targetScreenPx = 33;
+        return targetScreenPx * (vbWidth / 820);
+      }
+
+      // Desenha os pratos laranja (sem fundo) com efeito Pop-in + Onda de Radar.
+      // Se appendOnly=true, preserva os pratos ja na tela e adiciona apenas os novos (sem sumir nada!).
+      function renderPlatesForSelection(locsToMark, baseWidthSvg, staggerMs = 22, options = {}) {
+        if (!platesLayer) return;
+        const appendOnly = Boolean(options.appendOnly);
+        const keepOrder = Boolean(options.keepOrder);
+
+        if (!appendOnly) {
+          clearPlatesLayer();
+        }
+        if (!locsToMark.length) return;
+
+        const list = keepOrder
+          ? locsToMark
+          : [...locsToMark].sort((a, b) => {
+              const ka = Math.sin(a.nome.length * 17.3 + a.em_funcionamento * 9.1);
+              const kb = Math.sin(b.nome.length * 17.3 + b.em_funcionamento * 9.1);
+              return ka - kb;
+            });
+
+        let addedIdx = 0;
+        list.forEach((loc) => {
+          if (appendOnly && renderedPlateIds.has(loc.svg_id)) return;
+          const el = svgEl.getElementById(loc.svg_id);
+          if (!el) return;
+          const c = getCenterInsideMunicipality(el);
+          if (!c) return;
+
+          renderedPlateIds.add(loc.svg_id);
+          const delaySec = (addedIdx * staggerMs) / 1000;
+          addedIdx += 1;
+
+          // 1. Onda de radar discreta no ponto de surgimento
+          const radar = document.createElementNS(SVG_NS, "circle");
+          radar.setAttribute("cx", c.x.toFixed(1));
+          radar.setAttribute("cy", c.y.toFixed(1));
+          radar.setAttribute("r", (baseWidthSvg * 0.34).toFixed(1));
+          radar.setAttribute("class", "radar-ring animar-radar");
+          radar.setAttribute("data-plate-id", loc.svg_id);
+          radar.style.animationDelay = `${delaySec.toFixed(3)}s`;
+          platesLayer.appendChild(radar);
+
+          // 2. Grupo do Prato (sem bolinha!) + selo numerico bem legivel para 2+ cozinhas
+          const g = document.createElementNS(SVG_NS, "g");
+          g.setAttribute("class", "plate-marker animar-pin");
+          g.setAttribute("data-plate-id", loc.svg_id);
+          g.style.animationDelay = `${delaySec.toFixed(3)}s`;
+
+          const sizeBoost = loc.em_funcionamento >= 3 ? 1.18 : loc.em_funcionamento === 2 ? 1.09 : 1.0;
+          const baseW = baseWidthSvg * sizeBoost;
+          const baseH = baseW * (86 / 120);
+
+          const use = document.createElementNS(SVG_NS, "use");
+          use.setAttribute("href", "#jamildo-plate-icon");
+          use.setAttribute("x", (c.x - baseW / 2).toFixed(1));
+          use.setAttribute("y", (c.y - baseH / 2).toFixed(1));
+          use.setAttribute("width", baseW.toFixed(1));
+          use.setAttribute("height", baseH.toFixed(1));
+          g.appendChild(use);
+
+          if (loc.em_funcionamento >= 2) {
+            const br = baseW * 0.195;
+            const bx = c.x + baseW * 0.30;
+            const by = c.y - baseH * 0.31;
+
+            const bg = document.createElementNS(SVG_NS, "circle");
+            bg.setAttribute("cx", bx.toFixed(1));
+            bg.setAttribute("cy", by.toFixed(1));
+            bg.setAttribute("r", br.toFixed(1));
+            bg.setAttribute("fill", "#024796");
+            bg.setAttribute("stroke", "#ffffff");
+            bg.setAttribute("stroke-width", Math.max(1.0, br * 0.22).toFixed(1));
+            g.appendChild(bg);
+
+            const txt = document.createElementNS(SVG_NS, "text");
+            txt.setAttribute("x", bx.toFixed(1));
+            txt.setAttribute("y", (by + br * 0.05).toFixed(1));
+            txt.setAttribute("text-anchor", "middle");
+            txt.setAttribute("dominant-baseline", "central");
+            txt.setAttribute("fill", "#ffffff");
+            txt.setAttribute("font-size", (br * 1.32).toFixed(1));
+            txt.setAttribute("font-weight", "800");
+            txt.setAttribute("font-family", "Space Grotesk, Inter, sans-serif");
+            txt.textContent = String(loc.em_funcionamento);
+            g.appendChild(txt);
+          }
+
+          platesLayer.appendChild(g);
+        });
+        platesHidden = false;
+        platesLayer.style.display = "";
+        updateQuickActionButtons();
+      }
+
+      // Sincroniza os pratos da linha do tempo sem sumir os que ja estavam na tela
+      function syncIncrementalPlates(targetSlice, baseWidthSvg, staggerMs = 9) {
+        const targetIds = new Set(targetSlice.map((l) => l.svg_id));
+        // Se voltou no tempo (ex: Hoje -> 2023), remove apenas o excedente
+        if (renderedPlateIds.size > targetIds.size) {
+          Array.from(platesLayer.querySelectorAll("[data-plate-id]")).forEach((node) => {
+            const pid = node.getAttribute("data-plate-id");
+            if (!targetIds.has(pid)) {
+              node.remove();
+              renderedPlateIds.delete(pid);
+            }
+          });
+        }
+        // Adiciona somente os pratos que ainda nao estao na tela
+        renderPlatesForSelection(targetSlice, baseWidthSvg, staggerMs, {
+          appendOnly: true,
+          keepOrder: true,
+        });
+      }
+
+      function clearAnimTimers() {
+        animTimers.forEach((t) => clearTimeout(t));
+        animTimers = [];
+        $("btn-play-anim").disabled = false;
+      }
+
+      function animateCounter(fromVal, toVal, durationMs) {
+        const el = $("stage-counter");
+        const start = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - start) / durationMs);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = fmtNum(Math.round(fromVal + (toVal - fromVal) * eased));
+          if (t < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      function matchesFilters(loc) {
+        if (!loc) return false;
+        const okMacro = currentMacro === "todas" || loc.macrorregiao === currentMacro;
+        const okStatus = currentFilter === "todos" || loc.status === currentFilter;
+        return okMacro && okStatus;
+      }
+
+      function updateMapHintText() {
+        const hintEl = $("map-hint");
+        if (currentMetric === "populacao") {
+          hintEl.classList.add("pop-mode");
+          if (currentMacro !== "todas") {
+            const mInfo = DATA.macrorregioes.find((m) => m.macrorregiao === currentMacro);
+            const prepCapMap = {
+              "RMR": "Na RMR",
+              "Zona da Mata": "Na Zona da Mata",
+              "Agreste": "No Agreste",
+              "Sertão": "No Sertão",
+            };
+            const prepCap = mInfo ? (prepCapMap[mInfo.macrorregiao] || `Em ${mInfo.macrorregiao}`) : "";
+            hintEl.innerHTML = mInfo
+              ? `<strong>Cores por Tamanho da população (IBGE 2025):</strong> quanto mais claro o azul, mais moradores. ${prepCap} são ${mInfo.cozinhas_funcionando} cozinhas ativas (<strong>1 para cada ${fmtNum(mInfo.hab_por_cozinha)} hab.</strong>).`
+              : `<strong>Cores por Tamanho da população (IBGE 2025):</strong> quanto mais claro o azul, maior a população do município.`;
+          } else {
+            hintEl.innerHTML =
+              '<strong>Cores alteradas para Tamanho da população (IBGE 2025):</strong> quanto mais claro o azul, mais moradores tem a cidade (Recife, Jaboatão, Petrolina, Caruaru e Olinda em destaque). Clique numa região para comparar com os pratos.';
+          }
+          return;
+        }
+
+        hintEl.classList.remove("pop-mode");
+        if (currentMacro !== "todas") {
+          const mInfo = DATA.macrorregioes.find((m) => m.macrorregiao === currentMacro);
+          if (mInfo) {
+            hintEl.innerHTML =
+              `<strong>${mInfo.macrorregiao}:</strong> ${mInfo.cozinhas_funcionando} cozinhas ativas em ${mInfo.municipios_funcionando} de ${mInfo.municipios_total} municípios (<strong>1 cozinha para cada ${fmtNum(mInfo.hab_por_cozinha)} hab.</strong>).`;
+          }
+        } else {
+          hintEl.innerHTML =
+            'Selecione uma <strong>região acima</strong> (RMR, Mata, Agreste ou Sertão) para aproximar e ver os pratos com destaque, ou clique em <strong>Ver expansão</strong>.';
+        }
+      }
+
+      function updateMapAppearance(triggerPlates = true) {
+        if (!svgEl) return;
+
+        // Atualiza cor e opacidade dos 185 shapes
+        DATA.localidades.forEach((loc) => {
+          const el = svgEl.getElementById(loc.svg_id);
+          if (!el) return;
+          setElementStyle(el, loc);
+          el.classList.toggle("dimmed", !matchesFilters(loc));
+        });
+
+        // Zoom suave na macrorregiao
+        const targetVB = computeRegionViewBox(currentMacro);
+        animateViewBoxTo(targetVB);
+
+        const baseWidthSvg = getPlateWidthForViewBox(targetVB[2], currentMacro);
+
+        if (!triggerPlates) {
+          updateMapHintText();
+          updateQuickActionButtons();
+          return;
+        }
+
+        if (currentMacro === "todas") {
+          // No mapa inteiro de PE, deixa o mapa limpo por padrao (pratos aparecem ao filtrar regiao ou clicar em Ver expansao)
+          clearPlatesLayer();
+          updateMapHintText();
+          updateHeadlineForCurrentState();
+          updateQuickActionButtons();
+        } else {
+          const activeLocs = DATA.localidades.filter(
+            (loc) => loc.macrorregiao === currentMacro && loc.em_funcionamento > 0 && matchesFilters(loc)
+          );
+          renderPlatesForSelection(activeLocs, baseWidthSvg, 24);
+          updateMapHintText();
+          updateHeadlineForCurrentState();
+          updateQuickActionButtons();
+        }
+      }
+
+      function updateHeadlineForCurrentState() {
+        if (currentMacro !== "todas" && currentStage === "hoje") {
+          const mInfo = DATA.macrorregioes.find((m) => m.macrorregiao === currentMacro);
+          if (mInfo) {
+            const prepMap = {
+              "RMR": "na RMR",
+              "Zona da Mata": "na Zona da Mata",
+              "Agreste": "no Agreste",
+              "Sertão": "no Sertão",
+            };
+            const prepLabel = prepMap[mInfo.macrorregiao] || `em ${mInfo.macrorregiao}`;
+            $("stage-counter").textContent = fmtNum(mInfo.cozinhas_funcionando);
+            $("stage-caption").textContent = `cozinhas ativas ${prepLabel} (1 para cada ${fmtNum(mInfo.hab_por_cozinha)} hab.)`;
+            return;
+          }
+        }
+        if (currentStage === "2023") {
+          $("stage-counter").textContent = "55";
+          $("stage-caption").textContent = "cozinhas comunitárias em Pernambuco em 2023 (início da gestão)";
+        } else if (currentStage === "set2025") {
+          $("stage-counter").textContent = "219";
+          $("stage-caption").textContent = "cozinhas registradas em setembro de 2025 (balanço anterior)";
+        } else {
+          $("stage-counter").textContent = fmtNum(DATA.resumo.cozinhas_funcionando);
+          $("stage-caption").textContent = `cozinhas em funcionamento hoje na API (${DATA.resumo.municipios_funcionando} de 184 municípios)`;
+        }
+      }
+
+      function setMacroRegion(macroKey) {
+        clearAnimTimers();
+        currentMacro = macroKey;
+        currentStage = "hoje";
+        document.querySelectorAll(".stage-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.stage === "hoje");
+        });
+        document.querySelectorAll(".region-tab").forEach((t) => {
+          t.classList.toggle("active", t.dataset.macro === macroKey);
+        });
+        document.querySelectorAll(".macro-card").forEach((c) => {
+          c.classList.toggle("active", c.dataset.macro === macroKey);
+        });
+        updateMapAppearance(true);
+      }
+
+      function setStage(stageKey) {
+        clearAnimTimers();
+        const wasRegional = currentMacro !== "todas";
+        currentStage = stageKey;
+        if (wasRegional) {
+          currentMacro = "todas";
+          document.querySelectorAll(".region-tab").forEach((t) => {
+            t.classList.toggle("active", t.dataset.macro === "todas");
+          });
+          document.querySelectorAll(".macro-card").forEach((c) => c.classList.remove("active"));
+          clearPlatesLayer();
+          updateMapAppearance(false);
+        }
+        document.querySelectorAll(".stage-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.stage === stageKey);
+        });
+
+        const totalCoz = DATA.resumo.cozinhas_funcionando || 332;
+        const limit = stageKey === "2023"
+          ? Math.round((55 / totalCoz) * orderedActiveLocs.length)
+          : stageKey === "set2025"
+            ? Math.round((219 / totalCoz) * orderedActiveLocs.length)
+            : orderedActiveLocs.length;
+
+        const prevNum = parseInt(($("stage-counter").textContent || "0").replace(/\D/g, ""), 10) || 0;
+        const targetVal = stageKey === "2023" ? 55 : stageKey === "set2025" ? 219 : totalCoz;
+        animateCounter(prevNum, targetVal, 650);
+        updateHeadlineForCurrentState();
+
+        // Mantem os pratos anteriores fixos e adiciona apenas os novos (ou retira excedente se voltar)
+        const baseW = getPlateWidthForViewBox(FULL_VIEWBOX[2], "todas");
+        syncIncrementalPlates(orderedActiveLocs.slice(0, limit), baseW, 10);
+        setLesteCalloutVisible(stageKey === "hoje");
+
+        $("map-hint").classList.remove("pop-mode");
+        $("map-hint").innerHTML =
+          stageKey === "hoje"
+            ? 'Todos os municípios ativos hoje no mapa. Clique em <strong>RMR, Mata, Agreste ou Sertão</strong> para dar zoom nos pratos.'
+            : `Expansão acumulada até <strong>${stageKey === "2023" ? "2023 (55 unidades)" : "setembro de 2025 (219 unidades)"}</strong>. Avance o ano para somar os novos pratos sem apagar os anteriores.`;
+      }
+
+      function playExpansionAnimation() {
+        clearAnimTimers();
+        $("btn-play-anim").disabled = true;
+
+        if (currentMacro !== "todas") {
+          currentMacro = "todas";
+          document.querySelectorAll(".region-tab").forEach((t) => {
+            t.classList.toggle("active", t.dataset.macro === "todas");
+          });
+          document.querySelectorAll(".macro-card").forEach((c) => c.classList.remove("active"));
+          updateMapAppearance(false);
+        }
+
+        const totalCoz = DATA.resumo.cozinhas_funcionando || 332;
+        const n2023 = Math.round((55 / totalCoz) * orderedActiveLocs.length);
+        const n2025 = Math.round((219 / totalCoz) * orderedActiveLocs.length);
+        const baseW = getPlateWidthForViewBox(FULL_VIEWBOX[2], "todas");
+
+        // Limpa apenas 1 vez no inicio da animacao; cada etapa SOMA novos pratos sobre os anteriores
+        clearPlatesLayer();
+        $("stage-counter").textContent = "0";
+        $("map-hint").classList.remove("pop-mode");
+        $("map-hint").innerHTML = 'Acompanhando a expansão acumulada de <strong>2023 até hoje</strong> (novos pratos se somam aos anteriores)...';
+
+        const steps = [
+          {
+            key: "2023",
+            fromC: 0,
+            toC: 55,
+            wave: orderedActiveLocs.slice(0, n2023),
+            stagger: 22,
+            delay: 100,
+            label: "cozinhas comunitárias em 2023 (início da gestão)",
+          },
+          {
+            key: "set2025",
+            fromC: 55,
+            toC: 219,
+            wave: orderedActiveLocs.slice(n2023, n2025),
+            stagger: 12,
+            delay: 1500,
+            label: "cozinhas registradas em setembro de 2025 (balanço anterior)",
+          },
+          {
+            key: "hoje",
+            fromC: 219,
+            toC: totalCoz,
+            wave: orderedActiveLocs.slice(n2025),
+            stagger: 14,
+            delay: 3200,
+            label: `cozinhas em funcionamento hoje na API (${DATA.resumo.municipios_funcionando} de 184 municípios)`,
+          },
+        ];
+
+        steps.forEach((st) => {
+          const t = setTimeout(() => {
+            currentStage = st.key;
+            document.querySelectorAll(".stage-btn").forEach((b) => {
+              b.classList.toggle("active", b.dataset.stage === st.key);
+            });
+            $("stage-caption").textContent = st.label;
+            animateCounter(st.fromC, st.toC, 900);
+            renderPlatesForSelection(st.wave, baseW, st.stagger, {
+              appendOnly: true,
+              keepOrder: true,
+            });
+          }, st.delay);
+          animTimers.push(t);
+        });
+
+        const tEnd = setTimeout(() => {
+          $("btn-play-anim").disabled = false;
+          setLesteCalloutVisible(true);
+          $("map-hint").innerHTML =
+            'Expansão concluída! Agora clique em <strong>RMR, Zona da Mata, Agreste ou Sertão</strong> para aproximar e ver os pratos e números ampliados.';
+        }, 4600);
+        animTimers.push(tEnd);
+      }
+
+      function renderMacroCards() {
+        $("macro-grid").innerHTML = DATA.macrorregioes
+          .map(
+            (m) => `
+            <button type="button" class="macro-card" data-macro="${m.macrorregiao}">
+              <div class="macro-name">${m.macrorregiao}</div>
+              <div class="macro-main">${m.cozinhas_funcionando} ativas</div>
+              <div class="macro-ratio">1 coz. / ${fmtNum(m.hab_por_cozinha)} hab.</div>
+              <div class="macro-sub">${m.municipios_funcionando}/${m.municipios_total} mun. · +${m.cozinhas_implantacao} impl. · pop. ${fmtMilhoes(m.populacao_2025)}</div>
+            </button>
+          `
+          )
+          .join("");
+
+        $("macro-grid").querySelectorAll(".macro-card").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const mk = btn.dataset.macro;
+            setMacroRegion(currentMacro === mk ? "todas" : mk);
+            $("map-stage").scrollIntoView({ behavior: "smooth", block: "center" });
+          });
+        });
+      }
+
+      function selectMunicipality(svgId, scrollToDetail = false) {
+        const loc = bySvgId[svgId];
+        if (!loc) return;
+
+        if (selectedSvgId && svgEl) {
+          const prev = svgEl.getElementById(selectedSvgId);
+          if (prev) prev.classList.remove("selected");
+        }
+        selectedSvgId = svgId;
+        if (svgEl) {
+          const curr = svgEl.getElementById(svgId);
+          if (curr) {
+            curr.classList.add("selected");
+            curr.classList.remove("dimmed");
+          }
+        }
+        renderDetailPanel(loc);
+        updateQuickActionButtons();
+        if (scrollToDetail) {
+          $("detail-panel").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+        notifyHeight();
+      }
+
+      function renderOverviewPanel() {
+        selectedSvgId = null;
+        if (svgEl) {
+          svgEl.querySelectorAll(".mun-shape.selected").forEach((el) => el.classList.remove("selected"));
+        }
+        const r = DATA.resumo;
+        const semChips = r.lista_sem_unidade
+          .map((nome) => {
+            const loc = DATA.localidades.find((x) => x.nome === nome);
+            return `<button type="button" class="city-chip" data-pick="${loc ? loc.svg_id : ""}">${nome}</button>`;
+          })
+          .join("");
+
+        const implChips = r.lista_so_implantacao
+          .map((nome) => {
+            const loc = DATA.localidades.find((x) => x.nome === nome);
+            return `<button type="button" class="city-chip impl-chip" data-pick="${loc ? loc.svg_id : ""}">${nome}</button>`;
+          })
+          .join("");
+
+        const rankRows = DATA.ranking_top
+          .slice(0, 8)
+          .map(
+            (item, idx) => `
+            <div class="rank-row" data-pick="${item.svg_id}">
+              <span><strong>${idx + 1}º</strong> ${item.nome} <span style="color:#64748b;font-size:11px;">(${item.macrorregiao})</span></span>
+              <span class="rank-count">${item.em_funcionamento} ativas</span>
+            </div>
+          `
+          )
+          .join("");
+
+        $("detail-panel").innerHTML = `
+          <div class="overview-grid">
+            <div class="panel-box">
+              <div class="section-subtitle">Municípios sem unidade na API (${r.municipios_sem_unidade} de 184)</div>
+              <div class="chip-list">${semChips}</div>
+
+              <div class="section-subtitle spaced">Apenas em implantação, 0 funcionando (${r.municipios_so_implantacao})</div>
+              <div class="chip-list">${implChips}</div>
+
+              <div class="noronha-inline">
+                <span><strong>Fernando de Noronha (Distrito Estadual):</strong> sem unidade registrada na API.</span>
+                <button type="button" class="link-btn" data-pick="fernando_noronha">Abrir ficha</button>
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <div class="section-subtitle">Cidades com mais cozinhas em funcionamento</div>
+              <div class="rank-list">${rankRows}</div>
+            </div>
+          </div>
+        `;
+
+        $("detail-panel").querySelectorAll("[data-pick]").forEach((el) => {
+          el.addEventListener("click", () => {
+            const sid = el.getAttribute("data-pick");
+            if (sid) selectMunicipality(sid, false);
+          });
+        });
+        notifyHeight();
+      }
+
+      function renderDetailPanel(loc) {
+        const tipoTag = loc.eh_distrito_estadual
+          ? "Distrito Estadual de Pernambuco"
+          : `${loc.macrorregiao} · ${loc.regiao}`;
+
+        const ratioTxt = loc.hab_por_cozinha
+          ? `1 / ${fmtNum(loc.hab_por_cozinha)}`
+          : "Sem operação";
+
+        let bodyHtml = "";
+        if (loc.cozinhas && loc.cozinhas.length > 0) {
+          bodyHtml = `<div class="section-subtitle">Unidades em funcionamento registradas na API (${loc.cozinhas.length})</div><div class="kitchen-grid">` +
+            loc.cozinhas
+              .map((cz) => {
+                const telClean = (cz.telefone || "").replace(/[^\d+]/g, "");
+                return `
+                  <div class="kitchen-item">
+                    <div class="kitchen-name">${cz.nome || "Cozinha Comunitária"}</div>
+                    ${cz.endereco ? `<div class="kitchen-meta"><strong>Endereço:</strong> ${cz.endereco}</div>` : ""}
+                    ${cz.telefone ? `<div class="kitchen-meta"><strong>Telefone:</strong> <a href="tel:${telClean}">${cz.telefone}</a></div>` : ""}
+                    ${cz.profissional ? `<div class="kitchen-meta"><strong>Responsável:</strong> ${cz.profissional}</div>` : ""}
+                  </div>
+                `;
+              })
+              .join("") +
+            `</div>`;
+        } else if (loc.em_implantacao > 0) {
+          bodyHtml = `
+            <div class="empty-state">
+              <strong>Nenhuma cozinha em operação ainda na base oficial.</strong><br/>
+              A API do Bom Prato PE registra <strong>${loc.em_implantacao} unidade(s) em implantação</strong> neste município.
+            </div>
+          `;
+        } else {
+          bodyHtml = `
+            <div class="empty-state">
+              <strong>Sem unidade registrada na API oficial.</strong><br/>
+              ${loc.eh_distrito_estadual
+                ? "Fernando de Noronha é um Distrito Estadual (não entra na conta dos 184 municípios) e atualmente consta sem cozinha cadastrada no programa."
+                : "Este município aparece atualmente com zero cozinhas em funcionamento e zero em implantação na base pública do Bom Prato PE."}
+            </div>
+          `;
+        }
+
+        $("detail-panel").innerHTML = `
+          <div class="detail-box">
+            <div class="detail-header">
+              <div>
+                <div class="detail-title">${loc.nome}</div>
+                <div class="detail-rd">${tipoTag}</div>
+              </div>
+              <button type="button" class="btn-back" id="btn-back-overview">Voltar ao resumo geral</button>
+            </div>
+            <div class="detail-metrics">
+              <div class="d-metric">
+                <div class="d-metric-val orange">${loc.em_funcionamento}</div>
+                <div class="d-metric-lbl">Em funcionamento</div>
+              </div>
+              <div class="d-metric">
+                <div class="d-metric-val blue">${loc.em_implantacao}</div>
+                <div class="d-metric-lbl">Em implantação</div>
+              </div>
+              <div class="d-metric">
+                <div class="d-metric-val">${fmtNum(loc.populacao_2025)}</div>
+                <div class="d-metric-lbl">População (IBGE 2025)</div>
+              </div>
+              <div class="d-metric">
+                <div class="d-metric-val">${ratioTxt}</div>
+                <div class="d-metric-lbl">Habitantes por cozinha</div>
+              </div>
+            </div>
+            ${bodyHtml}
+          </div>
+        `;
+
+        $("btn-back-overview").addEventListener("click", renderOverviewPanel);
+      }
+
+      function setupSearch() {
+        const input = $("search-input");
+        const clearBtn = $("search-clear");
+        const dropdown = $("search-dropdown");
+
+        function updateDropdown() {
+          const q = norm(input.value.trim());
+          clearBtn.classList.toggle("show", q.length > 0);
+          if (!q) {
+            dropdown.classList.remove("open");
+            dropdown.innerHTML = "";
+            return;
+          }
+          const matches = DATA.localidades
+            .filter((loc) => norm(loc.nome).includes(q) || norm(loc.macrorregiao).includes(q))
+            .slice(0, 12);
+
+          if (!matches.length) {
+            dropdown.innerHTML = `<div class="search-opt"><span>Nenhum município encontrado</span></div>`;
+            dropdown.classList.add("open");
+            return;
+          }
+
+          dropdown.innerHTML = matches
+            .map((loc) => {
+              const resumo = loc.em_funcionamento > 0
+                ? `${loc.em_funcionamento} ativa(s)`
+                : loc.em_implantacao > 0
+                  ? `${loc.em_implantacao} em impl.`
+                  : "Sem unidade";
+              return `
+                <div class="search-opt" data-sid="${loc.svg_id}">
+                  <div>
+                    <strong>${loc.nome}</strong>
+                    <div class="search-opt-sub">${loc.eh_distrito_estadual ? "Distrito Estadual" : loc.macrorregiao} · pop. ${fmtNum(loc.populacao_2025)}</div>
+                  </div>
+                  <span style="font-weight:700;font-size:12px;color:${loc.em_funcionamento > 0 ? "#f83d03" : loc.em_implantacao > 0 ? "#024796" : "#64748b"};">${resumo}</span>
+                </div>
+              `;
+            })
+            .join("");
+
+          dropdown.classList.add("open");
+          dropdown.querySelectorAll("[data-sid]").forEach((opt) => {
+            opt.addEventListener("click", () => {
+              const sid = opt.getAttribute("data-sid");
+              const loc = bySvgId[sid];
+              if (loc) {
+                input.value = loc.nome;
+                clearBtn.classList.add("show");
+                dropdown.classList.remove("open");
+                selectMunicipality(sid, true);
+              }
+            });
+          });
+        }
+
+        input.addEventListener("input", updateDropdown);
+        clearBtn.addEventListener("click", () => {
+          input.value = "";
+          clearBtn.classList.remove("show");
+          dropdown.classList.remove("open");
+          renderOverviewPanel();
+        });
+        document.addEventListener("click", (e) => {
+          if (!e.target.closest(".search-wrap")) {
+            dropdown.classList.remove("open");
+          }
+        });
+      }
+
+      function wireMapInteractions() {
+        const tooltip = $("map-tooltip");
+
+        DATA.localidades.forEach((loc) => {
+          const el = svgEl.getElementById(loc.svg_id);
+          if (!el) return;
+          el.classList.add("mun-shape");
+          el.dataset.status = loc.status;
+          setElementStyle(el, loc);
+
+          el.addEventListener("mouseenter", () => {
+            const statusTxt = loc.em_funcionamento > 0
+              ? `${loc.em_funcionamento} ativa(s)${loc.em_implantacao ? ` · ${loc.em_implantacao} em impl.` : ""}`
+              : loc.em_implantacao > 0
+                ? `0 funcionando · ${loc.em_implantacao} em implantação`
+                : "Sem cozinha registrada na API";
+            const popLine = loc.hab_por_cozinha
+              ? `<br/><span style="color:#93c5fd;">Pop.: ${fmtNum(loc.populacao_2025)} · 1 coz. / ${fmtNum(loc.hab_por_cozinha)} hab.</span>`
+              : `<br/><span style="color:#cbd5e1;">Pop.: ${fmtNum(loc.populacao_2025)} hab.</span>`;
+            tooltip.innerHTML = `<strong>${loc.nome}</strong>${statusTxt}${popLine}`;
+            tooltip.style.display = "block";
+          });
+
+          el.addEventListener("mousemove", (e) => {
+            const pad = 14;
+            let left = e.clientX + pad;
+            let top = e.clientY + pad;
+            if (left + 265 > window.innerWidth) left = e.clientX - 265;
+            if (top + 85 > window.innerHeight) top = e.clientY - 85;
+            tooltip.style.left = left + "px";
+            tooltip.style.top = top + "px";
+          });
+
+          el.addEventListener("mouseleave", () => {
+            tooltip.style.display = "none";
+          });
+
+          el.addEventListener("click", () => {
+            selectMunicipality(loc.svg_id, true);
+          });
+        });
+      }
+
+      function notifyHeight() {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: "jamildo-iframe-height", height: document.documentElement.scrollHeight }, "*");
+        }
+      }
+
+      async function init() {
+        const [jsonResp, svgResp] = await Promise.all([
+          fetch("./dados_bomprato.json"),
+          fetch("./pernambuco.svg"),
+        ]);
+
+        DATA = await jsonResp.json();
+        const svgMarkup = await svgResp.text();
+
+        DATA.localidades.forEach((loc) => {
+          bySvgId[loc.svg_id] = loc;
+        });
+
+        // Ordem estavel pseudo-aleatoria para a expansao acumulada espalhar pelo estado sem apagar pratos
+        orderedActiveLocs = DATA.localidades
+          .filter((l) => l.em_funcionamento > 0)
+          .sort((a, b) => {
+            const ka = Math.sin(a.nome.length * 17.3 + a.em_funcionamento * 9.1 + (a.populacao_2025 || 1) * 0.001);
+            const kb = Math.sin(b.nome.length * 17.3 + b.em_funcionamento * 9.1 + (b.populacao_2025 || 1) * 0.001);
+            return ka - kb;
+          });
+
+        $("sync-text").textContent = DATA.atualizado_em_br;
+        $("kpi-func").textContent = fmtNum(DATA.resumo.cozinhas_funcionando);
+        $("kpi-func-sub").textContent = `cozinhas ativas em ${DATA.resumo.municipios_funcionando} de 184 municípios`;
+        $("kpi-impl").textContent = fmtNum(DATA.resumo.cozinhas_implantacao);
+        $("kpi-impl-sub").textContent = `em implantação (${DATA.resumo.municipios_so_implantacao} cidades só nessa fase)`;
+        $("kpi-sem").textContent = `${DATA.resumo.municipios_sem_unidade} municípios`;
+        $("kpi-refeicoes").textContent = fmtMilhoes(DATA.api_programa.refeicoes_acumuladas);
+        $("pill-hoje").textContent = fmtNum(DATA.resumo.cozinhas_funcionando);
+
+        const metaRef = DATA.meta_2025_referencia || 300;
+        const pct = Math.round((DATA.resumo.cozinhas_funcionando / metaRef) * 1000) / 10;
+        $("meta-pct").textContent = `${pct.toFixed(1).replace(".", ",")}%`;
+
+        // Injeta SVG real de Pernambuco (mantido fora do HTML para organizacao limpa)
+        $("map-stage").innerHTML = svgMarkup;
+        svgEl = $("map-stage").querySelector("svg");
+        svgEl.removeAttribute("width");
+        svgEl.removeAttribute("height");
+        svgEl.setAttribute("viewBox", FULL_VIEWBOX.join(" "));
+
+        ensureSvgDefs();
+        platesLayer = document.createElementNS(SVG_NS, "g");
+        platesLayer.setAttribute("id", "plates-layer");
+        svgEl.appendChild(platesLayer);
+
+        wireMapInteractions();
+        renderMacroCards();
+        updateMapAppearance(true);
+        renderOverviewPanel();
+        setupSearch();
+
+        // Controles de macrorregiao direto no mapa
+        document.querySelectorAll(".region-tab").forEach((tab) => {
+          tab.addEventListener("click", () => setMacroRegion(tab.dataset.macro));
+        });
+
+        // Alternador de cor: Numero de cozinhas vs Tamanho da populacao (IBGE 2025)
+        document.querySelectorAll(".metric-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            currentMetric = btn.dataset.metric;
+            document.querySelectorAll(".metric-btn").forEach((b) => b.classList.toggle("active", b === btn));
+            if (currentMetric === "populacao") {
+              $("sw-1").style.background = "#18355c";
+              $("leg-1").textContent = "Até 20 mil hab.";
+              $("sw-2").style.background = "#2563eb";
+              $("leg-2").textContent = "20 a 60 mil";
+              $("sw-3").style.background = "#38bdf8";
+              $("leg-3").textContent = "60 a 150 mil";
+              $("leg-pop4-wrap").style.display = "inline-flex";
+              $("leg-impl-wrap").style.display = "none";
+              $("leg-sem-wrap").style.display = "none";
+            } else {
+              $("sw-1").style.background = "#93c5fd";
+              $("leg-1").textContent = "1 cozinha";
+              $("sw-2").style.background = "#3b82f6";
+              $("leg-2").textContent = "2 cozinhas";
+              $("sw-3").style.background = "#1d4ed8";
+              $("leg-3").textContent = "3+ cozinhas";
+              $("leg-pop4-wrap").style.display = "none";
+              $("leg-impl-wrap").style.display = "inline-flex";
+              $("leg-sem-wrap").style.display = "inline-flex";
+            }
+            updateMapAppearance(false);
+          });
+        });
+
+        // Marcos da linha do tempo
+        document.querySelectorAll(".stage-btn").forEach((btn) => {
+          btn.addEventListener("click", () => setStage(btn.dataset.stage));
+        });
+
+        $("btn-play-anim").addEventListener("click", playExpansionAnimation);
+
+        $("btn-toggle-plates").addEventListener("click", togglePlatesVisibility);
+
+        $("btn-reset-filters").addEventListener("click", resetAllFilters);
+
+        $("leste-callout").addEventListener("click", () => {
+          const target = $("explicacao-leste");
+          if (!target) return;
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          target.classList.remove("highlight-flash");
+          void target.offsetWidth;
+          target.classList.add("highlight-flash");
+        });
+
+        // Filtros de situacao
+        document.querySelectorAll(".status-pill").forEach((pill) => {
+          pill.addEventListener("click", () => {
+            currentFilter = pill.dataset.filter;
+            document.querySelectorAll(".status-pill").forEach((p) => p.classList.toggle("active", p === pill));
+            updateMapAppearance(currentMacro !== "todas");
+          });
+        });
+
+        window.addEventListener("resize", notifyHeight);
+        notifyHeight();
+      }
+
+      init().catch((err) => {
+        $("map-stage").innerHTML = `<div style="padding:24px;color:#fecaca;font-size:13px;">Erro ao carregar os dados locais: ${err.message}</div>`;
+      });
+    })();
+  </script>
+</body>
+</html>

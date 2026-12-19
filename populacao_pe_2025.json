@@ -1,0 +1,927 @@
+{
+  "fernando_noronha": {
+    "nome_ibge": "Fernando de Noronha",
+    "populacao_2025": 3341,
+    "area_km2": 18.61
+  },
+  "belo_jardim": {
+    "nome_ibge": "Belo Jardim",
+    "populacao_2025": 84033,
+    "area_km2": 647.45
+  },
+  "santa_cruz_do_capibaribe": {
+    "nome_ibge": "Santa Cruz do Capibaribe",
+    "populacao_2025": 104854,
+    "area_km2": 335.31
+  },
+  "paulista": {
+    "nome_ibge": "Paulista",
+    "populacao_2025": 365144,
+    "area_km2": 96.93
+  },
+  "petrolina": {
+    "nome_ibge": "Petrolina",
+    "populacao_2025": 418444,
+    "area_km2": 4561.87
+  },
+  "caruaru": {
+    "nome_ibge": "Caruaru",
+    "populacao_2025": 405408,
+    "area_km2": 919.07
+  },
+  "surubim": {
+    "nome_ibge": "Surubim",
+    "populacao_2025": 67821,
+    "area_km2": 253.3
+  },
+  "saire": {
+    "nome_ibge": "Sairé",
+    "populacao_2025": 11213,
+    "area_km2": 190.46
+  },
+  "serra_talhada": {
+    "nome_ibge": "Serra Talhada",
+    "populacao_2025": 98816,
+    "area_km2": 2980.01
+  },
+  "itacuruba": {
+    "nome_ibge": "Itacuruba",
+    "populacao_2025": 4491,
+    "area_km2": 436.53
+  },
+  "quixaba": {
+    "nome_ibge": "Quixaba",
+    "populacao_2025": 6753,
+    "area_km2": 210.71
+  },
+  "camocim_de_sao_felix": {
+    "nome_ibge": "Camocim de São Félix",
+    "populacao_2025": 18018,
+    "area_km2": 72.01
+  },
+  "salgueiro": {
+    "nome_ibge": "Salgueiro",
+    "populacao_2025": 65946,
+    "area_km2": 1678.56
+  },
+  "recife": {
+    "nome_ibge": "Recife",
+    "populacao_2025": 1588376,
+    "area_km2": 218.84
+  },
+  "ingazeira": {
+    "nome_ibge": "Ingazeira",
+    "populacao_2025": 4975,
+    "area_km2": 243.86
+  },
+  "gravata": {
+    "nome_ibge": "Gravatá",
+    "populacao_2025": 92429,
+    "area_km2": 507.36
+  },
+  "nazare_da_mata": {
+    "nome_ibge": "Nazaré da Mata",
+    "populacao_2025": 32187,
+    "area_km2": 130.57
+  },
+  "garanhuns": {
+    "nome_ibge": "Garanhuns",
+    "populacao_2025": 151803,
+    "area_km2": 458.96
+  },
+  "abreu_e_lima": {
+    "nome_ibge": "Abreu e Lima",
+    "populacao_2025": 104248,
+    "area_km2": 126.38
+  },
+  "arco_verde": {
+    "nome_ibge": "Arcoverde",
+    "populacao_2025": 82487,
+    "area_km2": 343.92
+  },
+  "afogados_da_ingazeira": {
+    "nome_ibge": "Afogados da Ingazeira",
+    "populacao_2025": 42672,
+    "area_km2": 378.03
+  },
+  "carpina": {
+    "nome_ibge": "Carpina",
+    "populacao_2025": 83482,
+    "area_km2": 146.49
+  },
+  "petrolandia": {
+    "nome_ibge": "Petrolândia",
+    "populacao_2025": 36104,
+    "area_km2": 1056.59
+  },
+  "olinda": {
+    "nome_ibge": "Olinda",
+    "populacao_2025": 364717,
+    "area_km2": 41.3
+  },
+  "canhotinho": {
+    "nome_ibge": "Canhotinho",
+    "populacao_2025": 25103,
+    "area_km2": 422.83
+  },
+  "correntes": {
+    "nome_ibge": "Correntes",
+    "populacao_2025": 17670,
+    "area_km2": 317.79
+  },
+  "igarassu": {
+    "nome_ibge": "Igarassu",
+    "populacao_2025": 123017,
+    "area_km2": 306.88
+  },
+  "bezerros": {
+    "nome_ibge": "Bezerros",
+    "populacao_2025": 65007,
+    "area_km2": 497.16
+  },
+  "verdejante": {
+    "nome_ibge": "Verdejante",
+    "populacao_2025": 9483,
+    "area_km2": 476.04
+  },
+  "bom_conselho": {
+    "nome_ibge": "Bom Conselho",
+    "populacao_2025": 46202,
+    "area_km2": 790.77
+  },
+  "bonito": {
+    "nome_ibge": "Bonito",
+    "populacao_2025": 39212,
+    "area_km2": 392.63
+  },
+  "tamandare": {
+    "nome_ibge": "Tamandaré",
+    "populacao_2025": 24670,
+    "area_km2": 213.75
+  },
+  "ferreiros": {
+    "nome_ibge": "Ferreiros",
+    "populacao_2025": 15955,
+    "area_km2": 92.52
+  },
+  "tabira": {
+    "nome_ibge": "Tabira",
+    "populacao_2025": 29180,
+    "area_km2": 388.46
+  },
+  "vitoria_de_santo_antao": {
+    "nome_ibge": "Vitória de Santo Antão",
+    "populacao_2025": 144243,
+    "area_km2": 373.3
+  },
+  "cupira": {
+    "nome_ibge": "Cupira",
+    "populacao_2025": 24343,
+    "area_km2": 95.15
+  },
+  "timbauba": {
+    "nome_ibge": "Timbaúba",
+    "populacao_2025": 47312,
+    "area_km2": 287.68
+  },
+  "tacaimbo": {
+    "nome_ibge": "Tacaimbó",
+    "populacao_2025": 14330,
+    "area_km2": 227.6
+  },
+  "barreiros": {
+    "nome_ibge": "Barreiros",
+    "populacao_2025": 42083,
+    "area_km2": 233.43
+  },
+  "orobo": {
+    "nome_ibge": "Orobó",
+    "populacao_2025": 22412,
+    "area_km2": 138.36
+  },
+  "limoeiro": {
+    "nome_ibge": "Limoeiro",
+    "populacao_2025": 59236,
+    "area_km2": 273.73
+  },
+  "lajedo": {
+    "nome_ibge": "Lajedo",
+    "populacao_2025": 41960,
+    "area_km2": 189.1
+  },
+  "sao_joaquim_do_monte": {
+    "nome_ibge": "São Joaquim do Monte",
+    "populacao_2025": 20438,
+    "area_km2": 224.62
+  },
+  "barra_de_guabiraba": {
+    "nome_ibge": "Barra de Guabiraba",
+    "populacao_2025": 12601,
+    "area_km2": 118.64
+  },
+  "sao_jose_do_egito": {
+    "nome_ibge": "São José do Egito",
+    "populacao_2025": 32508,
+    "area_km2": 774.04
+  },
+  "carnaiba": {
+    "nome_ibge": "Carnaíba",
+    "populacao_2025": 19533,
+    "area_km2": 432.14
+  },
+  "bom_jardim": {
+    "nome_ibge": "Bom Jardim",
+    "populacao_2025": 39289,
+    "area_km2": 226.64
+  },
+  "riacho_das_almas": {
+    "nome_ibge": "Riacho das Almas",
+    "populacao_2025": 21490,
+    "area_km2": 313.61
+  },
+  "santa_terezinha": {
+    "nome_ibge": "Santa Terezinha",
+    "populacao_2025": 10487,
+    "area_km2": 200.33
+  },
+  "lagoa_do_ouro": {
+    "nome_ibge": "Lagoa do Ouro",
+    "populacao_2025": 12367,
+    "area_km2": 200.0
+  },
+  "cachoeirinha": {
+    "nome_ibge": "Cachoeirinha",
+    "populacao_2025": 20673,
+    "area_km2": 179.26
+  },
+  "palmeirina": {
+    "nome_ibge": "Palmeirina",
+    "populacao_2025": 7104,
+    "area_km2": 169.01
+  },
+  "terra_nova": {
+    "nome_ibge": "Terra Nova",
+    "populacao_2025": 9231,
+    "area_km2": 318.71
+  },
+  "camutanga": {
+    "nome_ibge": "Camutanga",
+    "populacao_2025": 7962,
+    "area_km2": 39.12
+  },
+  "triunfo": {
+    "nome_ibge": "Triunfo",
+    "populacao_2025": 15141,
+    "area_km2": 191.52
+  },
+  "cedro": {
+    "nome_ibge": "Cedro",
+    "populacao_2025": 10843,
+    "area_km2": 148.75
+  },
+  "iguaracy": {
+    "nome_ibge": "Iguaracy",
+    "populacao_2025": 11347,
+    "area_km2": 836.05
+  },
+  "toritama": {
+    "nome_ibge": "Toritama",
+    "populacao_2025": 43921,
+    "area_km2": 25.7
+  },
+  "itapissuma": {
+    "nome_ibge": "Itapissuma",
+    "populacao_2025": 29669,
+    "area_km2": 73.97
+  },
+  "ibirajuba": {
+    "nome_ibge": "Ibirajuba",
+    "populacao_2025": 7334,
+    "area_km2": 189.6
+  },
+  "jaboatao_dos_guararapes": {
+    "nome_ibge": "Jaboatão dos Guararapes",
+    "populacao_2025": 684293,
+    "area_km2": 258.72
+  },
+  "camaragibe": {
+    "nome_ibge": "Camaragibe",
+    "populacao_2025": 156112,
+    "area_km2": 51.32
+  },
+  "moreno": {
+    "nome_ibge": "Moreno",
+    "populacao_2025": 57654,
+    "area_km2": 194.2
+  },
+  "santa_maria_da_boa_vista": {
+    "nome_ibge": "Santa Maria da Boa Vista",
+    "populacao_2025": 42782,
+    "area_km2": 3000.77
+  },
+  "macaparana": {
+    "nome_ibge": "Macaparana",
+    "populacao_2025": 24642,
+    "area_km2": 108.05
+  },
+  "quipapa": {
+    "nome_ibge": "Quipapá",
+    "populacao_2025": 17731,
+    "area_km2": 230.62
+  },
+  "buenos_aires": {
+    "nome_ibge": "Buenos Aires",
+    "populacao_2025": 13276,
+    "area_km2": 93.19
+  },
+  "vicencia": {
+    "nome_ibge": "Vicência",
+    "populacao_2025": 27151,
+    "area_km2": 227.91
+  },
+  "cabo_de_santo_agostinho": {
+    "nome_ibge": "Cabo de Santo Agostinho",
+    "populacao_2025": 218049,
+    "area_km2": 445.39
+  },
+  "floresta": {
+    "nome_ibge": "Floresta",
+    "populacao_2025": 31702,
+    "area_km2": 3637.25
+  },
+  "gloria_do_goita": {
+    "nome_ibge": "Glória do Goitá",
+    "populacao_2025": 30420,
+    "area_km2": 234.49
+  },
+  "caetes": {
+    "nome_ibge": "Caetés",
+    "populacao_2025": 30571,
+    "area_km2": 294.95
+  },
+  "tracunhaem": {
+    "nome_ibge": "Tracunhaém",
+    "populacao_2025": 14439,
+    "area_km2": 137.32
+  },
+  "betania": {
+    "nome_ibge": "Betânia",
+    "populacao_2025": 11961,
+    "area_km2": 1256.14
+  },
+  "ibimirim": {
+    "nome_ibge": "Ibimirim",
+    "populacao_2025": 28825,
+    "area_km2": 1929.34
+  },
+  "pombos": {
+    "nome_ibge": "Pombos",
+    "populacao_2025": 26942,
+    "area_km2": 203.1
+  },
+  "tuparetama": {
+    "nome_ibge": "Tuparetama",
+    "populacao_2025": 8261,
+    "area_km2": 188.43
+  },
+  "moreilandia": {
+    "nome_ibge": "Moreilândia",
+    "populacao_2025": 10839,
+    "area_km2": 404.29
+  },
+  "salgadinho": {
+    "nome_ibge": "Salgadinho",
+    "populacao_2025": 5478,
+    "area_km2": 87.22
+  },
+  "feira_nova": {
+    "nome_ibge": "Feira Nova",
+    "populacao_2025": 22222,
+    "area_km2": 107.73
+  },
+  "itapetim": {
+    "nome_ibge": "Itapetim",
+    "populacao_2025": 14236,
+    "area_km2": 411.88
+  },
+  "ribeirao": {
+    "nome_ibge": "Ribeirão",
+    "populacao_2025": 33843,
+    "area_km2": 289.57
+  },
+  "alianca": {
+    "nome_ibge": "Aliança",
+    "populacao_2025": 37349,
+    "area_km2": 272.77
+  },
+  "frei_miguelino": {
+    "nome_ibge": "Frei Miguelinho",
+    "populacao_2025": 14055,
+    "area_km2": 213.74
+  },
+  "araripina": {
+    "nome_ibge": "Araripina",
+    "populacao_2025": 90504,
+    "area_km2": 2037.39
+  },
+  "agrestina": {
+    "nome_ibge": "Agrestina",
+    "populacao_2025": 24680,
+    "area_km2": 200.37
+  },
+  "granito": {
+    "nome_ibge": "Granito",
+    "populacao_2025": 7217,
+    "area_km2": 521.69
+  },
+  "lagoa_grande": {
+    "nome_ibge": "Lagoa Grande",
+    "populacao_2025": 24951,
+    "area_km2": 1850.07
+  },
+  "panelas": {
+    "nome_ibge": "Panelas",
+    "populacao_2025": 23337,
+    "area_km2": 380.43
+  },
+  "catende": {
+    "nome_ibge": "Catende",
+    "populacao_2025": 33086,
+    "area_km2": 208.59
+  },
+  "lagoa_do_carro": {
+    "nome_ibge": "Lagoa do Carro",
+    "populacao_2025": 18804,
+    "area_km2": 69.24
+  },
+  "angelim": {
+    "nome_ibge": "Angelim",
+    "populacao_2025": 10591,
+    "area_km2": 118.72
+  },
+  "jatoba": {
+    "nome_ibge": "Jatobá",
+    "populacao_2025": 14477,
+    "area_km2": 277.86
+  },
+  "flores": {
+    "nome_ibge": "Flores",
+    "populacao_2025": 20776,
+    "area_km2": 995.56
+  },
+  "joaquim_nabuco": {
+    "nome_ibge": "Joaquim Nabuco",
+    "populacao_2025": 13416,
+    "area_km2": 122.61
+  },
+  "altinho": {
+    "nome_ibge": "Altinho",
+    "populacao_2025": 21134,
+    "area_km2": 450.18
+  },
+  "sao_jose_do_belmonte": {
+    "nome_ibge": "São José do Belmonte",
+    "populacao_2025": 36890,
+    "area_km2": 1474.09
+  },
+  "cabrobo": {
+    "nome_ibge": "Cabrobó",
+    "populacao_2025": 31762,
+    "area_km2": 1658.62
+  },
+  "tupanatinga": {
+    "nome_ibge": "Tupanatinga",
+    "populacao_2025": 28141,
+    "area_km2": 847.75
+  },
+  "custodia": {
+    "nome_ibge": "Custódia",
+    "populacao_2025": 39609,
+    "area_km2": 1382.06
+  },
+  "joao_alfredo": {
+    "nome_ibge": "João Alfredo",
+    "populacao_2025": 28842,
+    "area_km2": 134.15
+  },
+  "belem_de_maria": {
+    "nome_ibge": "Belém de Maria",
+    "populacao_2025": 10798,
+    "area_km2": 75.91
+  },
+  "parnamirim": {
+    "nome_ibge": "Parnamirim",
+    "populacao_2025": 18960,
+    "area_km2": 2609.55
+  },
+  "vertentes": {
+    "nome_ibge": "Vertentes",
+    "populacao_2025": 23127,
+    "area_km2": 196.32
+  },
+  "solidao": {
+    "nome_ibge": "Solidão",
+    "populacao_2025": 5386,
+    "area_km2": 138.6
+  },
+  "rio_formoso": {
+    "nome_ibge": "Rio Formoso",
+    "populacao_2025": 20388,
+    "area_km2": 227.46
+  },
+  "cumaru": {
+    "nome_ibge": "Cumaru",
+    "populacao_2025": 16215,
+    "area_km2": 291.43
+  },
+  "venturosa": {
+    "nome_ibge": "Venturosa",
+    "populacao_2025": 17563,
+    "area_km2": 331.95
+  },
+  "sirinhaem": {
+    "nome_ibge": "Sirinhaém",
+    "populacao_2025": 39171,
+    "area_km2": 374.32
+  },
+  "sao_bento_do_una": {
+    "nome_ibge": "São Bento do Una",
+    "populacao_2025": 51165,
+    "area_km2": 719.19
+  },
+  "terezinha": {
+    "nome_ibge": "Terezinha",
+    "populacao_2025": 6853,
+    "area_km2": 151.63
+  },
+  "lagoa_de_itaenga": {
+    "nome_ibge": "Lagoa de Itaenga",
+    "populacao_2025": 19863,
+    "area_km2": 57.3
+  },
+  "paudalho": {
+    "nome_ibge": "Paudalho",
+    "populacao_2025": 59924,
+    "area_km2": 269.65
+  },
+  "mirandiba": {
+    "nome_ibge": "Mirandiba",
+    "populacao_2025": 14605,
+    "area_km2": 821.68
+  },
+  "brejao": {
+    "nome_ibge": "Brejão",
+    "populacao_2025": 9417,
+    "area_km2": 159.79
+  },
+  "itaiba": {
+    "nome_ibge": "Itaíba",
+    "populacao_2025": 33995,
+    "area_km2": 1034.04
+  },
+  "jucati": {
+    "nome_ibge": "Jucati",
+    "populacao_2025": 12023,
+    "area_km2": 120.17
+  },
+  "vertente_do_lerio": {
+    "nome_ibge": "Vertente do Lério",
+    "populacao_2025": 7776,
+    "area_km2": 73.63
+  },
+  "sao_joao": {
+    "nome_ibge": "São João",
+    "populacao_2025": 24895,
+    "area_km2": 258.44
+  },
+  "jurema": {
+    "nome_ibge": "Jurema",
+    "populacao_2025": 14002,
+    "area_km2": 148.25
+  },
+  "belem_do_sao_francisco": {
+    "nome_ibge": "Belém do São Francisco",
+    "populacao_2025": 18648,
+    "area_km2": 1830.83
+  },
+  "itambe": {
+    "nome_ibge": "Itambé",
+    "populacao_2025": 36652,
+    "area_km2": 304.01
+  },
+  "taquaritinga_do_norte": {
+    "nome_ibge": "Taquaritinga do Norte",
+    "populacao_2025": 25511,
+    "area_km2": 475.18
+  },
+  "sao_benedito_do_sul": {
+    "nome_ibge": "São Benedito do Sul",
+    "populacao_2025": 13456,
+    "area_km2": 160.48
+  },
+  "capoeiras": {
+    "nome_ibge": "Capoeiras",
+    "populacao_2025": 18854,
+    "area_km2": 337.11
+  },
+  "primavera": {
+    "nome_ibge": "Primavera",
+    "populacao_2025": 14380,
+    "area_km2": 113.56
+  },
+  "machados": {
+    "nome_ibge": "Machados",
+    "populacao_2025": 11387,
+    "area_km2": 58.32
+  },
+  "cortes": {
+    "nome_ibge": "Cortês",
+    "populacao_2025": 10426,
+    "area_km2": 103.42
+  },
+  "jaqueira": {
+    "nome_ibge": "Jaqueira",
+    "populacao_2025": 10440,
+    "area_km2": 87.21
+  },
+  "trindade": {
+    "nome_ibge": "Trindade",
+    "populacao_2025": 32257,
+    "area_km2": 295.76
+  },
+  "santa_cruz_da_baixa_verde": {
+    "nome_ibge": "Santa Cruz da Baixa Verde",
+    "populacao_2025": 11934,
+    "area_km2": 114.93
+  },
+  "calcado": {
+    "nome_ibge": "Calçado",
+    "populacao_2025": 11453,
+    "area_km2": 121.44
+  },
+  "ipojuca": {
+    "nome_ibge": "Ipojuca",
+    "populacao_2025": 106539,
+    "area_km2": 521.8
+  },
+  "xexeu": {
+    "nome_ibge": "Xexéu",
+    "populacao_2025": 11699,
+    "area_km2": 110.81
+  },
+  "brejinho": {
+    "nome_ibge": "Brejinho",
+    "populacao_2025": 8033,
+    "area_km2": 106.07
+  },
+  "lagoa_dos_gatos": {
+    "nome_ibge": "Lagoa dos Gatos",
+    "populacao_2025": 14333,
+    "area_km2": 224.95
+  },
+  "cha_grande": {
+    "nome_ibge": "Chã Grande",
+    "populacao_2025": 21258,
+    "area_km2": 84.79
+  },
+  "ipubi": {
+    "nome_ibge": "Ipubi",
+    "populacao_2025": 30720,
+    "area_km2": 693.91
+  },
+  "pesqueira": {
+    "nome_ibge": "Pesqueira",
+    "populacao_2025": 65481,
+    "area_km2": 970.44
+  },
+  "inaja": {
+    "nome_ibge": "Inajá",
+    "populacao_2025": 27758,
+    "area_km2": 1240.96
+  },
+  "serrita": {
+    "nome_ibge": "Serrita",
+    "populacao_2025": 18764,
+    "area_km2": 1535.19
+  },
+  "passira": {
+    "nome_ibge": "Passira",
+    "populacao_2025": 29744,
+    "area_km2": 327.21
+  },
+  "jupi": {
+    "nome_ibge": "Jupi",
+    "populacao_2025": 16022,
+    "area_km2": 104.83
+  },
+  "sao_lourenco_da_mata": {
+    "nome_ibge": "São Lourenço da Mata",
+    "populacao_2025": 118258,
+    "area_km2": 263.69
+  },
+  "amaraji": {
+    "nome_ibge": "Amaraji",
+    "populacao_2025": 18335,
+    "area_km2": 233.24
+  },
+  "sertania": {
+    "nome_ibge": "Sertânia",
+    "populacao_2025": 34271,
+    "area_km2": 2409.51
+  },
+  "sanharo": {
+    "nome_ibge": "Sanharó",
+    "populacao_2025": 18812,
+    "area_km2": 268.06
+  },
+  "sao_caitano": {
+    "nome_ibge": "São Caitano",
+    "populacao_2025": 39243,
+    "area_km2": 382.48
+  },
+  "goiana": {
+    "nome_ibge": "Goiana",
+    "populacao_2025": 85497,
+    "area_km2": 445.4
+  },
+  "jatauba": {
+    "nome_ibge": "Jataúba",
+    "populacao_2025": 16328,
+    "area_km2": 714.6
+  },
+  "iati": {
+    "nome_ibge": "Iati",
+    "populacao_2025": 17570,
+    "area_km2": 635.14
+  },
+  "manari": {
+    "nome_ibge": "Manari",
+    "populacao_2025": 27046,
+    "area_km2": 386.57
+  },
+  "itaquitinga": {
+    "nome_ibge": "Itaquitinga",
+    "populacao_2025": 17142,
+    "area_km2": 162.74
+  },
+  "alagoinha": {
+    "nome_ibge": "Alagoinha",
+    "populacao_2025": 14460,
+    "area_km2": 208.15
+  },
+  "condado": {
+    "nome_ibge": "Condado",
+    "populacao_2025": 25416,
+    "area_km2": 89.64
+  },
+  "oroco": {
+    "nome_ibge": "Orocó",
+    "populacao_2025": 14129,
+    "area_km2": 554.76
+  },
+  "agua_preta": {
+    "nome_ibge": "Água Preta",
+    "populacao_2025": 26981,
+    "area_km2": 531.93
+  },
+  "ouricuri": {
+    "nome_ibge": "Ouricuri",
+    "populacao_2025": 68489,
+    "area_km2": 2381.57
+  },
+  "pocao": {
+    "nome_ibge": "Poção",
+    "populacao_2025": 10792,
+    "area_km2": 205.12
+  },
+  "sao_vicente_ferrer": {
+    "nome_ibge": "São Vicente Férrer",
+    "populacao_2025": 17177,
+    "area_km2": 112.47
+  },
+  "aguas_belas": {
+    "nome_ibge": "Águas Belas",
+    "populacao_2025": 43822,
+    "area_km2": 885.99
+  },
+  "tacaratu": {
+    "nome_ibge": "Tacaratu",
+    "populacao_2025": 24898,
+    "area_km2": 1264.53
+  },
+  "saloa": {
+    "nome_ibge": "Saloá",
+    "populacao_2025": 14125,
+    "area_km2": 251.55
+  },
+  "brejo_da_madre_de_deus": {
+    "nome_ibge": "Brejo da Madre de Deus",
+    "populacao_2025": 51308,
+    "area_km2": 761.82
+  },
+  "palmares": {
+    "nome_ibge": "Palmares",
+    "populacao_2025": 56475,
+    "area_km2": 339.39
+  },
+  "cha_de_alegria": {
+    "nome_ibge": "Chã de Alegria",
+    "populacao_2025": 13496,
+    "area_km2": 49.33
+  },
+  "sao_jose_da_coroa_grande": {
+    "nome_ibge": "São José da Coroa Grande",
+    "populacao_2025": 19511,
+    "area_km2": 69.18
+  },
+  "itamaraca": {
+    "nome_ibge": "Ilha de Itamaracá",
+    "populacao_2025": 25658,
+    "area_km2": 66.15
+  },
+  "escada": {
+    "nome_ibge": "Escada",
+    "populacao_2025": 62174,
+    "area_km2": 342.16
+  },
+  "calumbi": {
+    "nome_ibge": "Calumbi",
+    "populacao_2025": 5354,
+    "area_km2": 179.31
+  },
+  "exu": {
+    "nome_ibge": "Exu",
+    "populacao_2025": 33486,
+    "area_km2": 1336.79
+  },
+  "aracoiaba": {
+    "nome_ibge": "Araçoiaba",
+    "populacao_2025": 19996,
+    "area_km2": 96.36
+  },
+  "dormentes": {
+    "nome_ibge": "Dormentes",
+    "populacao_2025": 17850,
+    "area_km2": 1539.05
+  },
+  "gameleira": {
+    "nome_ibge": "Gameleira",
+    "populacao_2025": 17583,
+    "area_km2": 257.78
+  },
+  "pedra": {
+    "nome_ibge": "Pedra",
+    "populacao_2025": 23671,
+    "area_km2": 922.48
+  },
+  "maraial": {
+    "nome_ibge": "Maraial",
+    "populacao_2025": 9322,
+    "area_km2": 199.87
+  },
+  "afranio": {
+    "nome_ibge": "Afrânio",
+    "populacao_2025": 19409,
+    "area_km2": 1490.59
+  },
+  "santa_maria_do_cambuca": {
+    "nome_ibge": "Santa Maria do Cambucá",
+    "populacao_2025": 14586,
+    "area_km2": 92.15
+  },
+  "santa_cruz": {
+    "nome_ibge": "Santa Cruz",
+    "populacao_2025": 14342,
+    "area_km2": 1245.98
+  },
+  "buique": {
+    "nome_ibge": "Buíque",
+    "populacao_2025": 53489,
+    "area_km2": 1336.54
+  },
+  "bodoco": {
+    "nome_ibge": "Bodocó",
+    "populacao_2025": 36145,
+    "area_km2": 1621.79
+  },
+  "santa_filomena": {
+    "nome_ibge": "Santa Filomena",
+    "populacao_2025": 12360,
+    "area_km2": 1005.34
+  },
+  "casinhas": {
+    "nome_ibge": "Casinhas",
+    "populacao_2025": 13468,
+    "area_km2": 116.83
+  },
+  "paranatama": {
+    "nome_ibge": "Paranatama",
+    "populacao_2025": 12778,
+    "area_km2": 185.37
+  },
+  "carnaubeira_da_penha": {
+    "nome_ibge": "Carnaubeira da Penha",
+    "populacao_2025": 12712,
+    "area_km2": 1004.25
+  }
+}
