@@ -1,6 +1,6 @@
 {
-  "atualizado_em_iso": "2026-12-19T16:46:31.689331-03:00",
-  "atualizado_em_br": "19/12/2026 às 16:46 (horário do Recife)",
+  "atualizado_em_iso": "2026-12-21T08:28:12-03:00",
+  "atualizado_em_br": "21/12/2026 às 08:28 (horário do Recife)",
   "fonte": {
     "orgao": "Governo de Pernambuco / Programa Bom Prato (SAS-PE)",
     "populacao": "Estimativa Populacional IBGE 2025 (base IPS Brasil 2026)",
@@ -84,7 +84,7 @@
       "cozinhas_funcionando": 14,
       "cozinhas_implantacao": 9,
       "populacao_2025": 3961730,
-      "area_km2": 2762.0,
+      "area_km2": 2762,
       "hab_por_cozinha": 282981,
       "cozinhas_por_100k": 0.35,
       "area_media_municipio_km2": 197.3
@@ -100,7 +100,7 @@
       "populacao_2025": 1282438,
       "area_km2": 8200.8,
       "hab_por_cozinha": 16655,
-      "cozinhas_por_100k": 6.0,
+      "cozinhas_por_100k": 6,
       "area_media_municipio_km2": 195.3
     },
     {
@@ -112,7 +112,7 @@
       "cozinhas_funcionando": 143,
       "cozinhas_implantacao": 18,
       "populacao_2025": 2483709,
-      "area_km2": 24597.4,
+      "area_km2": 24597.8,
       "hab_por_cozinha": 17369,
       "cozinhas_por_100k": 5.76,
       "area_media_municipio_km2": 341.6
@@ -126,7 +126,7 @@
       "cozinhas_funcionando": 98,
       "cozinhas_implantacao": 16,
       "populacao_2025": 1830789,
-      "area_km2": 62489.1,
+      "area_km2": 62489.5,
       "hab_por_cozinha": 18682,
       "cozinhas_por_100k": 5.35,
       "area_media_municipio_km2": 1115.9
@@ -155,7 +155,7 @@
       "cozinhas_funcionando": 10,
       "cozinhas_implantacao": 4,
       "populacao_2025": 569327,
-      "area_km2": 14655.8
+      "area_km2": 14655.9
     },
     {
       "regiao": "RD 03 - Sertão do Araripe",
@@ -215,7 +215,7 @@
       "cozinhas_funcionando": 53,
       "cozinhas_implantacao": 8,
       "populacao_2025": 702044,
-      "area_km2": 10794.5
+      "area_km2": 10794.7
     },
     {
       "regiao": "RD 08 - Agreste Central",
@@ -227,7 +227,7 @@
       "cozinhas_funcionando": 49,
       "cozinhas_implantacao": 4,
       "populacao_2025": 1214544,
-      "area_km2": 10263.5
+      "area_km2": 10263.7
     },
     {
       "regiao": "RD 09 - Agreste Setentrional",
@@ -251,7 +251,7 @@
       "cozinhas_funcionando": 37,
       "cozinhas_implantacao": 9,
       "populacao_2025": 671469,
-      "area_km2": 4983.4
+      "area_km2": 4983.5
     },
     {
       "regiao": "RD 11 - Mata Norte",
@@ -275,7 +275,7 @@
       "cozinhas_funcionando": 14,
       "cozinhas_implantacao": 9,
       "populacao_2025": 3961730,
-      "area_km2": 2762.0
+      "area_km2": 2762
     }
   ],
   "ranking_top": [
@@ -360,16 +360,6 @@
       "hab_por_cozinha": 8047
     },
     {
-      "nome": "Serra Talhada",
-      "svg_id": "serra_talhada",
-      "regiao": "RD 05 - Sertão do Pajeú",
-      "macrorregiao": "Sertão",
-      "em_funcionamento": 4,
-      "em_implantacao": 0,
-      "populacao_2025": 98816,
-      "hab_por_cozinha": 24704
-    },
-    {
       "nome": "São Vicente Férrer",
       "svg_id": "sao_vicente_ferrer",
       "regiao": "RD 09 - Agreste Setentrional",
@@ -378,6 +368,16 @@
       "em_implantacao": 0,
       "populacao_2025": 17177,
       "hab_por_cozinha": 4294
+    },
+    {
+      "nome": "Serra Talhada",
+      "svg_id": "serra_talhada",
+      "regiao": "RD 05 - Sertão do Pajeú",
+      "macrorregiao": "Sertão",
+      "em_funcionamento": 4,
+      "em_implantacao": 0,
+      "populacao_2025": 98816,
+      "hab_por_cozinha": 24704
     },
     {
       "nome": "Vicência",
@@ -471,7 +471,7 @@
       "em_funcionamento": 2,
       "populacao_2025": 6853,
       "cozinhas_por_100k": 29.18,
-      "hab_por_cozinha": 3426
+      "hab_por_cozinha": 3427
     },
     {
       "nome": "Ibirajuba",
@@ -505,7 +505,7 @@
       "populacao_2025": 104248,
       "area_km2": 126.38,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -625,7 +625,7 @@
       "em_implantacao": 0,
       "populacao_2025": 37349,
       "area_km2": 272.77,
-      "hab_por_cozinha": 18674,
+      "hab_por_cozinha": 18675,
       "cozinhas_por_100k": 5.35,
       "cozinhas": [
         {
@@ -766,7 +766,7 @@
       "populacao_2025": 19996,
       "area_km2": 96.36,
       "hab_por_cozinha": 19996,
-      "cozinhas_por_100k": 5.0,
+      "cozinhas_por_100k": 5,
       "cozinhas": [
         {
           "nome": "Cozinha Comunitária: Maria Antônia de Souza Berto",
@@ -827,7 +827,7 @@
       "em_implantacao": 0,
       "populacao_2025": 12601,
       "area_km2": 118.64,
-      "hab_por_cozinha": 6300,
+      "hab_por_cozinha": 6301,
       "cozinhas_por_100k": 15.87,
       "cozinhas": [
         {
@@ -936,7 +936,7 @@
       "populacao_2025": 10798,
       "area_km2": 75.91,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -1040,7 +1040,7 @@
       "em_implantacao": 0,
       "populacao_2025": 36145,
       "area_km2": 1621.79,
-      "hab_por_cozinha": 18072,
+      "hab_por_cozinha": 18073,
       "cozinhas_por_100k": 5.53,
       "cozinhas": [
         {
@@ -1137,7 +1137,7 @@
       "populacao_2025": 39212,
       "area_km2": 392.63,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -1151,7 +1151,7 @@
       "em_implantacao": 0,
       "populacao_2025": 8033,
       "area_km2": 106.07,
-      "hab_por_cozinha": 4016,
+      "hab_por_cozinha": 4017,
       "cozinhas_por_100k": 24.9,
       "cozinhas": [
         {
@@ -1207,7 +1207,7 @@
       "em_implantacao": 0,
       "populacao_2025": 9417,
       "area_km2": 159.79,
-      "hab_por_cozinha": 4708,
+      "hab_por_cozinha": 4709,
       "cozinhas_por_100k": 21.24,
       "cozinhas": [
         {
@@ -1297,7 +1297,7 @@
       "em_implantacao": 0,
       "populacao_2025": 218049,
       "area_km2": 445.39,
-      "hab_por_cozinha": 109024,
+      "hab_por_cozinha": 109025,
       "cozinhas_por_100k": 0.92,
       "cozinhas": [
         {
@@ -1431,7 +1431,7 @@
       "em_implantacao": 0,
       "populacao_2025": 11453,
       "area_km2": 121.44,
-      "hab_por_cozinha": 5726,
+      "hab_por_cozinha": 5727,
       "cozinhas_por_100k": 17.46,
       "cozinhas": [
         {
@@ -1627,7 +1627,7 @@
       "em_implantacao": 0,
       "populacao_2025": 19533,
       "area_km2": 432.14,
-      "hab_por_cozinha": 9766,
+      "hab_por_cozinha": 9767,
       "cozinhas_por_100k": 10.24,
       "cozinhas": [
         {
@@ -2009,7 +2009,7 @@
       "em_implantacao": 1,
       "populacao_2025": 39609,
       "area_km2": 1382.06,
-      "hab_por_cozinha": 19804,
+      "hab_por_cozinha": 19805,
       "cozinhas_por_100k": 5.05,
       "cozinhas": [
         {
@@ -2060,7 +2060,7 @@
       "populacao_2025": 62174,
       "area_km2": 342.16,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2115,7 +2115,7 @@
       "populacao_2025": 22222,
       "area_km2": 107.73,
       "hab_por_cozinha": 11111,
-      "cozinhas_por_100k": 9.0,
+      "cozinhas_por_100k": 9,
       "cozinhas": [
         {
           "nome": "Cozinha Comunitária do Povo",
@@ -2143,7 +2143,7 @@
       "populacao_2025": 3341,
       "area_km2": 18.61,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2242,7 +2242,7 @@
       "populacao_2025": 14055,
       "area_km2": 213.74,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2319,7 +2319,7 @@
       "populacao_2025": 30420,
       "area_km2": 234.49,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2334,7 +2334,7 @@
       "populacao_2025": 85497,
       "area_km2": 445.4,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2382,7 +2382,7 @@
       "em_implantacao": 0,
       "populacao_2025": 92429,
       "area_km2": 507.36,
-      "hab_por_cozinha": 46214,
+      "hab_por_cozinha": 46215,
       "cozinhas_por_100k": 2.16,
       "cozinhas": [
         {
@@ -2500,7 +2500,7 @@
       "em_implantacao": 1,
       "populacao_2025": 123017,
       "area_km2": 306.88,
-      "hab_por_cozinha": 61508,
+      "hab_por_cozinha": 61509,
       "cozinhas_por_100k": 1.63,
       "cozinhas": [
         {
@@ -2529,7 +2529,7 @@
       "populacao_2025": 11347,
       "area_km2": 836.05,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -2851,7 +2851,7 @@
       "em_implantacao": 0,
       "populacao_2025": 684293,
       "area_km2": 258.72,
-      "hab_por_cozinha": 342146,
+      "hab_por_cozinha": 342147,
       "cozinhas_por_100k": 0.29,
       "cozinhas": [
         {
@@ -2923,7 +2923,7 @@
       "em_implantacao": 0,
       "populacao_2025": 14477,
       "area_km2": 277.86,
-      "hab_por_cozinha": 7238,
+      "hab_por_cozinha": 7239,
       "cozinhas_por_100k": 13.82,
       "cozinhas": [
         {
@@ -3186,7 +3186,7 @@
       "em_funcionamento": 2,
       "em_implantacao": 0,
       "populacao_2025": 12367,
-      "area_km2": 200.0,
+      "area_km2": 200,
       "hab_por_cozinha": 6184,
       "cozinhas_por_100k": 16.17,
       "cozinhas": [
@@ -3215,7 +3215,7 @@
       "em_implantacao": 0,
       "populacao_2025": 14333,
       "area_km2": 224.95,
-      "hab_por_cozinha": 7166,
+      "hab_por_cozinha": 7167,
       "cozinhas_por_100k": 13.95,
       "cozinhas": [
         {
@@ -3384,7 +3384,7 @@
       "populacao_2025": 9322,
       "area_km2": 199.87,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -3511,7 +3511,7 @@
       "populacao_2025": 364717,
       "area_km2": 41.3,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -3553,7 +3553,7 @@
       "em_implantacao": 0,
       "populacao_2025": 14129,
       "area_km2": 554.76,
-      "hab_por_cozinha": 7064,
+      "hab_por_cozinha": 7065,
       "cozinhas_por_100k": 14.16,
       "cozinhas": [
         {
@@ -3882,7 +3882,7 @@
       "populacao_2025": 36104,
       "area_km2": 1056.59,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -4196,7 +4196,7 @@
       "em_implantacao": 1,
       "populacao_2025": 14125,
       "area_km2": 251.55,
-      "hab_por_cozinha": 7062,
+      "hab_por_cozinha": 7063,
       "cozinhas_por_100k": 14.16,
       "cozinhas": [
         {
@@ -4369,7 +4369,7 @@
       "populacao_2025": 14586,
       "area_km2": 92.15,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -4720,7 +4720,7 @@
       "populacao_2025": 36890,
       "area_km2": 1474.09,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -4785,7 +4785,7 @@
       "populacao_2025": 118258,
       "area_km2": 263.69,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -4961,7 +4961,7 @@
       "em_implantacao": 0,
       "populacao_2025": 6853,
       "area_km2": 151.63,
-      "hab_por_cozinha": 3426,
+      "hab_por_cozinha": 3427,
       "cozinhas_por_100k": 29.18,
       "cozinhas": [
         {
@@ -4990,7 +4990,7 @@
       "populacao_2025": 9231,
       "area_km2": 318.71,
       "hab_por_cozinha": null,
-      "cozinhas_por_100k": 0.0,
+      "cozinhas_por_100k": 0,
       "cozinhas": []
     },
     {
@@ -5098,7 +5098,7 @@
       "em_implantacao": 0,
       "populacao_2025": 15141,
       "area_km2": 191.52,
-      "hab_por_cozinha": 7570,
+      "hab_por_cozinha": 7571,
       "cozinhas_por_100k": 13.21,
       "cozinhas": [
         {
@@ -5126,7 +5126,7 @@
       "em_implantacao": 0,
       "populacao_2025": 28141,
       "area_km2": 847.75,
-      "hab_por_cozinha": 14070,
+      "hab_por_cozinha": 14071,
       "cozinhas_por_100k": 7.11,
       "cozinhas": [
         {
@@ -5154,7 +5154,7 @@
       "em_implantacao": 0,
       "populacao_2025": 8261,
       "area_km2": 188.43,
-      "hab_por_cozinha": 4130,
+      "hab_por_cozinha": 4131,
       "cozinhas_por_100k": 24.21,
       "cozinhas": [
         {
@@ -5390,7 +5390,7 @@
       "em_implantacao": 0,
       "populacao_2025": 26981,
       "area_km2": 531.93,
-      "hab_por_cozinha": 13490,
+      "hab_por_cozinha": 13491,
       "cozinhas_por_100k": 7.41,
       "cozinhas": [
         {
