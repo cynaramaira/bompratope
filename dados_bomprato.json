@@ -1,6 +1,7 @@
 {
-  "atualizado_em_iso": "2026-12-21T08:28:12-03:00",
-  "atualizado_em_br": "21/12/2026 às 08:28 (horário do Recife)",
+  "data_referencia": "2026-12-22",
+  "atualizado_em_iso": "2026-12-22T15:43:03-03:00",
+  "atualizado_em_br": "22/12/2026 às 15:43 (horário do Recife)",
   "fonte": {
     "orgao": "Governo de Pernambuco / Programa Bom Prato (SAS-PE)",
     "populacao": "Estimativa Populacional IBGE 2025 (base IPS Brasil 2026)",
@@ -9,10 +10,10 @@
     "aviso_delay": "Os números são extraídos automaticamente da API oficial do Programa Bom Prato (bomprato.pe.gov.br). Pode haver pequeno atraso (delay) entre inaugurações recentes e a atualização na base oficial do Estado."
   },
   "api_programa": {
-    "refeicoes_acumuladas": 35869700,
+    "refeicoes_acumuladas": 36201350,
     "municipios_aderidos": 180,
-    "cozinhas_implantadas": 332,
-    "cozinhas_em_implantacao": 57
+    "cozinhas_implantadas": 333,
+    "cozinhas_em_implantacao": 56
   },
   "resumo": {
     "total_municipios": 184,
@@ -38,11 +39,11 @@
       "São José do Belmonte",
       "Terra Nova"
     ],
-    "cozinhas_funcionando": 332,
-    "cozinhas_implantacao": 57,
+    "cozinhas_funcionando": 333,
+    "cozinhas_implantacao": 56,
     "populacao_total_pe_2025": 9562007,
-    "hab_por_cozinha_pe": 28801,
-    "cozinhas_por_100k_pe": 3.47,
+    "hab_por_cozinha_pe": 28715,
+    "cozinhas_por_100k_pe": 3.48,
     "fernando_de_noronha": {
       "nome": "Fernando de Noronha",
       "tipo": "Distrito Estadual",
@@ -54,23 +55,23 @@
   },
   "marcos_evolucao": [
     {
-      "id": "2023",
-      "rotulo": "2023",
-      "subtitulo": "Início da gestão",
-      "cozinhas": 55
+      "id": "novas2023",
+      "rotulo": "Novas em 2023",
+      "subtitulo": "Balanço SDSCJPVD/SEASS",
+      "cozinhas": 39
     },
     {
-      "id": "set2025",
-      "rotulo": "Set/2025",
-      "subtitulo": "Balanço anterior",
-      "cozinhas": 219
+      "id": "mar2024",
+      "rotulo": "Mar/2024",
+      "subtitulo": "102 municípios (Boletim SEASS)",
+      "cozinhas": 105
     },
     {
       "id": "hoje",
       "rotulo": "Hoje (API)",
       "subtitulo": "169 municípios com operação",
-      "cozinhas": 332,
-      "em_implantacao": 57
+      "cozinhas": 333,
+      "em_implantacao": 56
     }
   ],
   "meta_2025_referencia": 300,
@@ -123,12 +124,12 @@
       "municipios_funcionando": 52,
       "municipios_so_implantacao": 2,
       "municipios_sem_unidade": 2,
-      "cozinhas_funcionando": 98,
-      "cozinhas_implantacao": 16,
+      "cozinhas_funcionando": 99,
+      "cozinhas_implantacao": 15,
       "populacao_2025": 1830789,
       "area_km2": 62489.5,
-      "hab_por_cozinha": 18682,
-      "cozinhas_por_100k": 5.35,
+      "hab_por_cozinha": 18493,
+      "cozinhas_por_100k": 5.41,
       "area_media_municipio_km2": 1115.9
     }
   ],
@@ -188,8 +189,8 @@
       "municipios_funcionando": 16,
       "municipios_so_implantacao": 0,
       "municipios_sem_unidade": 1,
-      "cozinhas_funcionando": 30,
-      "cozinhas_implantacao": 3,
+      "cozinhas_funcionando": 31,
+      "cozinhas_implantacao": 2,
       "populacao_2025": 345392,
       "area_km2": 8769.8
     },
@@ -2181,16 +2182,22 @@
       "macrorregiao": "Sertão",
       "eh_distrito_estadual": false,
       "status": "funcionando",
-      "em_funcionamento": 2,
-      "em_implantacao": 1,
+      "em_funcionamento": 3,
+      "em_implantacao": 0,
       "populacao_2025": 20776,
       "area_km2": 995.56,
-      "hab_por_cozinha": 10388,
-      "cozinhas_por_100k": 9.63,
+      "hab_por_cozinha": 6925,
+      "cozinhas_por_100k": 14.44,
       "cozinhas": [
         {
           "nome": "Cozinha Comunitária de Flores II",
           "endereco": "Rua Coronel Manoel Gomes, Distrito de Fátima, Floress, 56850-000",
+          "telefone": "(87) 99992-5332",
+          "profissional": "Aurislene Araújo"
+        },
+        {
+          "nome": "Cozinha Comunitária Marina Siqueira Góes",
+          "endereco": "Rua Padre Dário, 17, Distrito de Sítio dos Nunes, Flores - PE.",
           "telefone": "(87) 99992-5332",
           "profissional": "Aurislene Araújo"
         },
@@ -2394,7 +2401,7 @@
         {
           "nome": "Cozinha Comunitária de Gravatá II",
           "endereco": "Rua Professora Elizabete Chaves, 29, Bairro: Alpes Suiços, Gravata, :55645-000",
-          "telefone": "(81) 98363-6342 /",
+          "telefone": "(81) 98363-6342 / (81) 3299-1899/2013",
           "profissional": "Maria Gorete"
         }
       ]
@@ -2829,13 +2836,13 @@
         {
           "nome": "Cozinha Comunitária: Itaíba Sem Fome",
           "endereco": "R. Águas Belas, S/N - Bairro:Centro, Itaíba - PE, 56550-000",
-          "telefone": "(87) 98102-0634 /",
+          "telefone": "(87) 98102-0634 / (87) 3849-1137",
           "profissional": "Arnon Vieira Ramos Leite"
         },
         {
           "nome": "Cozinha Comunitária: Nossa Senhora de Assunção",
           "endereco": "Distrito de Negras, Itaiíba-PE 56550-000",
-          "telefone": "(87) 98102-0634 /",
+          "telefone": "(87) 98102-0634 / (87) 3849-1137",
           "profissional": "Arnon Vieira Ramos Leite"
         }
       ]
@@ -2979,7 +2986,7 @@
         {
           "nome": "Cozinha Comunitária Rosa Severina da Silva (Rosa de Biu Alfredo)",
           "endereco": "Sítio Lagoa Funda, zona rural de João Alfredo, 55720-000",
-          "telefone": "(81) 3648-1156 /",
+          "telefone": "(81) 3648-1156 / (81) 99907-7225",
           "profissional": "Fellype Augusto Chaves Martins"
         },
         {
@@ -2991,7 +2998,7 @@
         {
           "nome": "Cozinha Comunitáńa: Perpétua Francelina Barbosa",
           "endereco": "Av. Presidente Kennedy, Centro, João Alfredo, 55720-000",
-          "telefone": "(81) 3648-1156 /",
+          "telefone": "(81) 3648-1156 / (81) 99907-7225",
           "profissional": "Fellype Augusto Chaves Martins"
         }
       ]
