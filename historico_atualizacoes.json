@@ -1,0 +1,21 @@
+[
+  {
+    "tipo": "linha_de_base",
+    "detectado_em": "2026-12-22",
+    "detectado_em_br": "22/12/2026 às 15:43 (horário do Recife)",
+    "total_funcionando": 333,
+    "total_implantacao": 56,
+    "municipios_funcionando": 169,
+    "refeicoes_acumuladas": 36201350,
+    "mudancas_municipios": [
+      {
+        "municipio": "Flores",
+        "svg_id": "flores",
+        "antes_funcionando": 2,
+        "depois_funcionando": 3,
+        "antes_implantacao": 1,
+        "depois_implantacao": 0
+      }
+    ]
+  }
+]
