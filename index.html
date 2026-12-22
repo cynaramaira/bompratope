@@ -1144,6 +1144,78 @@
         padding: 16px 14px 14px;
       }
     }
+    .hist-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 14px;
+    }
+    .hist-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+    }
+    .hist-pill .hp-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 99px;
+      display: inline-block;
+    }
+    .hist-pill.p2022 {
+      background: #eff6ff;
+      border-color: #93c5fd;
+      color: #024796;
+    }
+    .hist-pill.p2023 {
+      background: #fff4ee;
+      border-color: #fdba74;
+      color: #b82900;
+    }
+    .hist-chart-wrap {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .hist-chart-svg {
+      display: block;
+      width: 100%;
+      min-width: 560px;
+      height: auto;
+    }
+    .hist-note {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.45;
+    }
+    .stage-group {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .stage-btn-ref {
+      border: 1px dashed rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.05);
+      color: rgba(255, 255, 255, 0.9);
+    }
+    .stage-btn-ref:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+    .footer-note a {
+      color: #024796;
+      text-decoration: underline;
+    }
+    .hist-note a {
+      color: #024796;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -1169,14 +1241,17 @@
           Ver expansão
         </button>
 
-        <div class="stage-group" role="group" aria-label="Marcos históricos">
-          <button class="stage-btn" data-stage="2023" id="btn-stage-2023">
-            2023 <span class="pill-num">55</span>
+        <div class="stage-group" role="group" aria-label="Marcos históricos verificados por município">
+          <button type="button" class="stage-btn stage-btn-ref" id="btn-ref-pre2023" title="Ver gráfico de 2003 a 2023 abaixo (sem lista nominal por cidade no mapa)">
+            Até início de 2023 <span class="pill-num">55</span>
           </button>
-          <button class="stage-btn" data-stage="set2025" id="btn-stage-set2025">
-            Set/2025 <span class="pill-num">219</span>
+          <button class="stage-btn active" data-stage="novas2023" id="btn-stage-novas2023">
+            Novas em 2023 <span class="pill-num">39</span>
           </button>
-          <button class="stage-btn active" data-stage="hoje" id="btn-stage-hoje">
+          <button class="stage-btn" data-stage="mar2024" id="btn-stage-mar2024">
+            Mar/2024 <span class="pill-num">105</span>
+          </button>
+          <button class="stage-btn" data-stage="hoje" id="btn-stage-hoje">
             Hoje <span class="pill-num" id="pill-hoje">...</span>
           </button>
         </div>
@@ -1184,7 +1259,7 @@
 
       <div class="stage-headline">
         <span class="big-counter" id="stage-counter">...</span>
-        <span class="counter-caption" id="stage-caption">cozinhas em funcionamento hoje na API (169 de 184 municípios)</span>
+        <span class="counter-caption" id="stage-caption">novas cozinhas inauguradas em 2023 (até início de 2023 eram 55; fecharam 94)</span>
       </div>
 
       <!-- FILTRO DE REGIAO DIRETO NO MAPA + METRICA POR POPULACAO -->
@@ -1264,6 +1339,28 @@
       <div class="macro-grid" id="macro-grid"></div>
     </section>
 
+    <!-- SERIE HISTORICA FORA DO MAPA: 2003 A 2023 (RELATORIO GESAN/SEASS 2023) -->
+    <section class="insight-card" id="historico-2003-2023" aria-label="Abertura de cozinhas comunitárias por ano de 2003 a 2023">
+      <div class="insight-head">
+        <div class="insight-title">Antes do Bom Prato: 37 das 54 cozinhas antigas abriram em 2022</div>
+        <span class="insight-tag">Relatório 2023 (GESAN/SEASS)</span>
+      </div>
+      <p class="insight-text">
+        A expansão das cozinhas comunitárias começou a acelerar no último ano do governo Paulo Câmara (<strong>Tá na Mesa PE</strong>), quando 37 novas unidades entraram em operação em 2022. Sem lista nominal pública por município para o período de 2003 a 2022, esse histórico fica fora do mapa para evitar pontos ilustrativos nas cidades.
+      </p>
+      <div class="hist-pills">
+        <span class="hist-pill"><span class="hp-dot" style="background:#60a5fa;"></span> 2003 a 2021: 16 abertas</span>
+        <span class="hist-pill p2022"><span class="hp-dot" style="background:#024796;"></span> 2022 (Paulo Câmara): 37 abertas</span>
+        <span class="hist-pill p2023"><span class="hp-dot" style="background:#f83d03;"></span> 2023 (Raquel Lyra): 39 abertas</span>
+      </div>
+      <div class="hist-chart-wrap">
+        <svg class="hist-chart-svg" viewBox="0 0 760 195" role="img" aria-label="Gráfico de cozinhas comunitárias inauguradas por ano de 2003 a 2023"><line x1="26" y1="161.0" x2="746" y2="161.0" stroke="#cbd5e1" stroke-width="1"/><text x="20" y="164.5" text-anchor="end" font-size="10" fill="#64748b">0</text><line x1="26" y1="128.4" x2="746" y2="128.4" stroke="#e2e8f0" stroke-width="1"/><text x="20" y="131.9" text-anchor="end" font-size="10" fill="#64748b">10</text><line x1="26" y1="95.8" x2="746" y2="95.8" stroke="#e2e8f0" stroke-width="1"/><text x="20" y="99.3" text-anchor="end" font-size="10" fill="#64748b">20</text><line x1="26" y1="63.1" x2="746" y2="63.1" stroke="#e2e8f0" stroke-width="1"/><text x="20" y="66.6" text-anchor="end" font-size="10" fill="#64748b">30</text><line x1="26" y1="30.5" x2="746" y2="30.5" stroke="#e2e8f0" stroke-width="1"/><text x="20" y="34.0" text-anchor="end" font-size="10" fill="#64748b">40</text><rect x="32.5" y="157.7" width="21.3" height="3.3" rx="3" fill="#60a5fa"><title>2003: 1 cozinha(s) inaugurada(s)</title></rect><text x="43.1" y="152.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">1</text><text x="43.1" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2003</text><text x="77.4" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="77.4" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2004</text><text x="111.7" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="111.7" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2005</text><text x="146.0" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="146.0" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2006</text><text x="180.3" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="180.3" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2007</text><rect x="203.9" y="151.2" width="21.3" height="9.8" rx="3" fill="#60a5fa"><title>2008: 3 cozinha(s) inaugurada(s)</title></rect><text x="214.6" y="146.2" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">3</text><text x="214.6" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2008</text><text x="248.9" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="248.9" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2009</text><rect x="272.5" y="157.7" width="21.3" height="3.3" rx="3" fill="#60a5fa"><title>2010: 1 cozinha(s) inaugurada(s)</title></rect><text x="283.1" y="152.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">1</text><text x="283.1" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2010</text><text x="317.4" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="317.4" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2011</text><text x="351.7" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="351.7" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2012</text><rect x="375.4" y="148.0" width="21.3" height="13.0" rx="3" fill="#60a5fa"><title>2013: 4 cozinha(s) inaugurada(s)</title></rect><text x="386.0" y="143.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">4</text><text x="386.0" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2013</text><rect x="409.7" y="157.7" width="21.3" height="3.3" rx="3" fill="#60a5fa"><title>2014: 1 cozinha(s) inaugurada(s)</title></rect><text x="420.3" y="152.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">1</text><text x="420.3" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2014</text><rect x="443.9" y="154.5" width="21.3" height="6.5" rx="3" fill="#60a5fa"><title>2015: 2 cozinha(s) inaugurada(s)</title></rect><text x="454.6" y="149.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">2</text><text x="454.6" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2015</text><rect x="478.2" y="157.7" width="21.3" height="3.3" rx="3" fill="#60a5fa"><title>2016: 1 cozinha(s) inaugurada(s)</title></rect><text x="488.9" y="152.7" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">1</text><text x="488.9" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2016</text><text x="523.1" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="523.1" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2017</text><text x="557.4" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="557.4" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2018</text><text x="591.7" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="591.7" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2019</text><text x="626.0" y="157.0" text-anchor="middle" font-size="9" fill="#94a3b8">0</text><text x="626.0" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2020</text><rect x="649.7" y="151.2" width="21.3" height="9.8" rx="3" fill="#60a5fa"><title>2021: 3 cozinha(s) inaugurada(s)</title></rect><text x="660.3" y="146.2" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">3</text><text x="660.3" y="183" text-anchor="middle" font-size="9.5" font-weight="500" fill="#475569">2021</text><rect x="683.9" y="40.3" width="21.3" height="120.7" rx="3" fill="#024796"><title>2022: 37 cozinha(s) inaugurada(s)</title></rect><text x="694.6" y="35.3" text-anchor="middle" font-size="10.5" font-weight="700" fill="#024796">37</text><text x="694.6" y="183" text-anchor="middle" font-size="9.5" font-weight="700" fill="#024796">2022</text><rect x="718.2" y="33.8" width="21.3" height="127.2" rx="3" fill="#f83d03"><title>2023: 39 cozinha(s) inaugurada(s)</title></rect><text x="728.9" y="28.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b82900">39</text><text x="728.9" y="183" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b82900">2023</text></svg>
+      </div>
+      <p class="hist-note">
+        <strong>Fonte:</strong> Gráfico 1 do <a href="https://drive.expresso.pe.gov.br/s/Nhxguqfmq1NrNZD#pdfviewer" target="_blank" rel="noopener noreferrer">Relatório 2023 da Gerência de Segurança Alimentar e Nutricional (GESAN/SEASS)</a>, publicado em janeiro de 2024. Nota sobre a soma: o Gráfico 1 totaliza 53 inaugurações entre 2003 e 2022 (16 até 2021 e 37 em 2022), mas o texto da p. 13 e o Gráfico 2 do mesmo relatório registram 54 unidades em operação em janeiro de 2023 (52 municípios) e 55 em fevereiro daquele ano, fechando dezembro de 2023 com 94 unidades em 91 municípios.
+      </p>
+    </section>
+
     <!-- FAIXA COMPACTA DE NUMEROS GERAIS -->
     <section class="numbers-ribbon" aria-label="Resumo dos números oficiais">
       <div class="ribbon-item accent">
@@ -1320,10 +1417,10 @@
       <div>
         <strong>Fontes oficiais:</strong> API pública do Programa Bom Prato, Governo de Pernambuco
         (<a href="https://bomprato.pe.gov.br" target="_blank" rel="noopener noreferrer">bomprato.pe.gov.br</a>), sincronizada em <strong id="sync-text">...</strong>; estimativa populacional IBGE 2025 (base IPS Brasil 2026).
-        Marcos históricos anteriores (55 unidades em 2023 e 219 em setembro de 2025) registrados pela cobertura do <strong>jamildo.com</strong>.
+        O recorte <strong>Novas em 2023</strong> usa a lista nominal das 39 cidades inauguradas em 2023 divulgada pela SDSCJPVD/SEASS; <strong>março de 2024</strong> (105 cozinhas em 102 municípios) usa o Quadro 01 do Boletim Informativo da SEASS/GESAN (18/03/2024); o histórico de 2003 a 2023 vem do <a href="https://drive.expresso.pe.gov.br/s/Nhxguqfmq1NrNZD#pdfviewer" target="_blank" rel="noopener noreferrer">Relatório 2023 (GESAN/SEASS)</a>, complementado pelo registro do <a href="https://legado.sigas.pe.gov.br/noticia/com-recursos-estaduais-primeira-cozinha-comunitria--implantada-em-pernambuco" target="_blank" rel="noopener noreferrer">Tá na Mesa PE (SIGAS, 2022)</a> e pela <a href="https://esfosuas.pe.gov.br/files/04282023120953-resolucao.no.597.de.25.04.2023.publicado.no.bis.em.27.04.23.aprovar.a.resolucao.cib.no.02.de.16.de.marco.de.2023.repactuacao.do.pas.pdf" target="_blank" rel="noopener noreferrer">Resolução CIB/PE nº 02/2023</a>.
       </div>
       <div>
-        <strong>Nota metodológica:</strong> os números refletem diretamente a API oficial do Programa Bom Prato do Governo de Pernambuco e podem apresentar um pequeno atraso (delay) entre entregas recentes e a atualização na base do Estado.
+        <strong>Nota metodológica:</strong> o mapa exibe apenas recortes com localização oficial verificada por município (novas de 2023, março de 2024 e retrato atual da API). Totais históricos sem lista nominal pública (como 54 unidades em 52 municípios até o fim de 2022, 55 em fevereiro de 2023, 94 em dezembro de 2023 e 219 em setembro de 2025) aparecem apenas no contexto textual da reportagem, sem distribuição ilustrativa no mapa. Os números atuais podem ter pequeno atraso (delay) entre inaugurações recentes e a atualização da API estadual.
       </div>
     </footer>
   </div>
@@ -1338,13 +1435,17 @@
       let DATA = null;
       let bySvgId = {};
       let orderedActiveLocs = [];
+      // 39 municipios exatos inaugurados em 2023 (balanco oficial SDSCJPVD/SEASS)
+      const NOVAS2023_SVG_IDS = new Set(["amaraji", "betania", "brejao", "cabo_de_santo_agostinho", "cabrobo", "calcado", "camutanga", "canhotinho", "carnaiba", "catende", "cha_de_alegria", "cha_grande", "condado", "correntes", "ferreiros", "ibirajuba", "itapetim", "jatoba", "joao_alfredo", "jurema", "lagoa_de_itaenga", "lagoa_do_ouro", "manari", "mirandiba", "oroco", "passira", "quipapa", "sao_joao", "sao_bento_do_una", "sao_vicente_ferrer", "salgadinho", "saloa", "sanharo", "santa_cruz_da_baixa_verde", "solidao", "timbauba", "tupanatinga", "tuparetama", "vitoria_de_santo_antao"]);
+      // 102 municipios exatos do Quadro 01 do Boletim Informativo SEASS/GESAN (18/03/2024 - 105 cozinhas)
+      const MAR2024_SVG_IDS = new Set(["floresta", "jatoba", "cabrobo", "lagoa_grande", "oroco", "santa_maria_da_boa_vista", "exu", "ipubi", "ouricuri", "mirandiba", "salgueiro", "verdejante", "afogados_da_ingazeira", "brejinho", "calumbi", "carnaiba", "flores", "ingazeira", "itapetim", "santa_cruz_da_baixa_verde", "santa_terezinha", "sao_jose_do_egito", "serra_talhada", "solidao", "tuparetama", "arco_verde", "betania", "ibimirim", "inaja", "manari", "sertania", "aguas_belas", "angelim", "bom_conselho", "brejao", "caetes", "calcado", "canhotinho", "capoeiras", "correntes", "garanhuns", "itaiba", "jucati", "jurema", "lagoa_do_ouro", "pedra", "saloa", "sao_joao", "terezinha", "tupanatinga", "venturosa", "agrestina", "barra_de_guabiraba", "belo_jardim", "gravata", "ibirajuba", "jatauba", "lagoa_dos_gatos", "panelas", "pesqueira", "riacho_das_almas", "sanharo", "sao_bento_do_una", "sao_caitano", "sao_joaquim_do_monte", "tacaimbo", "bom_jardim", "cumaru", "feira_nova", "joao_alfredo", "machados", "passira", "salgadinho", "santa_cruz_do_capibaribe", "sao_vicente_ferrer", "surubim", "taquaritinga_do_norte", "vertente_do_lerio", "agua_preta", "amaraji", "barreiros", "catende", "cha_grande", "gameleira", "jaqueira", "primavera", "quipapa", "sao_jose_da_coroa_grande", "vitoria_de_santo_antao", "camutanga", "carpina", "cha_de_alegria", "condado", "ferreiros", "itambe", "itaquitinga", "lagoa_de_itaenga", "lagoa_do_carro", "timbauba", "vicencia", "cabo_de_santo_agostinho", "recife"]);
       let renderedPlateIds = new Set();
       let svgEl = null;
       let platesLayer = null;
       let currentViewBox = [...FULL_VIEWBOX];
       let vbAnimFrame = null;
 
-      let currentStage = "hoje";
+      let currentStage = "novas2023";
       let currentMacro = "todas";
       let currentMetric = "total";
       let currentFilter = "todos";
@@ -1747,7 +1848,8 @@
           g.setAttribute("data-plate-id", loc.svg_id);
           g.style.animationDelay = `${delaySec.toFixed(3)}s`;
 
-          const sizeBoost = loc.em_funcionamento >= 3 ? 1.18 : loc.em_funcionamento === 2 ? 1.09 : 1.0;
+          const hideBadges = Boolean(options.hideBadges);
+          const sizeBoost = hideBadges ? 1.0 : (loc.em_funcionamento >= 3 ? 1.18 : loc.em_funcionamento === 2 ? 1.09 : 1.0);
           const baseW = baseWidthSvg * sizeBoost;
           const baseH = baseW * (86 / 120);
 
@@ -1759,7 +1861,7 @@
           use.setAttribute("height", baseH.toFixed(1));
           g.appendChild(use);
 
-          if (loc.em_funcionamento >= 2) {
+          if (!hideBadges && loc.em_funcionamento >= 2) {
             const br = baseW * 0.195;
             const bx = c.x + baseW * 0.30;
             const by = c.y - baseH * 0.31;
@@ -1930,12 +2032,12 @@
             return;
           }
         }
-        if (currentStage === "2023") {
-          $("stage-counter").textContent = "55";
-          $("stage-caption").textContent = "cozinhas comunitárias em Pernambuco em 2023 (início da gestão)";
-        } else if (currentStage === "set2025") {
-          $("stage-counter").textContent = "219";
-          $("stage-caption").textContent = "cozinhas registradas em setembro de 2025 (balanço anterior)";
+        if (currentStage === "novas2023") {
+          $("stage-counter").textContent = "39";
+          $("stage-caption").textContent = "novas cozinhas inauguradas em 2023 (até início de 2023 eram 55; fecharam 94)";
+        } else if (currentStage === "mar2024") {
+          $("stage-counter").textContent = "105";
+          $("stage-caption").textContent = "cozinhas em funcionamento em 102 municípios (Boletim SEASS, 18/03/2024)";
         } else {
           $("stage-counter").textContent = fmtNum(DATA.resumo.cozinhas_funcionando);
           $("stage-caption").textContent = `cozinhas em funcionamento hoje na API (${DATA.resumo.municipios_funcionando} de 184 municípios)`;
@@ -1976,27 +2078,43 @@
         });
 
         const totalCoz = DATA.resumo.cozinhas_funcionando || 332;
-        const limit = stageKey === "2023"
-          ? Math.round((55 / totalCoz) * orderedActiveLocs.length)
-          : stageKey === "set2025"
-            ? Math.round((219 / totalCoz) * orderedActiveLocs.length)
-            : orderedActiveLocs.length;
-
         const prevNum = parseInt(($("stage-counter").textContent || "0").replace(/\D/g, ""), 10) || 0;
-        const targetVal = stageKey === "2023" ? 55 : stageKey === "set2025" ? 219 : totalCoz;
+        const targetVal = stageKey === "novas2023" ? 39 : stageKey === "mar2024" ? 105 : totalCoz;
         animateCounter(prevNum, targetVal, 650);
         updateHeadlineForCurrentState();
 
-        // Mantem os pratos anteriores fixos e adiciona apenas os novos (ou retira excedente se voltar)
         const baseW = getPlateWidthForViewBox(FULL_VIEWBOX[2], "todas");
-        syncIncrementalPlates(orderedActiveLocs.slice(0, limit), baseW, 10);
+        const novas2023Locs = DATA.localidades.filter((l) => NOVAS2023_SVG_IDS.has(l.svg_id));
+        const mar2024Locs = DATA.localidades.filter((l) => MAR2024_SVG_IDS.has(l.svg_id));
+        clearPlatesLayer();
+        if (stageKey === "novas2023") {
+          renderPlatesForSelection(novas2023Locs, baseW, 16, {
+            appendOnly: false,
+            keepOrder: true,
+            hideBadges: true,
+          });
+        } else if (stageKey === "mar2024") {
+          renderPlatesForSelection(mar2024Locs, baseW, 10, {
+            appendOnly: false,
+            keepOrder: true,
+            hideBadges: true,
+          });
+        } else {
+          renderPlatesForSelection(orderedActiveLocs, baseW, 8, {
+            appendOnly: false,
+            keepOrder: true,
+            hideBadges: false,
+          });
+        }
         setLesteCalloutVisible(stageKey === "hoje");
 
         $("map-hint").classList.remove("pop-mode");
         $("map-hint").innerHTML =
-          stageKey === "hoje"
-            ? 'Todos os municípios ativos hoje no mapa. Clique em <strong>RMR, Mata, Agreste ou Sertão</strong> para dar zoom nos pratos.'
-            : `Expansão acumulada até <strong>${stageKey === "2023" ? "2023 (55 unidades)" : "setembro de 2025 (219 unidades)"}</strong>. Avance o ano para somar os novos pratos sem apagar os anteriores.`;
+          stageKey === "novas2023"
+            ? 'As <strong>39 cidades que inauguraram cozinha comunitária em 2023</strong> (balanço oficial da SDSCJPVD/SEASS). As 54 anteriores (até 2022) não têm lista nominal separada neste recorte.'
+            : stageKey === "mar2024"
+              ? 'Os <strong>102 municípios verificados em 18/03/2024</strong> (105 cozinhas no Quadro 01 do Boletim SEASS/GESAN, sem selo numérico por cidade).'
+              : 'Todos os municípios ativos hoje na API. Clique em <strong>RMR, Mata, Agreste ou Sertão</strong> para dar zoom nos pratos.';
       }
 
       function playExpansionAnimation() {
@@ -2013,42 +2131,48 @@
         }
 
         const totalCoz = DATA.resumo.cozinhas_funcionando || 332;
-        const n2023 = Math.round((55 / totalCoz) * orderedActiveLocs.length);
-        const n2025 = Math.round((219 / totalCoz) * orderedActiveLocs.length);
         const baseW = getPlateWidthForViewBox(FULL_VIEWBOX[2], "todas");
+        const novas2023Locs = DATA.localidades.filter((l) => NOVAS2023_SVG_IDS.has(l.svg_id));
+        const restoMar2024Locs = DATA.localidades.filter((l) => MAR2024_SVG_IDS.has(l.svg_id) && !NOVAS2023_SVG_IDS.has(l.svg_id));
+        const novosHojeLocs = DATA.localidades.filter((l) => l.em_funcionamento > 0 && !MAR2024_SVG_IDS.has(l.svg_id));
 
-        // Limpa apenas 1 vez no inicio da animacao; cada etapa SOMA novos pratos sobre os anteriores
         clearPlatesLayer();
         $("stage-counter").textContent = "0";
         $("map-hint").classList.remove("pop-mode");
-        $("map-hint").innerHTML = 'Acompanhando a expansão acumulada de <strong>2023 até hoje</strong> (novos pratos se somam aos anteriores)...';
+        $("map-hint").innerHTML = 'Mostrando apenas recortes verificados: <strong>39 cidades de 2023</strong>, <strong>102 de mar/2024</strong> e <strong>169 na API hoje</strong>...';
 
         const steps = [
           {
-            key: "2023",
+            key: "novas2023",
             fromC: 0,
-            toC: 55,
-            wave: orderedActiveLocs.slice(0, n2023),
-            stagger: 22,
+            toC: 39,
+            wave: novas2023Locs,
+            stagger: 24,
             delay: 100,
-            label: "cozinhas comunitárias em 2023 (início da gestão)",
+            hideBadges: true,
+            clearBefore: false,
+            label: "novas cozinhas inauguradas em 2023 (balanço oficial SDSCJPVD/SEASS)",
           },
           {
-            key: "set2025",
-            fromC: 55,
-            toC: 219,
-            wave: orderedActiveLocs.slice(n2023, n2025),
-            stagger: 12,
-            delay: 1500,
-            label: "cozinhas registradas em setembro de 2025 (balanço anterior)",
+            key: "mar2024",
+            fromC: 39,
+            toC: 105,
+            wave: restoMar2024Locs,
+            stagger: 16,
+            delay: 1700,
+            hideBadges: true,
+            clearBefore: false,
+            label: "cozinhas em funcionamento em 102 municípios (Boletim SEASS, 18/03/2024)",
           },
           {
             key: "hoje",
-            fromC: 219,
+            fromC: 105,
             toC: totalCoz,
-            wave: orderedActiveLocs.slice(n2025),
-            stagger: 14,
-            delay: 3200,
+            wave: novosHojeLocs,
+            stagger: 18,
+            delay: 3400,
+            hideBadges: false,
+            clearBefore: false,
             label: `cozinhas em funcionamento hoje na API (${DATA.resumo.municipios_funcionando} de 184 municípios)`,
           },
         ];
@@ -2061,20 +2185,29 @@
             });
             $("stage-caption").textContent = st.label;
             animateCounter(st.fromC, st.toC, 900);
+            if (st.clearBefore) clearPlatesLayer();
             renderPlatesForSelection(st.wave, baseW, st.stagger, {
               appendOnly: true,
               keepOrder: true,
+              hideBadges: st.hideBadges,
             });
           }, st.delay);
           animTimers.push(t);
         });
 
+        // Ao final, redesenha com os selos numericos atualizados da API de hoje
         const tEnd = setTimeout(() => {
+          clearPlatesLayer();
+          renderPlatesForSelection(orderedActiveLocs, baseW, 0, {
+            appendOnly: false,
+            keepOrder: true,
+            hideBadges: false,
+          });
           $("btn-play-anim").disabled = false;
           setLesteCalloutVisible(true);
           $("map-hint").innerHTML =
-            'Expansão concluída! Agora clique em <strong>RMR, Zona da Mata, Agreste ou Sertão</strong> para aproximar e ver os pratos e números ampliados.';
-        }, 4600);
+            'Comparação concluída (39 novas em 2023, 102 em mar/2024 e 169 na API hoje). Clique em <strong>RMR, Zona da Mata, Agreste ou Sertão</strong> para dar zoom nos pratos.';
+        }, 5100);
         animTimers.push(tEnd);
       }
 
@@ -2435,7 +2568,8 @@
 
         wireMapInteractions();
         renderMacroCards();
-        updateMapAppearance(true);
+        updateMapAppearance(false);
+        setStage("novas2023");
         renderOverviewPanel();
         setupSearch();
 
@@ -2478,6 +2612,18 @@
         document.querySelectorAll(".stage-btn").forEach((btn) => {
           btn.addEventListener("click", () => setStage(btn.dataset.stage));
         });
+
+        const refPre2023Btn = $("btn-ref-pre2023");
+        if (refPre2023Btn) {
+          refPre2023Btn.addEventListener("click", () => {
+            const target = $("historico-2003-2023");
+            if (!target) return;
+            target.scrollIntoView({ behavior: "smooth", block: "center" });
+            target.classList.remove("highlight-flash");
+            void target.offsetWidth;
+            target.classList.add("highlight-flash");
+          });
+        }
 
         $("btn-play-anim").addEventListener("click", playExpansionAnimation);
 
